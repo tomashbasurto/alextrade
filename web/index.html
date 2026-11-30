@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b2b24">
+<title>AlexTrade Señales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: terminal de mesa de dinero, sobrio y directo; la señal primero.
+   IDEA: la pizarra de un operador: ticker, nivel de entrada, stop y objetivos.
+   PICTURE: gráfico de velas con EMAs y líneas de entrada/stop/objetivo.
+   COLOUR+TYPE: verde profundo de fondo, lima para ganancia, coral para pérdida; Inter Tight + Inter.
+   LAYOUT: app móvil, cabecera compacta, pestañas en barra inferior. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4f6f3,#08201b);--panel:light-dark(#ffffff,#0e2d26);--line:light-dark(#dde3dd,#1d433a);
+ --ink:light-dark(#0c1f1a,#e9f3ee);--mute:light-dark(#5b6d66,#8fb0a5);--head:#00463c;
+ --up:light-dark(#127a3a,#b9f27c);--down:light-dark(#d23f2c,#ff6f59);--warn:light-dark(#a66a00,#ffd36b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+h1,h2,h3,.big{font-family:"Inter Tight",Inter,sans-serif}
+header{background:var(--head);color:#eaf7f0;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;display:flex;flex-direction:column;gap:0}
+header h1{font-size:19px;margin:0;flex:1;white-space:nowrap}header small{color:#a8d4c4;font-size:13px}
+.demo{background:#ffd36b;color:#201500;font-size:13px;padding:6px 16px;font-weight:600}
+main{max-width:760px;margin:0 auto;padding:14px 14px 20px}
+h2{font-size:22px;margin:18px 2px 10px;line-height:1.1}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.sp{flex:1}
+.tk{font-weight:600}.sub{color:var(--mute);font-size:13px}
+.pill{font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;border:1px solid currentColor;white-space:nowrap}
+.up{color:var(--up)}.down{color:var(--down)}.mute{color:var(--mute)}.warn{color:var(--warn)}
+.lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+.lv div{background:var(--bg);border-radius:9px;padding:6px 8px}.lv b{display:block;font-size:14px;white-space:nowrap}.lv span{font-size:12px;color:var(--mute)}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--up)}
+.big{font-size:30px;font-weight:700;line-height:1.05}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.stats .card{margin:0;text-align:center}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.chips button,.tabs button,.back{font:inherit;cursor:pointer}
+.chips button{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:8px 14px;min-height:40px;white-space:nowrap}
+.chips button[aria-pressed=true]{background:var(--head);color:#fff;border-color:var(--head)}
+.mk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;cursor:pointer}
+.mk:focus-visible,button:focus-visible{outline:2px solid var(--up);outline-offset:2px}
+.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.alert{white-space:pre-line;font-size:14px}
+.fig{position:relative;height:300px;margin:6px -4px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mute);font-weight:500;font-size:12px}
+.scroll{overflow-x:auto}
+.tabs{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+.tabs button{background:none;border:0;color:var(--mute);padding:10px 4px 12px;min-height:58px;font-size:12px;display:flex;flex-direction:column;align-items:center;gap:3px}
+.tabs button[aria-current=page]{color:var(--ink);font-weight:600}.tabs svg{width:22px;height:22px}
+.tabs button[aria-current=page] svg{color:var(--up)}
+.back{background:none;border:0;color:var(--up);padding:10px 0;min-height:44px;font-weight:600}
+.empty{text-align:center;color:var(--mute);padding:30px 10px}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mute)}.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:4px}
+@media(max-width:420px){.lv{grid-template-columns:repeat(2,minmax(0,1fr))}.big{font-size:26px}}
+</style>
+</head>
+<body>
+<header><h1>AlexTrade Señales</h1><small id="gen">cargando…</small></header>
+<div id="demo" class="demo" hidden>Datos de demostración (simulados, no son precios reales)</div>
+<main id="app"><p class="empty">Cargando señales…</p></main>
+<nav class="tabs" aria-label="Secciones">
+ <button data-v="senales"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Señales</button>
+ <button data-v="mercados"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4v16M17 4v16"/><rect x="4" y="8" width="6" height="7" rx="1"/><rect x="14" y="6" width="6" height="9" rx="1"/></svg>Mercados</button>
+ <button data-v="historial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>Historial</button>
+ <button data-v="backtest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Backtest</button>
+</nav>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

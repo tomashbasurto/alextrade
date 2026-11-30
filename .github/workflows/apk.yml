@@ -1,0 +1,47 @@
+name: Compilar APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "web/index.html"
+      - "web/app.js"
+      - "web/config.js"
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Crear proyecto Android con Capacitor
+        run: |
+          mkdir apk && cp -r web apk/www && rm -rf apk/www/data
+          cd apk
+          npm init -y
+          npm i @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+          npx cap init "AlexTrade" com.alexbasurto.alextrade --web-dir www
+          npx cap add android
+          npx cap sync android
+
+      - name: Compilar
+        run: cd apk/android && chmod +x gradlew && ./gradlew assembleDebug
+
+      - name: Publicar APK en Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-${{ github.run_number }}
+          name: AlexTrade APK ${{ github.run_number }}
+          files: apk/android/app/build/outputs/apk/debug/app-debug.apk
