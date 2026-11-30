@@ -36,7 +36,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
-          if [ "${{ github.event.schedule }}" = "30 0 * * *" ]; then
+          if [ "${{ github.event.schedule }}" = "30 0 * * *" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python motor/run.py --resumen
           else
             python motor/run.py
