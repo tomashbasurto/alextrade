@@ -170,7 +170,7 @@ def resultado_pct(pos):
 
 
 # ---------------- Backtest ----------------
-def backtest(df, permitir_corto=False):
+def backtest(df, permitir_corto=False, todas=False):
     ops, pos = [], None
     capital, pico, max_dd = 1.0, 1.0, 0.0
     for i in range(C.EMA_LENTA + 5, len(df)):
@@ -206,5 +206,5 @@ def backtest(df, permitir_corto=False):
         "retorno_comprar_mantener": round((df.Close.iloc[-1] / ini - 1) * 100, 1),
         "max_drawdown": round(max_dd * 100, 1),
         "desde": str(df.index[C.EMA_LENTA + 5].date()),
-        "ultimas": ops[-8:],
+        "ultimas": ops if todas else ops[-8:],
     }

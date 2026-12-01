@@ -10,6 +10,13 @@ const cls = x => x > 0 ? "up" : x < 0 ? "down" : "mute";
 const TIPOS = {todos:"Todos", cripto:"Cripto", accion:"Acciones", materia:"Oro y petróleo"};
 const ESTADO = {en_operacion:["En operación","up"], vigilando:["Vigilando","warn"], fuera:["Fuera","mute"]};
 const EVT = {entrada:"Entrada", tp1:"Objetivo 1", tp2:"Objetivo 2", stop:"Stop", break_even:"Salida en entrada", tendencia_rota:"Tendencia rota"};
+let ESC = null;
+async function cargarEscaner() {
+  if (window.DATOS_INCRUSTADOS) return;
+  const local = location.hostname.endsWith("github.io");
+  const url = (local ? "data/escaner.json" : window.ALEXTRADE_DATOS.replace("signals.json", "escaner.json")) + "?t=" + Date.now();
+  try { ESC = await (await fetch(url, {cache: "no-store"})).json(); if (vista === "backtest" && !detalle) pintar(); } catch (e) {}
+}
 let D = null, vista = "senales", filtro = "todos", detalle = null;
 try { vista = localStorage.getItem("at_vista") || vista; filtro = localStorage.getItem("at_filtro") || filtro; } catch (e) {}
 
@@ -114,6 +121,17 @@ function vBacktest() {
    <p class="sub">Desde ${esc(l[0]?.backtest.desde || "")} hasta hoy, con la misma regla de las alertas. Factor de beneficio sobre 1,0 = ganó más de lo que perdió. Resultados pasados no garantizan los futuros.</p>
    <div class="card"><div class="scroll"><table><thead><tr><th>Activo</th><th class="num">Oper.</th><th class="num">Acierto</th><th class="num">Factor</th><th class="num">Máx. caída</th></tr></thead><tbody>
    ${l.map(a => { const b = a.backtest; return `<tr class="mk" data-t="${esc(a.ticker)}" style="display:table-row"><td>${esc(a.nombre)}</td><td class="num">${b.operaciones}</td><td class="num">${dec(b.acierto)}%</td><td class="num ${b.factor_beneficio >= 1 ? "up" : "down"}">${dec(b.factor_beneficio)}</td><td class="num">${dec(b.max_drawdown)}%</td></tr>`; }).join("")}
+   </tbody></table></div></div>${vEscaner()}`;
+}
+
+function vEscaner() {
+  if (!ESC || !ESC.activos) return "";
+  const l = ESC.activos.filter(a => a.operaciones).slice(0, 30);
+  const tipo = {accion: "Acción", etf: "ETF", cripto: "Cripto"};
+  return `<h2>Escáner: ${ESC.pasan} de ${ESC.probados} pasan el filtro</h2>
+   <p class="sub">${esc(ESC.anios)} años de datos. Filtro: ${esc(ESC.criterio)}. "En app" = ya recibes sus alertas. Actualizado ${esc(utcAEc(ESC.generado))}.</p>
+   <div class="card"><div class="scroll"><table><thead><tr><th>Activo</th><th>Tipo</th><th class="num">Oper.</th><th class="num">Acierto</th><th class="num">Factor</th><th class="num">1ª / 2ª mitad</th><th>Filtro</th></tr></thead><tbody>
+   ${l.map(a => `<tr><td>${esc(a.ticker)}${a.en_app ? ' <span class="pill mute">en app</span>' : ""}</td><td>${tipo[a.tipo] || ""}</td><td class="num">${a.operaciones}</td><td class="num">${dec(a.acierto)}%</td><td class="num ${a.factor >= 1 ? "up" : "down"}">${dec(a.factor)}</td><td class="num">${dec(a.factor_1)} / ${dec(a.factor_2)}</td><td>${a.pasa ? '<span class="pill up">Pasa</span>' : '<span class="pill mute">No</span>'}</td></tr>`).join("")}
    </tbody></table></div></div>`;
 }
 
@@ -172,5 +190,6 @@ document.addEventListener("click", e => {
 });
 document.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("[data-t]")) e.target.click(); });
 cargar();
+cargarEscaner();
 setInterval(() => { if (!window.DATOS_INCRUSTADOS) cargar(); }, 15 * 60 * 1000);
 }
