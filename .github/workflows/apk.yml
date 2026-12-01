@@ -7,6 +7,7 @@ on:
       - "web/index.html"
       - "web/app.js"
       - "web/config.js"
+      - "android/**"
 
 permissions:
   contents: write
@@ -35,6 +36,13 @@ jobs:
           npx cap init "AlexTrade" com.alexbasurto.alextrade --web-dir www
           npx cap add android
           npx cap sync android
+          # Ícono AlexTrade
+          RES=android/app/src/main/res
+          rm -rf $RES/mipmap-anydpi-v26
+          for d in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
+            cp ../android/mipmap-$d.png $RES/mipmap-$d/ic_launcher.png
+            cp ../android/mipmap-$d.png $RES/mipmap-$d/ic_launcher_round.png
+          done
 
       - name: Compilar
         run: cd apk/android && chmod +x gradlew && ./gradlew assembleDebug
