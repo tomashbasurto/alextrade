@@ -47,7 +47,11 @@ def msg_entrada(nombre, ticker, sig, tam, bt):
     e = sig["entrada"]
     icono = "🟢" if s == 1 else "🔻"
     lado = "COMPRA" if s == 1 else "VENTA EN CORTO"
-    t = [f"{icono} <b>ENTRADA {lado} · {nombre}</b> ({ticker})",
+    pf = bt.get("factor_beneficio")
+    t = []
+    if bt.get("operaciones") and pf is not None and pf < 1:
+        t.append("⚠️ <b>Historial negativo: solo para seguimiento</b>")
+    t += [f"{icono} <b>ENTRADA {lado} · {nombre}</b> ({ticker})",
          f"Precio: <b>{fmt(e)}</b>",
          f"🛑 Stop: {fmt(sig['stop'])} ({pct(e, sig['stop']):+.1f}%)",
          f"🎯 Objetivo 1: {fmt(sig['tp1'])} ({pct(e, sig['tp1']):+.1f}%) → cierra 50% y sube el stop a la entrada",

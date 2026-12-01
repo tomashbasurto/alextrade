@@ -60,10 +60,12 @@ function nivel(lbl, val, ref) {
 
 function tarjetaAbierta(a) {
   const s = a.lado === "compra" ? 1 : -1;
+  const bt = (D.activos.find(x => x.ticker === a.ticker) || {}).backtest || {};
+  const debil = bt.operaciones && bt.factor_beneficio != null && bt.factor_beneficio < 1;
   const rango = Math.abs(a.tp2 - a.stop) || 1;
   const prog = Math.max(0, Math.min(100, s * (a.precio - a.stop) / rango * 100));
   return `<div class="card mk" data-t="${esc(a.ticker)}" tabindex="0" role="button">
-   <div class="row"><span class="tk">${esc(a.nombre)}</span><span class="pill ${a.lado === "compra" ? "up" : "down"}">${a.lado === "compra" ? "Compra" : "Venta"}</span>${a.tp1_ok ? '<span class="pill up">Objetivo 1 ✓</span>' : ""}</div>
+   <div class="row"><span class="tk">${esc(a.nombre)}</span><span class="pill ${a.lado === "compra" ? "up" : "down"}">${a.lado === "compra" ? "Compra" : "Venta"}</span>${a.tp1_ok ? '<span class="pill up">Objetivo 1 ✓</span>' : ""}${debil ? '<span class="pill warn">⚠️ Historial negativo: solo seguimiento</span>' : ""}</div>
    <div class="num big ${cls(a.flotante)}">${pc(a.flotante)}</div>
    <div class="sub">Desde ${esc(a.fecha)} · ${esc(a.motivo)} · confianza ${esc(a.confianza)}/100</div>
    <div class="sub num">Precio ${fmt(a.precio)}</div>
