@@ -66,7 +66,11 @@ def main():
     estado = cargar()
     salida = []
 
-    for ticker, (nombre, tipo, stooq) in C.ACTIVOS.items():
+    lista = dict(C.ACTIVOS)
+    for t, p in estado["abiertas"].items():
+        if t not in lista:
+            lista[t] = (p.get("nombre", t), p.get("tipo", "accion"), p.get("stooq"))
+    for ticker, (nombre, tipo, stooq) in lista.items():
         print(f"→ {ticker}")
         df = datos.velas(ticker, stooq, C.ANIOS_BACKTEST)
         if df is None:
@@ -116,6 +120,7 @@ def main():
             pos = E.nueva_posicion(sig, ult)
             pos["ultima_vela"] = ult
             pos["tamano"] = {k: r2(v) for k, v in tam.items()}
+            pos["nombre"], pos["tipo"], pos["stooq"] = nombre, tipo, stooq
             estado["abiertas"][ticker] = pos
 
         # ---- 3) resumen para la app ----
@@ -154,7 +159,7 @@ def main():
     for t, p in estado["abiertas"].items():
         s = 1 if p["lado"] == "compra" else -1
         pr = precios.get(t)
-        abiertas.append({"ticker": t, "nombre": C.ACTIVOS[t][0], "lado": p["lado"],
+        abiertas.append({"ticker": t, "nombre": lista.get(t, (p.get("nombre", t),))[0], "lado": p["lado"],
                          "fecha": p["fecha"], "entrada": r2(p["entrada"]), "stop": r2(p["stop"]),
                          "tp1": r2(p["tp1"]), "tp2": r2(p["tp2"]), "tp1_ok": p["tp1_ok"],
                          "confianza": p["confianza"], "motivo": p["motivo"], "precio": pr,

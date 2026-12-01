@@ -27,6 +27,39 @@ ACTIVOS = {
     "BZ=F": ("Petróleo Brent", "materia", "cb.f"),
 }
 
+# ---------------- Activos elegidos por el escáner ----------------
+# Cada mes motor/escaner.py prueba ~130 activos; los que pasan el filtro se suman aquí solos.
+NOMBRES = {"WMT": "Walmart", "RTX": "RTX", "ANET": "Arista Networks", "CAT": "Caterpillar", "SMH": "Semiconductores (SMH)",
+    "REGN": "Regeneron", "AVGO": "Broadcom", "SBUX": "Starbucks", "PM": "Philip Morris", "T": "AT&T", "GE": "GE Aerospace",
+    "BLK": "BlackRock", "PLTR": "Palantir", "KLAC": "KLA", "PANW": "Palo Alto Networks", "COST": "Costco",
+    "NEAR-USD": "NEAR", "SLV": "Plata ETF (SLV)", "ISRG": "Intuitive Surgical", "ZTS": "Zoetis", "SPGI": "S&P Global",
+    "GS": "Goldman Sachs", "LINK-USD": "Chainlink", "LIN": "Linde", "CRWD": "CrowdStrike", "BCH-USD": "Bitcoin Cash",
+    "MA": "Mastercard", "XLK": "Tecnología (XLK)", "CRM": "Salesforce", "KO": "Coca-Cola", "LOW": "Lowe's",
+    "JPM": "JPMorgan", "V": "Visa", "LLY": "Eli Lilly", "UNH": "UnitedHealth", "XOM": "Exxon Mobil", "HD": "Home Depot",
+    "NFLX": "Netflix", "AMD": "AMD", "ORCL": "Oracle", "MU": "Micron", "LMT": "Lockheed Martin", "DIA": "Dow Jones (DIA)",
+    "ADA-USD": "Cardano", "DOGE-USD": "Dogecoin", "AVAX-USD": "Avalanche", "LTC-USD": "Litecoin", "DOT-USD": "Polkadot"}
+
+
+def _cargar_escaner():
+    import json
+    import os
+    ruta = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "web", "data", "escaner.json")
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            filas = json.load(f).get("activos", [])
+    except (OSError, ValueError):
+        return
+    for a in filas:
+        t = a.get("ticker")
+        if not a.get("pasa") or t in ACTIVOS:
+            continue
+        tipo = "cripto" if a.get("tipo") == "cripto" else "accion"
+        stooq = None if tipo == "cripto" else t.lower().replace("-", ".") + ".us"
+        ACTIVOS[t] = (NOMBRES.get(t, t.replace("-USD", "")), tipo, stooq)
+
+
+_cargar_escaner()
+
 # Ventas en corto: por defecto solo compras (long). Pon True para recibir también
 # señales de venta en corto en oro y petróleo (en cripto/acciones requiere broker que lo permita).
 PERMITIR_CORTOS = {"cripto": False, "accion": False, "materia": True}
@@ -46,5 +79,5 @@ CAPITAL = 1000.0      # capital de referencia en USD (solo para calcular tamaño
 RIESGO_POR_OPERACION = 0.01   # 1 % del capital arriesgado por operación
 
 # ---------------- Backtest ----------------
-ANIOS_BACKTEST = 5
+ANIOS_BACKTEST = 8   # igual que el escáner
 COMISION = 0.001      # 0,1 % por lado
