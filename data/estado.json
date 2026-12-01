@@ -19,10 +19,40 @@
     "valor": 95.29,
     "riesgo": 10.0
    }
+  },
+  "LIN": {
+   "lado": "compra",
+   "entrada": 530.3400268554688,
+   "stop": 511.25933365038287,
+   "stop_inicial": 511.25933365038287,
+   "tp1": 549.4207200605547,
+   "tp2": 568.5014132656405,
+   "tp1_ok": false,
+   "abierta": 1.0,
+   "r_acum": 0.0,
+   "fecha": "2026-11-30",
+   "confianza": 83,
+   "motivo": "cruce MACD",
+   "ultima_vela": "2026-11-30",
+   "tamano": {
+    "unidades": 0.52409,
+    "valor": 277.95,
+    "riesgo": 10.0
+   },
+   "nombre": "Linde",
+   "tipo": "accion",
+   "stooq": "lin.us"
   }
  },
  "historial": [],
  "alertas": [
+  {
+   "fecha": "2026-12-01 02:26 UTC",
+   "tipo": "entrada",
+   "ticker": "LIN",
+   "nombre": "Linde",
+   "texto": "🟢 <b>ENTRADA COMPRA · Linde</b> (LIN)\nPrecio: <b>530.34</b>\n🛑 Stop: 511.26 (-3.6%)\n🎯 Objetivo 1: 549.42 (+3.6%) → cierra 50% y sube el stop a la entrada\n🎯 Objetivo 2: 568.50 (+7.2%)\nConfianza: <b>83/100</b> · cruce MACD\nTamaño sugerido: 0.5241 unid. ≈ $278 (arriesgas $10)\nHistórico 2019–hoy: 60.7% acierto · factor 1.46 · 28 operaciones\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
   {
    "fecha": "2026-12-01 01:33 UTC",
    "tipo": "entrada",
@@ -32,6 +62,7 @@
   }
  ],
  "ultima_senal": {
-  "BZ=F": "2026-11-30"
+  "BZ=F": "2026-11-30",
+  "LIN": "2026-11-30"
  }
 }
