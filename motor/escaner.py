@@ -20,8 +20,8 @@ CAT VZ PM AMGN IBM GE NOW ISRG UNP SPGI HON BA AMAT GS RTX LOW NEE PFE BKNG BLK 
 DE ADP SBUX GILD MMC CB ADI VRTX LRCX TJX MU PANW C MO SCHW CI ZTS BMY PGR KLAC SO REGN DUK SNPS
 CDNS ETN PLTR UBER ANET CRWD COIN MSTR""".split()
 ETFS = "SPY QQQ DIA IWM GLD SLV USO XLE XLF XLK XLV SMH".split()
-CRIPTO = """BTC ETH SOL BNB XRP ADA DOGE TRX AVAX LINK DOT LTC BCH XLM HBAR UNI ATOM ETC NEAR AAVE
-FIL ICP APT ARB INJ""".split()
+CRIPTO = """BTC ETH SOL BNB XRP ADA DOGE TRX AVAX LINK DOT LTC BCH XLM HBAR ATOM ETC NEAR AAVE
+FIL ICP ARB INJ""".split()
 ANIOS = 8
 
 
@@ -51,7 +51,7 @@ def main():
         pf1 = pf_de([o for o in ops if o["fecha"] < mitad])
         pf2 = pf_de([o for o in ops if o["fecha"] >= mitad])
         pf = bt["factor_beneficio"]
-        pasa = n >= 15 and pf is not None and pf >= 1.3 and (pf1 or 0) >= 1 and (pf2 or 0) >= 1
+        pasa = bool(n >= 15 and pf is not None and pf >= 1.3 and (pf1 or 0) >= 1 and (pf2 or 0) >= 1)
         filas.append({"ticker": t, "tipo": tipo, "operaciones": n, "acierto": bt["acierto"],
                       "factor": pf, "factor_1": pf1, "factor_2": pf2,
                       "retorno": bt["retorno_estrategia"], "comprar_mantener": bt["retorno_comprar_mantener"],
@@ -63,7 +63,7 @@ def main():
               "probados": len(filas), "pasan": sum(f["pasa"] for f in filas), "activos": filas}
     ruta = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "web", "data", "escaner.json")
     with open(ruta, "w", encoding="utf-8") as f:
-        json.dump(salida, f, ensure_ascii=False, indent=1)
+        json.dump(salida, f, ensure_ascii=False, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o))
     buenos = [f for f in filas if f["pasa"]]
     lineas = [f"🔎 <b>Escáner AlexTrade</b>: {len(buenos)} de {len(filas)} activos pasan el filtro ({ANIOS} años)"]
     for f in buenos[:15]:
