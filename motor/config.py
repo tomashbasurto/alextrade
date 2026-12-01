@@ -19,6 +19,7 @@ ACTIVOS = {
     "META": ("Meta", "accion", "meta.us"),
     "SPY": ("S&P 500 (SPY)", "accion", "spy.us"),
     "QQQ": ("Nasdaq 100 (QQQ)", "accion", "qqq.us"),
+    "GLD": ("Oro ETF (GLD)", "accion", "gld.us"),
     # Materias primas (futuros)
     "GC=F": ("Oro", "materia", "gc.f"),
     "CL=F": ("Petróleo WTI", "materia", "cl.f"),
