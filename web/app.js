@@ -17,6 +17,11 @@ async function cargarEscaner() {
   const url = (local ? "data/escaner.json" : window.ALEXTRADE_DATOS.replace("signals.json", "escaner.json")) + "?t=" + Date.now();
   try { ESC = await (await fetch(url, {cache: "no-store"})).json(); if (vista === "backtest" && !detalle) pintar(); } catch (e) {}
 }
+// ---- Mis operaciones: se guardan SOLO en este teléfono (localStorage), nunca se publican ----
+let MIAS = [], formMia = null;
+try { MIAS = JSON.parse(localStorage.getItem("at_mias") || "[]"); } catch (e) { MIAS = []; }
+const guardarMias = () => { try { localStorage.setItem("at_mias", JSON.stringify(MIAS)); } catch (e) {} };
+const num = v => { const x = parseFloat(String(v || "").replace(",", ".")); return isNaN(x) ? null : x; };
 let D = null, vista = "senales", filtro = "todos", detalle = null;
 try { vista = localStorage.getItem("at_vista") || vista; filtro = localStorage.getItem("at_filtro") || filtro; } catch (e) {}
 
@@ -36,7 +41,7 @@ async function cargar() {
   }
   $("#gen").textContent = "Actualizado " + utcAEc(D.generado);
   $("#demo").hidden = !D.demo;
-  pintar();
+  if (!formMia) pintar();
 }
 
 function utcAEc(s) {
@@ -81,11 +86,48 @@ function tarjetaAbierta(a) {
    ${a.tamano ? `<div class="sub" style="margin-top:6px">Tamaño sugerido: ${esc(a.tamano.unidades)} unid. ≈ $${fmt(a.tamano.valor)} · riesgo $${fmt(a.tamano.riesgo)}</div>` : ""}</div></div>`;
 }
 
+function precioDe(t) { const a = D.activos.find(x => x.ticker === t); return a ? a.precio : null; }
+
+function vMias() {
+  const ab = MIAS.filter(m => !m.venta), ce = MIAS.filter(m => m.venta);
+  let h = `<h2>Mis operaciones</h2><p class="sub">Tus compras reales. Se guardan solo en este teléfono: nadie más las ve.</p>`;
+  h += ab.map(m => {
+    const pr = precioDe(m.ticker), valor = pr ? m.cantidad * pr : null, res = valor != null ? valor - m.invertido : null;
+    return `<div class="card"><div class="row"><span class="tk">${esc(m.nombre)}</span><span class="pill up">Comprada</span><span class="sp"></span><span class="sub">${esc(m.fecha)}</span></div>
+    <div class="num big ${cls(res)}">${res != null ? (res >= 0 ? "+" : "−") + "$" + Math.abs(res).toFixed(2).replace(".", ",") : "–"} <span style="font-size:18px">${res != null ? pc(res / m.invertido * 100) : ""}</span></div>
+    <div class="sub">Invertiste $${fmt(m.invertido)} · hoy vale ${valor != null ? "$" + fmt(valor) : "–"} · precio ${fmt(pr)}</div>
+    <div class="lv">${nivel("Compra", m.precio)}${nivel("Stop", m.stop, m.precio)}${nivel("Objetivo 1", m.obj1, m.precio)}${nivel("Objetivo 2", m.obj2, m.precio)}</div>
+    <div class="row" style="margin-top:10px"><input id="pv-${m.id}" inputmode="decimal" placeholder="Precio de venta" style="flex:1;min-height:44px;font:inherit;font-size:16px;padding:0 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)">
+    <button class="back" data-vender="${m.id}">Registrar venta</button><button class="back" style="color:var(--mute)" data-borrar="${m.id}">Borrar</button></div></div>`;
+  }).join("");
+  if (ce.length) {
+    const tot = ce.reduce((a, m) => a + m.resultado, 0);
+    h += `<div class="card"><div class="row"><b>Cerradas</b><span class="sp"></span><span class="num ${cls(tot)}">Total ${tot >= 0 ? "+" : "−"}$${Math.abs(tot).toFixed(2).replace(".", ",")}</span></div>
+    ${ce.map(m => `<div class="row" style="padding:6px 0"><span>${esc(m.nombre)}</span><span class="sp sub">${esc(m.fecha)} → ${esc(m.fechaVenta)}</span><span class="num ${cls(m.resultado)}">${m.resultado >= 0 ? "+" : "−"}$${Math.abs(m.resultado).toFixed(2).replace(".", ",")}</span><button class="back" style="color:var(--mute);padding:0 6px" data-borrar="${m.id}" aria-label="Borrar">✕</button></div>`).join("")}</div>`;
+  }
+  if (formMia) {
+    const opts = D.activos.filter(a => !a.error).map(a => `<option value="${esc(a.ticker)}" ${a.ticker === formMia.ticker ? "selected" : ""}>${esc(a.nombre)} (${esc(a.ticker)})</option>`).join("");
+    const campo = (id, lbl, val) => `<label style="display:grid;gap:4px;font-size:13px;color:var(--mute)">${lbl}<input id="${id}" inputmode="decimal" value="${val ?? ""}" style="min-height:44px;font:inherit;font-size:16px;padding:0 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"></label>`;
+    h += `<div class="card"><b>Agregar compra</b>
+     <label style="display:grid;gap:4px;font-size:13px;color:var(--mute);margin-top:8px">Activo<select id="f-t" style="min-height:44px;font:inherit;font-size:16px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)">${opts}</select></label>
+     <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px">
+     ${campo("f-c", "Cantidad comprada", "")}${campo("f-p", "Precio de compra", formMia.precio)}${campo("f-i", "Total invertido ($)", "")}${campo("f-s", "Stop", formMia.stop)}${campo("f-o1", "Objetivo 1", formMia.obj1)}${campo("f-o2", "Objetivo 2", formMia.obj2)}</div>
+     <p class="sub">Stop y objetivos se llenan con la señal de AlexTrade si existe.</p><div id="f-err" class="down sub"></div>
+     <div class="row"><button class="back" data-guardar>Guardar</button><button class="back" style="color:var(--mute)" data-cancelar>Cancelar</button></div></div>`;
+  } else h += `<button class="back" data-nueva>+ Agregar compra</button>`;
+  return h;
+}
+
+function prefill(t) {
+  const sig = (D.abiertas || []).find(x => x.ticker === t);
+  return {ticker: t, precio: sig ? sig.entrada : precioDe(t), stop: sig ? sig.stop : "", obj1: sig ? sig.tp1 : "", obj2: sig ? sig.tp2 : ""};
+}
+
 function vSenales() {
   const ab = D.abiertas || [];
   const vig = D.activos.filter(a => a.estado === "vigilando");
   const al = (D.alertas || []).slice(0, 15);
-  return `<h2>Operaciones abiertas</h2>
+  return `${vMias()}<h2>Señales abiertas</h2>
    ${ab.length ? ab.map(tarjetaAbierta).join("") : '<div class="card empty">Sin operaciones abiertas. Te llegará una alerta cuando aparezca una entrada.</div>'}
    ${vig.length ? `<h2>Vigilando</h2><div class="card">${vig.map(a => `<div class="row mk" data-t="${esc(a.ticker)}" tabindex="0" role="button" style="padding:6px 0"><span class="tk">${esc(a.nombre)}</span><span class="sp sub">${esc(a.nota)}</span><span class="num ${cls(a.cambio)}">${pc(a.cambio)}</span></div>`).join("")}</div>` : ""}
    <h2>Últimas alertas</h2>
@@ -182,7 +224,32 @@ function dibujar() {
   window._ro = new ResizeObserver(draw); window._ro.observe(s);
 }
 
+document.addEventListener("change", e => {
+  if (e.target.id === "f-t") { formMia = prefill(e.target.value); pintar(); }
+});
 document.addEventListener("click", e => {
+  if (e.target.closest("[data-nueva]")) { formMia = prefill(((D.abiertas || [])[0] || D.activos[0]).ticker); return pintar(); }
+  if (e.target.closest("[data-cancelar]")) { formMia = null; return pintar(); }
+  if (e.target.closest("[data-guardar]")) {
+    const t = $("#f-t").value, c = num($("#f-c").value), p = num($("#f-p").value), inv = num($("#f-i").value);
+    if (!c || !p) { $("#f-err").textContent = "Escribe la cantidad y el precio de compra."; return; }
+    const a = D.activos.find(x => x.ticker === t) || {};
+    MIAS.unshift({id: Date.now(), ticker: t, nombre: a.nombre || t, fecha: new Date().toISOString().slice(0, 10), cantidad: c, precio: p,
+      invertido: inv || c * p, stop: num($("#f-s").value), obj1: num($("#f-o1").value), obj2: num($("#f-o2").value)});
+    guardarMias(); formMia = null; return pintar();
+  }
+  const v = e.target.closest("[data-vender]");
+  if (v) {
+    const m = MIAS.find(x => String(x.id) === v.dataset.vender), pv = num($("#pv-" + v.dataset.vender).value);
+    if (!m || !pv) return;
+    m.venta = pv; m.fechaVenta = new Date().toISOString().slice(0, 10); m.resultado = m.cantidad * pv - m.invertido;
+    guardarMias(); return pintar();
+  }
+  const b = e.target.closest("[data-borrar]");
+  if (b) {
+    if (b.dataset.seguro !== "1") { b.dataset.seguro = "1"; b.textContent = "¿Seguro? Toca otra vez"; return; }
+    MIAS = MIAS.filter(x => String(x.id) !== b.dataset.borrar); guardarMias(); return pintar();
+  }
   const tab = e.target.closest(".tabs button"); if (tab) return ir(tab.dataset.v);
   const f = e.target.closest("[data-f]"); if (f) { filtro = f.dataset.f; try { localStorage.setItem("at_filtro", filtro); } catch (x) {} return pintar(); }
   if (e.target.closest("[data-back]")) { detalle = null; pintar(); return; }
