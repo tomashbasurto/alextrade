@@ -13,7 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-01",
+   "ultima_vela": "2026-12-02",
    "tamano": {
     "unidades": 1.0825,
     "valor": 95.29,
@@ -33,7 +33,7 @@
    "fecha": "2026-11-30",
    "confianza": 83,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-01",
+   "ultima_vela": "2026-12-02",
    "tamano": {
     "unidades": 0.52409,
     "valor": 277.95,
@@ -42,10 +42,40 @@
    "nombre": "Linde",
    "tipo": "accion",
    "stooq": "lin.us"
+  },
+  "MA": {
+   "lado": "compra",
+   "entrada": 672.1900024414062,
+   "stop": 644.5225814215694,
+   "stop_inicial": 644.5225814215694,
+   "tp1": 699.8574234612431,
+   "tp2": 727.52484448108,
+   "tp1_ok": false,
+   "abierta": 1.0,
+   "r_acum": 0.0,
+   "fecha": "2026-12-02",
+   "confianza": 79,
+   "motivo": "cruce MACD",
+   "ultima_vela": "2026-12-02",
+   "tamano": {
+    "unidades": 0.361436,
+    "valor": 242.95,
+    "riesgo": 10.0
+   },
+   "nombre": "Mastercard",
+   "tipo": "accion",
+   "stooq": "ma.us"
   }
  },
  "historial": [],
  "alertas": [
+  {
+   "fecha": "2026-12-03 14:27 UTC",
+   "tipo": "entrada",
+   "ticker": "MA",
+   "nombre": "Mastercard",
+   "texto": "🟢 <b>ENTRADA COMPRA · Mastercard</b> (MA)\nPrecio: <b>672.19</b>\n🛑 Stop: 644.52 (-4.1%)\n🎯 Objetivo 1: 699.86 (+4.1%) → cierra 50% y sube el stop a la entrada\n🎯 Objetivo 2: 727.52 (+8.2%)\nConfianza: <b>79/100</b> · cruce MACD\nTamaño sugerido: 0.3614 unid. ≈ $243 (arriesgas $10)\nHistórico 2019–hoy: 60.0% acierto · factor 1.43 · 20 operaciones\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
   {
    "fecha": "2026-12-01 02:26 UTC",
    "tipo": "entrada",
@@ -63,6 +93,7 @@
  ],
  "ultima_senal": {
   "BZ=F": "2026-11-30",
-  "LIN": "2026-11-30"
+  "LIN": "2026-11-30",
+  "MA": "2026-12-02"
  }
 }
