@@ -160,8 +160,8 @@ function vHistorial() {
 function vBacktest() {
   const l = D.activos.filter(a => a.backtest && a.backtest.operaciones).sort((a, b) => (b.backtest.factor_beneficio || 0) - (a.backtest.factor_beneficio || 0));
   return `<h2>Backtest: la estrategia en datos históricos</h2>
-   <p class="sub">Desde ${esc(l[0]?.backtest.desde || "")} hasta hoy, con la misma regla de las alertas. Factor de beneficio sobre 1,0 = ganó más de lo que perdió. Resultados pasados no garantizan los futuros.</p>
-   <div class="card"><div class="scroll"><table><thead><tr><th>Activo</th><th class="num">Oper.</th><th class="num">Acierto</th><th class="num">Factor</th><th class="num">Máx. caída</th></tr></thead><tbody>
+   <p class="sub">Desde ${esc(l[0]?.backtest.desde || "")} hasta hoy, con la misma regla de las alertas. Factor sobre 1,0 = ganó más de lo que perdió. Caída = la peor racha de pérdidas. Resultados pasados no garantizan los futuros.</p>
+   <div class="card"><div class="scroll"><table><thead><tr><th>Activo</th><th class="num">Oper.</th><th class="num">Acierto</th><th class="num">Factor</th><th class="num">Caída</th></tr></thead><tbody>
    ${l.map(a => { const b = a.backtest; return `<tr class="mk" data-t="${esc(a.ticker)}" style="display:table-row"><td>${esc(a.nombre)}</td><td class="num">${b.operaciones}</td><td class="num">${dec(b.acierto)}%</td><td class="num ${b.factor_beneficio >= 1 ? "up" : "down"}">${dec(b.factor_beneficio)}</td><td class="num">${dec(b.max_drawdown)}%</td></tr>`; }).join("")}
    </tbody></table></div></div>${vEscaner()}`;
 }
@@ -172,8 +172,8 @@ function vEscaner() {
   const tipo = {accion: "Acción", etf: "ETF", cripto: "Cripto"};
   return `<h2>Escáner: ${ESC.pasan} de ${ESC.probados} pasan el filtro</h2>
    <p class="sub">${esc(ESC.anios)} años de datos. Filtro: ${esc(ESC.criterio)}. "En app" = ya recibes sus alertas. Actualizado ${esc(utcAEc(ESC.generado))}.</p>
-   <div class="card"><div class="scroll"><table><thead><tr><th>Activo</th><th>Tipo</th><th class="num">Oper.</th><th class="num">Acierto</th><th class="num">Factor</th><th class="num">1ª / 2ª mitad</th><th>Filtro</th></tr></thead><tbody>
-   ${l.map(a => `<tr><td>${esc(a.ticker)}${a.en_app ? ' <span class="pill mute">en app</span>' : ""}</td><td>${tipo[a.tipo] || ""}</td><td class="num">${a.operaciones}</td><td class="num">${dec(a.acierto)}%</td><td class="num ${a.factor >= 1 ? "up" : "down"}">${dec(a.factor)}</td><td class="num">${dec(a.factor_1)} / ${dec(a.factor_2)}</td><td>${a.pasa ? '<span class="pill up">Pasa</span>' : '<span class="pill mute">No</span>'}</td></tr>`).join("")}
+   <div class="card"><div class="scroll"><table><thead><tr><th>Activo</th><th class="opc">Tipo</th><th class="num">Oper.</th><th class="num">Acierto</th><th class="num">Factor</th><th class="num opc">1ª / 2ª mitad</th><th>Filtro</th></tr></thead><tbody>
+   ${l.map(a => `<tr><td>${esc(a.ticker)}${a.en_app ? ' <span class="pill mute">en app</span>' : ""}</td><td class="opc">${tipo[a.tipo] || ""}</td><td class="num">${a.operaciones}</td><td class="num">${dec(a.acierto)}%</td><td class="num ${a.factor >= 1 ? "up" : "down"}">${dec(a.factor)}</td><td class="num opc">${dec(a.factor_1)} / ${dec(a.factor_2)}</td><td>${a.pasa ? '<span class="pill up">Pasa</span>' : '<span class="pill mute">No</span>'}</td></tr>`).join("")}
    </tbody></table></div></div>`;
 }
 
