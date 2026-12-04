@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04 01:23 UTC",
+ "generado": "2026-12-04 08:52 UTC",
  "demo": false,
  "config": {
   "capital": 1000.0,
@@ -14,20 +14,20 @@
    "nombre": "Bitcoin",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 52845.97,
-   "cambio": -10.23,
+   "precio": 50523.04,
+   "cambio": -4.24,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 27.1,
-   "adx": 47.7,
+   "rsi": 18.2,
+   "adx": 48.7,
    "backtest": {
     "operaciones": 41,
     "acierto": 46.3,
     "factor_beneficio": 1.08,
     "r_promedio": -0.01,
     "retorno_estrategia": 2.0,
-    "retorno_comprar_mantener": 426.4,
+    "retorno_comprar_mantener": 371.8,
     "max_drawdown": 9.6,
     "desde": "2019-06-27",
     "ultimas": [
@@ -90,16 +90,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-07",
-     63994.6,
-     64257.63,
-     62623.93,
-     63297.39,
-     62578.23,
-     65628.0,
-     75407.0
-    ],
     [
      "2026-07-08",
      63293.52,
@@ -1581,14 +1571,24 @@
      73641.74
     ],
     [
+     "2026-12-03",
+     58867.99,
+     59564.38,
+     50785.41,
+     52760.89,
+     61764.46,
+     68290.04,
+     73433.97
+    ],
+    [
      "2026-12-04",
      52761.32,
      53490.88,
-     52528.08,
-     52845.97,
-     61772.56,
-     68293.38,
-     73434.81
+     50093.7,
+     50523.04,
+     60693.85,
+     67593.3,
+     73206.0
     ]
    ]
   },
@@ -1597,20 +1597,20 @@
    "nombre": "Ethereum",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 1605.6,
-   "cambio": -2.4,
+   "precio": 1539.11,
+   "cambio": -4.46,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 28.5,
-   "adx": 43.3,
+   "rsi": 26.4,
+   "adx": 43.9,
    "backtest": {
     "operaciones": 38,
     "acierto": 52.6,
     "factor_beneficio": 1.54,
     "r_promedio": 0.22,
     "retorno_estrategia": 22.4,
-    "retorno_comprar_mantener": 459.0,
+    "retorno_comprar_mantener": 447.4,
     "max_drawdown": 6.5,
     "desde": "2019-06-27",
     "ultimas": [
@@ -1673,16 +1673,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-07",
-     1797.56,
-     1810.33,
-     1756.71,
-     1768.51,
-     1709.35,
-     1803.91,
-     2250.91
-    ],
     [
      "2026-07-08",
      1768.39,
@@ -3164,14 +3154,24 @@
      2195.84
     ],
     [
+     "2026-12-03",
+     1645.02,
+     1668.38,
+     1480.21,
+     1610.95,
+     1747.08,
+     1972.84,
+     2190.02
+    ],
+    [
      "2026-12-04",
      1611.68,
      1621.75,
-     1606.18,
-     1605.6,
-     1746.57,
-     1972.63,
-     2189.96
+     1534.06,
+     1539.11,
+     1727.27,
+     1955.84,
+     2183.54
     ]
    ]
   },
@@ -3180,20 +3180,20 @@
    "nombre": "Solana",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 68.93,
-   "cambio": -2.15,
+   "precio": 66.33,
+   "cambio": -3.58,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 34.8,
-   "adx": 38.8,
+   "rsi": 32.2,
+   "adx": 39.2,
    "backtest": {
     "operaciones": 29,
     "acierto": 51.7,
     "factor_beneficio": 1.56,
     "r_promedio": 0.19,
     "retorno_estrategia": 25.7,
-    "retorno_comprar_mantener": 4303.1,
+    "retorno_comprar_mantener": 4200.1,
     "max_drawdown": 19.5,
     "desde": "2020-11-01",
     "ultimas": [
@@ -3256,16 +3256,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-07",
-     81.92,
-     82.67,
-     80.46,
-     80.65,
-     76.34,
-     76.55,
-     96.24
-    ],
     [
      "2026-07-08",
      80.65,
@@ -4747,14 +4737,24 @@
      92.51
     ],
     [
+     "2026-12-03",
+     70.44,
+     71.37,
+     62.74,
+     68.79,
+     73.69,
+     82.99,
+     92.28
+    ],
+    [
      "2026-12-04",
      68.79,
      69.65,
-     68.79,
-     68.93,
-     73.71,
-     83.0,
-     92.28
+     66.13,
+     66.33,
+     72.99,
+     82.34,
+     92.02
     ]
    ]
   },
@@ -4763,20 +4763,20 @@
    "nombre": "BNB",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 519.91,
-   "cambio": -6.87,
+   "precio": 496.8,
+   "cambio": -4.38,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 34.3,
-   "adx": 47.1,
+   "rsi": 25.7,
+   "adx": 47.6,
    "backtest": {
     "operaciones": 37,
     "acierto": 54.1,
     "factor_beneficio": 1.53,
     "r_promedio": 0.19,
     "retorno_estrategia": 19.1,
-    "retorno_comprar_mantener": 1550.5,
+    "retorno_comprar_mantener": 1436.0,
     "max_drawdown": 16.9,
     "desde": "2019-06-27",
     "ultimas": [
@@ -4839,16 +4839,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-07",
-     585.44,
-     587.16,
-     576.18,
-     576.8,
-     576.58,
-     596.48,
-     672.79
-    ],
     [
      "2026-07-08",
      576.79,
@@ -6330,14 +6320,24 @@
      669.26
     ],
     [
+     "2026-12-03",
+     558.27,
+     563.25,
+     500.56,
+     519.54,
+     573.73,
+     627.65,
+     667.77
+    ],
+    [
      "2026-12-04",
      519.55,
      524.49,
-     517.92,
-     519.91,
-     573.77,
-     627.66,
-     667.77
+     494.67,
+     496.8,
+     566.41,
+     622.52,
+     666.07
     ]
    ]
   },
@@ -6346,20 +6346,20 @@
    "nombre": "XRP",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 0.8609,
-   "cambio": -7.04,
+   "precio": 0.8191,
+   "cambio": -3.72,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 33.0,
-   "adx": 31.9,
+   "rsi": 24.9,
+   "adx": 32.4,
    "backtest": {
     "operaciones": 32,
     "acierto": 34.4,
     "factor_beneficio": 0.59,
     "r_promedio": -0.21,
     "retorno_estrategia": -24.1,
-    "retorno_comprar_mantener": 126.6,
+    "retorno_comprar_mantener": 108.1,
     "max_drawdown": 26.7,
     "desde": "2019-06-27",
     "ultimas": [
@@ -6422,16 +6422,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-07",
-     1.1438,
-     1.1496,
-     1.1102,
-     1.1118,
-     1.117,
-     1.18,
-     1.492
-    ],
     [
      "2026-07-08",
      1.1118,
@@ -7913,14 +7903,24 @@
      1.2712
     ],
     [
+     "2026-12-03",
+     0.926108,
+     0.933113,
+     0.837733,
+     0.850717,
+     0.963024,
+     1.0821,
+     1.267
+    ],
+    [
      "2026-12-04",
      0.850688,
      0.869274,
-     0.84879,
-     0.8609,
-     0.963994,
-     1.0825,
-     1.2671
+     0.819233,
+     0.8191,
+     0.949317,
+     1.0717,
+     1.2625
     ]
    ]
   },
@@ -7929,20 +7929,20 @@
    "nombre": "Apple",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 350.95,
-   "cambio": -0.07,
+   "precio": 346.85,
+   "cambio": -1.17,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 52.2,
-   "adx": 11.7,
+   "rsi": 47.9,
+   "adx": 12.2,
    "backtest": {
     "operaciones": 36,
     "acierto": 61.1,
     "factor_beneficio": 1.39,
     "r_promedio": 0.25,
     "retorno_estrategia": 6.7,
-    "retorno_comprar_mantener": 553.7,
+    "retorno_comprar_mantener": 546.0,
     "max_drawdown": 4.6,
     "desde": "2019-09-30",
     "ultimas": [
@@ -8005,16 +8005,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     269.81,
-     275.3,
-     267.46,
-     270.66,
-     265.37,
-     262.22,
-     252.87
-    ],
     [
      "2026-05-01",
      278.15,
@@ -9504,6 +9494,16 @@
      350.41,
      343.64,
      312.0
+    ],
+    [
+     "2026-12-03",
+     349.49,
+     349.49,
+     343.72,
+     346.85,
+     350.07,
+     343.76,
+     312.34
     ]
    ]
   },
@@ -9512,20 +9512,20 @@
    "nombre": "Microsoft",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 476.54,
-   "cambio": 0.23,
-   "tendencia": "lateral",
+   "precio": 467.11,
+   "cambio": -1.98,
+   "tendencia": "bajista",
    "estado": "fuera",
-   "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 35.1,
-   "adx": 20.9,
+   "nota": "Tendencia bajista: no se compra",
+   "rsi": 31.9,
+   "adx": 21.9,
    "backtest": {
     "operaciones": 28,
     "acierto": 50.0,
     "factor_beneficio": 1.35,
     "r_promedio": 0.22,
     "retorno_estrategia": 4.8,
-    "retorno_comprar_mantener": 265.2,
+    "retorno_comprar_mantener": 258.0,
     "max_drawdown": 3.6,
     "desde": "2019-09-30",
     "ultimas": [
@@ -9588,16 +9588,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     408.36,
-     411.95,
-     395.64,
-     405.35,
-     406.46,
-     404.18,
-     437.22
-    ],
     [
      "2026-05-01",
      410.34,
@@ -11087,6 +11077,16 @@
      501.3,
      506.29,
      471.36
+    ],
+    [
+     "2026-12-03",
+     470.31,
+     470.31,
+     465.51,
+     467.11,
+     498.04,
+     504.75,
+     471.32
     ]
    ]
   },
@@ -11095,20 +11095,20 @@
    "nombre": "Nvidia",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 151.72,
-   "cambio": -3.0,
+   "precio": 150.57,
+   "cambio": -0.76,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 39.8,
-   "adx": 44.3,
+   "rsi": 39.3,
+   "adx": 43.6,
    "backtest": {
     "operaciones": 28,
     "acierto": 35.7,
     "factor_beneficio": 0.64,
     "r_promedio": -0.15,
     "retorno_estrategia": -12.3,
-    "retorno_comprar_mantener": 3418.4,
+    "retorno_comprar_mantener": 3391.7,
     "max_drawdown": 15.4,
     "desde": "2019-09-30",
     "ultimas": [
@@ -11171,16 +11171,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     209.12,
-     209.49,
-     197.93,
-     198.8,
-     197.37,
-     189.78,
-     177.18
-    ],
     [
      "2026-05-01",
      200.5,
@@ -11256,7 +11246,7 @@
      217.7,
      222.88,
      214.09,
-     219.92,
+     219.93,
      204.17,
      194.91,
      179.54
@@ -12670,6 +12660,16 @@
      163.9,
      185.4,
      197.0
+    ],
+    [
+     "2026-12-03",
+     146.17,
+     152.33,
+     146.1,
+     150.57,
+     162.63,
+     184.03,
+     196.53
     ]
    ]
   },
@@ -12678,20 +12678,20 @@
    "nombre": "Tesla",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 424.59,
-   "cambio": 0.03,
+   "precio": 424.76,
+   "cambio": 0.04,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
    "rsi": 62.7,
-   "adx": 10.8,
+   "adx": 11.1,
    "backtest": {
     "operaciones": 32,
     "acierto": 34.4,
     "factor_beneficio": 0.71,
     "r_promedio": -0.16,
     "retorno_estrategia": -13.4,
-    "retorno_comprar_mantener": 2544.1,
+    "retorno_comprar_mantener": 2545.2,
     "max_drawdown": 27.7,
     "desde": "2019-09-30",
     "ultimas": [
@@ -12754,16 +12754,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     372.75,
-     384.75,
-     368.17,
-     381.63,
-     377.18,
-     385.82,
-     389.77
-    ],
     [
      "2026-05-01",
      382.49,
@@ -14253,6 +14243,16 @@
      391.89,
      382.37,
      380.06
+    ],
+    [
+     "2026-12-03",
+     420.07,
+     430.5,
+     418.08,
+     424.76,
+     395.02,
+     384.04,
+     380.51
     ]
    ]
   },
@@ -14261,20 +14261,20 @@
    "nombre": "Amazon",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 262.47,
-   "cambio": -0.0,
+   "precio": 258.78,
+   "cambio": -1.41,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 53.7,
-   "adx": 8.4,
+   "rsi": 51.0,
+   "adx": 8.3,
    "backtest": {
     "operaciones": 21,
     "acierto": 52.4,
     "factor_beneficio": 1.33,
     "r_promedio": 0.06,
     "retorno_estrategia": 3.7,
-    "retorno_comprar_mantener": 202.4,
+    "retorno_comprar_mantener": 198.1,
     "max_drawdown": 6.4,
     "desde": "2019-09-30",
     "ultimas": [
@@ -14337,16 +14337,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     273.17,
-     273.88,
-     256.16,
-     265.06,
-     246.65,
-     232.88,
-     224.06
-    ],
     [
      "2026-05-01",
      265.58,
@@ -15836,6 +15826,16 @@
      257.49,
      256.51,
      248.28
+    ],
+    [
+     "2026-12-03",
+     258.13,
+     260.96,
+     255.18,
+     258.78,
+     257.61,
+     256.6,
+     248.38
     ]
    ]
   },
@@ -15844,20 +15844,20 @@
    "nombre": "Google",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 291.63,
-   "cambio": -2.78,
+   "precio": 291.71,
+   "cambio": 0.03,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
    "rsi": 49.0,
-   "adx": 18.9,
+   "adx": 17.7,
    "backtest": {
     "operaciones": 24,
     "acierto": 62.5,
     "factor_beneficio": 2.02,
     "r_promedio": 0.42,
     "retorno_estrategia": 11.3,
-    "retorno_comprar_mantener": 382.2,
+    "retorno_comprar_mantener": 382.3,
     "max_drawdown": 2.5,
     "desde": "2019-09-30",
     "ultimas": [
@@ -15920,16 +15920,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     373.61,
-     385.36,
-     365.37,
-     384.32,
-     335.81,
-     321.51,
-     282.34
-    ],
     [
      "2026-05-01",
      381.16,
@@ -17419,6 +17409,16 @@
      289.35,
      306.14,
      320.61
+    ],
+    [
+     "2026-12-03",
+     289.91,
+     292.15,
+     288.77,
+     291.71,
+     289.57,
+     305.57,
+     320.32
     ]
    ]
   },
@@ -17427,20 +17427,20 @@
    "nombre": "Meta",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 646.3,
-   "cambio": -0.26,
-   "tendencia": "lateral",
+   "precio": 627.51,
+   "cambio": -2.91,
+   "tendencia": "bajista",
    "estado": "fuera",
-   "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 54.3,
-   "adx": 23.4,
+   "nota": "Tendencia bajista: no se compra",
+   "rsi": 49.2,
+   "adx": 22.7,
    "backtest": {
     "operaciones": 26,
     "acierto": 46.2,
     "factor_beneficio": 1.21,
     "r_promedio": 0.07,
     "retorno_estrategia": 3.3,
-    "retorno_comprar_mantener": 266.4,
+    "retorno_comprar_mantener": 255.8,
     "max_drawdown": 6.8,
     "desde": "2019-09-30",
     "ultimas": [
@@ -17503,16 +17503,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     618.26,
-     619.79,
-     598.97,
-     610.86,
-     646.45,
-     637.85,
-     649.69
-    ],
     [
      "2026-05-01",
      613.64,
@@ -19002,6 +18992,16 @@
      626.11,
      639.53,
      637.53
+    ],
+    [
+     "2026-12-03",
+     636.37,
+     636.97,
+     625.0,
+     627.51,
+     626.24,
+     639.06,
+     637.43
     ]
    ]
   },
@@ -19010,12 +19010,12 @@
    "nombre": "S&P 500 (SPY)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 738.86,
-   "cambio": -0.03,
+   "precio": 739.18,
+   "cambio": 0.04,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 49.5,
+   "rsi": 49.7,
    "adx": 24.6,
    "backtest": {
     "operaciones": 28,
@@ -19023,7 +19023,7 @@
     "factor_beneficio": 1.28,
     "r_promedio": 0.24,
     "retorno_estrategia": 1.7,
-    "retorno_comprar_mantener": 175.2,
+    "retorno_comprar_mantener": 175.3,
     "max_drawdown": 3.5,
     "desde": "2019-09-30",
     "ultimas": [
@@ -19086,16 +19086,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     711.03,
-     716.16,
-     706.87,
-     715.04,
-     694.63,
-     682.19,
-     657.82
-    ],
     [
      "2026-05-01",
      717.61,
@@ -20585,6 +20575,16 @@
      736.09,
      747.5,
      731.26
+    ],
+    [
+     "2026-12-03",
+     733.1,
+     740.74,
+     732.98,
+     739.18,
+     736.39,
+     747.18,
+     731.34
     ]
    ]
   },
@@ -20593,20 +20593,20 @@
    "nombre": "Nasdaq 100 (QQQ)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 666.26,
-   "cambio": -0.56,
+   "precio": 672.16,
+   "cambio": 0.89,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 48.6,
-   "adx": 29.3,
+   "rsi": 50.4,
+   "adx": 27.9,
    "backtest": {
     "operaciones": 25,
     "acierto": 60.0,
     "factor_beneficio": 1.74,
     "r_promedio": 0.38,
     "retorno_estrategia": 6.2,
-    "retorno_comprar_mantener": 267.7,
+    "retorno_comprar_mantener": 271.0,
     "max_drawdown": 3.9,
     "desde": "2019-09-30",
     "ultimas": [
@@ -20669,16 +20669,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     663.93,
-     667.47,
-     656.15,
-     666.31,
-     637.44,
-     619.59,
-     593.17
-    ],
     [
      "2026-05-01",
      667.73,
@@ -22168,6 +22158,16 @@
      664.34,
      686.03,
      679.54
+    ],
+    [
+     "2026-12-03",
+     663.53,
+     675.47,
+     663.42,
+     672.16,
+     665.09,
+     685.49,
+     679.47
     ]
    ]
   },
@@ -22176,20 +22176,20 @@
    "nombre": "Oro ETF (GLD)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 335.41,
-   "cambio": 1.45,
+   "precio": 342.82,
+   "cambio": 2.21,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 39.8,
-   "adx": 32.7,
+   "rsi": 45.6,
+   "adx": 31.9,
    "backtest": {
     "operaciones": 26,
     "acierto": 57.7,
     "factor_beneficio": 1.29,
     "r_promedio": 0.32,
     "retorno_estrategia": 2.4,
-    "retorno_comprar_mantener": 141.5,
+    "retorno_comprar_mantener": 146.9,
     "max_drawdown": 2.8,
     "desde": "2019-09-30",
     "ultimas": [
@@ -22252,16 +22252,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     425.34,
-     425.46,
-     422.74,
-     423.66,
-     431.69,
-     436.18,
-     396.58
-    ],
     [
      "2026-05-01",
      421.41,
@@ -23751,6 +23741,16 @@
      344.39,
      361.39,
      383.25
+    ],
+    [
+     "2026-12-03",
+     343.57,
+     345.5,
+     342.3,
+     342.82,
+     344.24,
+     360.66,
+     382.85
     ]
    ]
   },
@@ -23759,20 +23759,20 @@
    "nombre": "Petróleo ETF (USO)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 145.46,
-   "cambio": 1.33,
+   "precio": 140.18,
+   "cambio": -3.63,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 51.3,
-   "adx": 30.9,
+   "rsi": 45.3,
+   "adx": 30.1,
    "backtest": {
     "operaciones": 21,
     "acierto": 42.9,
     "factor_beneficio": 0.71,
     "r_promedio": -0.12,
     "retorno_estrategia": -4.8,
-    "retorno_comprar_mantener": 60.3,
+    "retorno_comprar_mantener": 54.5,
     "max_drawdown": 8.6,
     "desde": "2019-09-30",
     "ultimas": [
@@ -23835,16 +23835,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     146.32,
-     149.06,
-     144.48,
-     147.09,
-     131.24,
-     117.39,
-     90.59
-    ],
     [
      "2026-05-01",
      143.53,
@@ -25334,6 +25324,16 @@
      143.03,
      145.54,
      129.22
+    ],
+    [
+     "2026-12-03",
+     141.51,
+     143.3,
+     140.08,
+     140.18,
+     142.76,
+     145.33,
+     129.33
     ]
    ]
   },
@@ -25342,22 +25342,22 @@
    "nombre": "Oro",
    "tipo": "materia",
    "fuente": "Yahoo",
-   "precio": 3766.0,
-   "cambio": 2.35,
+   "precio": 3672.1,
+   "cambio": -2.62,
    "tendencia": "bajista",
    "estado": "vigilando",
    "nota": "Tendencia bajista fuerte: esperando gatillo de venta",
-   "rsi": 46.7,
-   "adx": 35.9,
+   "rsi": 47.0,
+   "adx": 35.6,
    "backtest": {
     "operaciones": 46,
     "acierto": 47.8,
     "factor_beneficio": 1.16,
     "r_promedio": 0.15,
     "retorno_estrategia": 2.6,
-    "retorno_comprar_mantener": 151.2,
+    "retorno_comprar_mantener": 157.3,
     "max_drawdown": 6.2,
-    "desde": "2019-09-27",
+    "desde": "2019-09-30",
     "ultimas": [
      {
       "fecha": "2025-05-05",
@@ -25418,16 +25418,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-05-01",
-     4636.9,
-     4673.0,
-     4570.0,
-     4644.5,
-     4712.21,
-     4759.25,
-     4331.46
-    ],
     [
      "2026-05-04",
      4644.0,
@@ -26910,13 +26900,23 @@
     ],
     [
      "2026-12-03",
+     3687.1,
+     3803.6,
+     3662.9,
+     3770.9,
+     3768.89,
+     3951.77,
+     4194.67
+    ],
+    [
+     "2026-12-04",
      3759.1,
      3778.7,
-     3750.9,
-     3766.0,
-     3768.42,
-     3951.58,
-     4194.63
+     3654.0,
+     3672.1,
+     3759.67,
+     3940.81,
+     4189.47
     ]
    ]
   },
@@ -26925,11 +26925,11 @@
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "fuente": "Yahoo",
-   "precio": 84.4,
-   "cambio": -2.98,
+   "precio": 83.18,
+   "cambio": -1.4,
    "tendencia": "bajista",
-   "estado": "vigilando",
-   "nota": "Tendencia bajista fuerte: esperando gatillo de venta",
+   "estado": "en_operacion",
+   "nota": "Operación de venta abierta desde 2026-12-03",
    "rsi": 43.6,
    "adx": 23.6,
    "backtest": {
@@ -26938,9 +26938,9 @@
     "factor_beneficio": 0.55,
     "r_promedio": -0.08,
     "retorno_estrategia": -26.0,
-    "retorno_comprar_mantener": 51.0,
+    "retorno_comprar_mantener": 56.0,
     "max_drawdown": 33.0,
-    "desde": "2019-09-27",
+    "desde": "2019-09-30",
     "ultimas": [
      {
       "fecha": "2025-04-21",
@@ -27001,16 +27001,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-05-01",
-     105.14,
-     106.65,
-     99.3,
-     101.94,
-     97.43,
-     90.58,
-     74.39
-    ],
     [
      "2026-05-04",
      99.73,
@@ -28493,13 +28483,23 @@
     ],
     [
      "2026-12-03",
-     84.39,
-     84.58,
-     84.27,
-     84.4,
+     87.44,
+     87.54,
+     84.14,
+     84.36,
      86.45,
      89.38,
      85.79
+    ],
+    [
+     "2026-12-04",
+     84.39,
+     84.58,
+     82.91,
+     83.18,
+     86.14,
+     89.13,
+     85.76
     ]
    ]
   },
@@ -28508,22 +28508,22 @@
    "nombre": "Petróleo Brent",
    "tipo": "materia",
    "fuente": "Yahoo",
-   "precio": 90.25,
-   "cambio": -5.33,
-   "tendencia": "bajista",
+   "precio": 91.45,
+   "cambio": -1.6,
+   "tendencia": "lateral",
    "estado": "en_operacion",
    "nota": "Operación de venta abierta desde 2026-11-30",
-   "rsi": 38.1,
-   "adx": 29.3,
+   "rsi": 42.0,
+   "adx": 28.8,
    "backtest": {
     "operaciones": 48,
     "acierto": 43.8,
     "factor_beneficio": 0.77,
     "r_promedio": -0.06,
     "retorno_estrategia": -9.7,
-    "retorno_comprar_mantener": 45.8,
+    "retorno_comprar_mantener": 52.9,
     "max_drawdown": 17.8,
-    "desde": "2019-09-27",
+    "desde": "2019-09-30",
     "ultimas": [
      {
       "fecha": "2025-12-26",
@@ -28584,16 +28584,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-05-01",
-     111.01,
-     112.43,
-     106.27,
-     108.17,
-     104.77,
-     96.95,
-     79.28
-    ],
     [
      "2026-05-04",
      107.13,
@@ -30076,13 +30066,23 @@
     ],
     [
      "2026-12-03",
+     95.8,
+     95.9,
+     92.7,
+     92.94,
+     95.68,
+     98.29,
+     92.65
+    ],
+    [
+     "2026-12-04",
      90.15,
      90.45,
-     90.15,
-     90.25,
-     95.42,
-     98.19,
-     92.62
+     88.62,
+     91.45,
+     95.27,
+     98.03,
+     92.63
     ]
    ]
   },
@@ -30091,30 +30091,23 @@
    "nombre": "Walmart",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 126.64,
-   "cambio": -0.56,
+   "precio": 126.04,
+   "cambio": -0.47,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
-   "rsi": 51.9,
-   "adx": 33.4,
+   "rsi": 50.4,
+   "adx": 31.2,
    "backtest": {
-    "operaciones": 31,
-    "acierto": 67.7,
-    "factor_beneficio": 3.04,
+    "operaciones": 32,
+    "acierto": 68.8,
+    "factor_beneficio": 3.1,
     "r_promedio": 0.54,
-    "retorno_estrategia": 15.0,
-    "retorno_comprar_mantener": 252.1,
+    "retorno_estrategia": 15.5,
+    "retorno_comprar_mantener": 250.5,
     "max_drawdown": 2.8,
     "desde": "2019-09-30",
     "ultimas": [
-     {
-      "fecha": "2025-01-22",
-      "salida": "2025-02-03",
-      "lado": "compra",
-      "r": 1.5,
-      "pct": 4.79
-     },
      {
       "fecha": "2025-09-03",
       "salida": "2025-09-17",
@@ -30163,20 +30156,17 @@
       "lado": "compra",
       "r": 1.5,
       "pct": 6.21
+     },
+     {
+      "fecha": "2026-11-19",
+      "salida": "2026-12-03",
+      "lado": "compra",
+      "r": 0.42,
+      "pct": 1.67
      }
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     127.47,
-     131.86,
-     127.4,
-     131.36,
-     127.12,
-     124.86,
-     113.34
-    ],
     [
      "2026-05-01",
      131.35,
@@ -31666,6 +31656,16 @@
      127.29,
      122.06,
      116.24
+    ],
+    [
+     "2026-12-03",
+     125.2,
+     126.63,
+     125.05,
+     126.04,
+     127.17,
+     122.21,
+     116.34
     ]
    ]
   },
@@ -31674,20 +31674,20 @@
    "nombre": "RTX",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 203.76,
-   "cambio": 1.77,
+   "precio": 205.49,
+   "cambio": 0.85,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 61.8,
-   "adx": 12.4,
+   "rsi": 63.8,
+   "adx": 13.2,
    "backtest": {
     "operaciones": 24,
     "acierto": 75.0,
     "factor_beneficio": 2.86,
     "r_promedio": 0.48,
     "retorno_estrategia": 10.6,
-    "retorno_comprar_mantener": 179.0,
+    "retorno_comprar_mantener": 181.4,
     "max_drawdown": 1.3,
     "desde": "2019-09-30",
     "ultimas": [
@@ -31750,16 +31750,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     171.7,
-     174.67,
-     171.54,
-     174.1,
-     184.37,
-     189.99,
-     175.92
-    ],
     [
      "2026-05-01",
      174.26,
@@ -33249,6 +33239,16 @@
      196.87,
      195.7,
      190.77
+    ],
+    [
+     "2026-12-03",
+     204.8,
+     206.15,
+     203.2,
+     205.49,
+     197.69,
+     196.08,
+     190.91
     ]
    ]
   },
@@ -33257,20 +33257,20 @@
    "nombre": "Arista Networks",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 198.88,
-   "cambio": 1.62,
+   "precio": 201.15,
+   "cambio": 1.14,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 56.7,
-   "adx": 15.3,
+   "rsi": 57.6,
+   "adx": 15.0,
    "backtest": {
     "operaciones": 28,
     "acierto": 71.4,
     "factor_beneficio": 2.81,
     "r_promedio": 0.46,
     "retorno_estrategia": 22.1,
-    "retorno_comprar_mantener": 1231.9,
+    "retorno_comprar_mantener": 1247.1,
     "max_drawdown": 4.6,
     "desde": "2019-09-30",
     "ultimas": [
@@ -33333,16 +33333,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     172.01,
-     173.58,
-     167.76,
-     172.71,
-     160.05,
-     148.06,
-     133.1
-    ],
     [
      "2026-05-01",
      172.99,
@@ -34832,6 +34822,16 @@
      183.77,
      185.94,
      172.34
+    ],
+    [
+     "2026-12-03",
+     201.48,
+     204.66,
+     192.51,
+     201.15,
+     185.42,
+     186.53,
+     172.63
     ]
    ]
   },
@@ -34840,20 +34840,20 @@
    "nombre": "Caterpillar",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 586.16,
-   "cambio": -0.65,
+   "precio": 596.11,
+   "cambio": 1.7,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 46.0,
-   "adx": 36.3,
+   "rsi": 48.5,
+   "adx": 34.5,
    "backtest": {
     "operaciones": 37,
     "acierto": 67.6,
     "factor_beneficio": 2.52,
     "r_promedio": 0.48,
     "retorno_estrategia": 24.5,
-    "retorno_comprar_mantener": 434.4,
+    "retorno_comprar_mantener": 443.4,
     "max_drawdown": 8.2,
     "desde": "2019-09-30",
     "ultimas": [
@@ -34916,16 +34916,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     853.02,
-     893.19,
-     847.21,
-     886.35,
-     793.44,
-     748.66,
-     609.73
-    ],
     [
      "2026-05-01",
      893.06,
@@ -35100,7 +35090,7 @@
      "2026-05-27",
      901.36,
      907.82,
-     886.07,
+     886.08,
      906.09,
      872.6,
      821.0,
@@ -36415,6 +36405,16 @@
      585.39,
      654.99,
      729.75
+    ],
+    [
+     "2026-12-03",
+     590.82,
+     604.67,
+     587.0,
+     596.11,
+     586.41,
+     652.68,
+     728.42
     ]
    ]
   },
@@ -36423,20 +36423,20 @@
    "nombre": "Semiconductores (SMH)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 455.42,
-   "cambio": -2.51,
+   "precio": 469.17,
+   "cambio": 3.02,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 44.9,
-   "adx": 33.4,
+   "rsi": 48.0,
+   "adx": 32.1,
    "backtest": {
     "operaciones": 25,
     "acierto": 72.0,
     "factor_beneficio": 2.5,
     "r_promedio": 0.44,
     "retorno_estrategia": 14.1,
-    "retorno_comprar_mantener": 705.4,
+    "retorno_comprar_mantener": 729.7,
     "max_drawdown": 2.9,
     "desde": "2019-09-30",
     "ultimas": [
@@ -36499,16 +36499,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     504.71,
-     507.79,
-     495.02,
-     506.72,
-     463.71,
-     431.65,
-     367.77
-    ],
     [
      "2026-05-01",
      504.21,
@@ -37998,6 +37988,16 @@
      467.29,
      506.7,
      508.07
+    ],
+    [
+     "2026-12-03",
+     455.0,
+     473.93,
+     454.44,
+     469.17,
+     467.47,
+     505.23,
+     507.69
     ]
    ]
   },
@@ -38006,20 +38006,20 @@
    "nombre": "Regeneron",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 998.61,
-   "cambio": 2.13,
+   "precio": 1001.37,
+   "cambio": 0.28,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
-   "rsi": 66.8,
-   "adx": 40.9,
+   "rsi": 67.2,
+   "adx": 41.3,
    "backtest": {
     "operaciones": 24,
     "acierto": 66.7,
     "factor_beneficio": 2.41,
     "r_promedio": 0.36,
     "retorno_estrategia": 14.4,
-    "retorno_comprar_mantener": 263.8,
+    "retorno_comprar_mantener": 264.8,
     "max_drawdown": 3.0,
     "desde": "2019-09-30",
     "ultimas": [
@@ -38082,16 +38082,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     690.54,
-     705.84,
-     686.42,
-     704.46,
-     739.05,
-     747.77,
-     712.45
-    ],
     [
      "2026-05-01",
      700.44,
@@ -39581,6 +39571,16 @@
      944.34,
      883.94,
      778.44
+    ],
+    [
+     "2026-12-03",
+     992.7,
+     1002.09,
+     985.01,
+     1001.37,
+     949.77,
+     888.55,
+     780.66
     ]
    ]
   },
@@ -39589,20 +39589,20 @@
    "nombre": "Broadcom",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 340.36,
-   "cambio": -0.44,
+   "precio": 344.08,
+   "cambio": 1.09,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 53.3,
-   "adx": 16.2,
+   "rsi": 54.4,
+   "adx": 15.3,
    "backtest": {
     "operaciones": 34,
     "acierto": 67.6,
     "factor_beneficio": 2.22,
     "r_promedio": 0.44,
     "retorno_estrategia": 19.3,
-    "retorno_comprar_mantener": 1355.6,
+    "retorno_comprar_mantener": 1371.5,
     "max_drawdown": 5.9,
     "desde": "2019-09-30",
     "ultimas": [
@@ -39665,16 +39665,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     414.11,
-     416.96,
-     402.86,
-     416.01,
-     387.43,
-     360.85,
-     325.48
-    ],
     [
      "2026-05-01",
      413.68,
@@ -41164,6 +41154,16 @@
      328.44,
      337.96,
      352.84
+    ],
+    [
+     "2026-12-03",
+     343.57,
+     345.67,
+     337.81,
+     344.08,
+     329.93,
+     338.2,
+     352.75
     ]
    ]
   },
@@ -41172,20 +41172,20 @@
    "nombre": "Starbucks",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 110.01,
-   "cambio": 0.49,
+   "precio": 109.4,
+   "cambio": -0.55,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
-   "rsi": 61.6,
-   "adx": 27.8,
+   "rsi": 59.6,
+   "adx": 27.6,
    "backtest": {
     "operaciones": 19,
     "acierto": 63.2,
     "factor_beneficio": 2.06,
     "r_promedio": 0.36,
     "retorno_estrategia": 7.2,
-    "retorno_comprar_mantener": 46.3,
+    "retorno_comprar_mantener": 45.5,
     "max_drawdown": 2.5,
     "desde": "2019-09-30",
     "ultimas": [
@@ -41248,16 +41248,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     103.72,
-     104.12,
-     102.03,
-     103.51,
-     96.98,
-     94.79,
-     89.99
-    ],
     [
      "2026-05-01",
      103.87,
@@ -42747,6 +42737,16 @@
      106.78,
      103.85,
      99.37
+    ],
+    [
+     "2026-12-03",
+     108.63,
+     110.7,
+     108.28,
+     109.4,
+     107.03,
+     104.06,
+     99.47
     ]
    ]
   },
@@ -42755,20 +42755,20 @@
    "nombre": "Philip Morris",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 185.55,
-   "cambio": 3.23,
+   "precio": 188.05,
+   "cambio": 1.35,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 42.4,
-   "adx": 19.6,
+   "rsi": 45.9,
+   "adx": 19.1,
    "backtest": {
     "operaciones": 36,
     "acierto": 66.7,
     "factor_beneficio": 1.97,
     "r_promedio": 0.35,
     "retorno_estrategia": 10.9,
-    "retorno_comprar_mantener": 245.0,
+    "retorno_comprar_mantener": 249.7,
     "max_drawdown": 3.1,
     "desde": "2019-09-30",
     "ultimas": [
@@ -42831,16 +42831,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     160.71,
-     164.04,
-     159.8,
-     162.32,
-     159.8,
-     162.13,
-     158.7
-    ],
     [
      "2026-05-01",
      163.22,
@@ -44330,6 +44320,16 @@
      189.86,
      192.67,
      182.78
+    ],
+    [
+     "2026-12-03",
+     183.66,
+     188.55,
+     182.81,
+     188.05,
+     189.69,
+     192.49,
+     182.83
     ]
    ]
   },
@@ -44338,20 +44338,20 @@
    "nombre": "AT&T",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 23.05,
-   "cambio": 1.23,
+   "precio": 22.89,
+   "cambio": -0.69,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 57.8,
-   "adx": 15.2,
+   "rsi": 55.2,
+   "adx": 14.5,
    "backtest": {
     "operaciones": 28,
     "acierto": 64.3,
     "factor_beneficio": 1.93,
     "r_promedio": 0.4,
     "retorno_estrategia": 8.6,
-    "retorno_comprar_mantener": 31.5,
+    "retorno_comprar_mantener": 30.6,
     "max_drawdown": 2.1,
     "desde": "2019-09-30",
     "ultimas": [
@@ -44414,16 +44414,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     25.19,
-     25.83,
-     25.16,
-     25.5,
-     25.78,
-     26.05,
-     25.31
-    ],
     [
      "2026-05-01",
      25.67,
@@ -45913,6 +45903,16 @@
      22.52,
      22.77,
      23.68
+    ],
+    [
+     "2026-12-03",
+     22.95,
+     23.28,
+     22.74,
+     22.89,
+     22.56,
+     22.77,
+     23.67
     ]
    ]
   },
@@ -45921,20 +45921,20 @@
    "nombre": "GE Aerospace",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 338.16,
-   "cambio": 0.34,
+   "precio": 339.54,
+   "cambio": 0.41,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 60.0,
-   "adx": 15.9,
+   "rsi": 60.8,
+   "adx": 15.7,
    "backtest": {
     "operaciones": 30,
     "acierto": 60.0,
-    "factor_beneficio": 1.89,
+    "factor_beneficio": 1.9,
     "r_promedio": 0.33,
-    "retorno_estrategia": 12.2,
-    "retorno_comprar_mantener": 684.3,
+    "retorno_estrategia": 12.3,
+    "retorno_comprar_mantener": 687.5,
     "max_drawdown": 4.4,
     "desde": "2019-09-30",
     "ultimas": [
@@ -45997,16 +45997,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     284.22,
-     290.76,
-     284.04,
-     289.13,
-     292.29,
-     299.38,
-     287.92
-    ],
     [
      "2026-05-01",
      288.25,
@@ -47496,6 +47486,16 @@
      324.48,
      322.05,
      318.93
+    ],
+    [
+     "2026-12-03",
+     339.0,
+     341.35,
+     336.22,
+     339.54,
+     325.92,
+     322.74,
+     319.14
     ]
    ]
   },
@@ -47504,20 +47504,20 @@
    "nombre": "BlackRock",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 1167.61,
-   "cambio": 0.1,
+   "precio": 1158.36,
+   "cambio": -0.79,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 52.1,
-   "adx": 19.3,
+   "rsi": 49.9,
+   "adx": 19.4,
    "backtest": {
     "operaciones": 23,
     "acierto": 69.6,
     "factor_beneficio": 1.89,
     "r_promedio": 0.41,
     "retorno_estrategia": 6.8,
-    "retorno_comprar_mantener": 210.0,
+    "retorno_comprar_mantener": 207.6,
     "max_drawdown": 2.1,
     "desde": "2019-09-30",
     "ultimas": [
@@ -47580,16 +47580,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     1029.88,
-     1056.02,
-     1022.46,
-     1054.22,
-     1021.1,
-     1013.53,
-     1026.58
-    ],
     [
      "2026-05-01",
      1058.45,
@@ -49079,6 +49069,16 @@
      1162.27,
      1143.99,
      1088.84
+    ],
+    [
+     "2026-12-03",
+     1143.35,
+     1158.92,
+     1139.0,
+     1158.36,
+     1161.9,
+     1144.56,
+     1089.53
     ]
    ]
   },
@@ -49087,20 +49087,20 @@
    "nombre": "Palantir",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 183.84,
-   "cambio": 1.82,
+   "precio": 181.77,
+   "cambio": -1.13,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 58.6,
-   "adx": 22.5,
+   "rsi": 56.9,
+   "adx": 21.5,
    "backtest": {
     "operaciones": 20,
     "acierto": 60.0,
     "factor_beneficio": 1.83,
     "r_promedio": 0.33,
     "retorno_estrategia": 16.0,
-    "retorno_comprar_mantener": 730.7,
+    "retorno_comprar_mantener": 721.4,
     "max_drawdown": 7.1,
     "desde": "2021-07-26",
     "ultimas": [
@@ -49163,16 +49163,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     138.48,
-     140.2,
-     136.65,
-     139.11,
-     142.76,
-     146.31,
-     149.66
-    ],
     [
      "2026-05-01",
      143.25,
@@ -50662,6 +50652,16 @@
      170.02,
      174.04,
      162.48
+    ],
+    [
+     "2026-12-03",
+     183.73,
+     184.88,
+     180.93,
+     181.77,
+     171.14,
+     174.34,
+     162.67
     ]
    ]
   },
@@ -50670,20 +50670,20 @@
    "nombre": "KLA",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 146.96,
-   "cambio": -3.73,
+   "precio": 154.29,
+   "cambio": 4.99,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 48.4,
-   "adx": 20.9,
+   "rsi": 52.4,
+   "adx": 19.5,
    "backtest": {
     "operaciones": 27,
     "acierto": 66.7,
     "factor_beneficio": 1.78,
     "r_promedio": 0.41,
     "retorno_estrategia": 12.6,
-    "retorno_comprar_mantener": 900.3,
+    "retorno_comprar_mantener": 950.2,
     "max_drawdown": 4.1,
     "desde": "2019-09-30",
     "ultimas": [
@@ -50746,16 +50746,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     168.14,
-     178.17,
-     163.96,
-     174.35,
-     174.01,
-     161.74,
-     130.46
-    ],
     [
      "2026-05-01",
      172.62,
@@ -52245,6 +52235,16 @@
      146.89,
      158.9,
      168.98
+    ],
+    [
+     "2026-12-03",
+     148.13,
+     156.9,
+     147.97,
+     154.29,
+     147.59,
+     158.72,
+     168.83
     ]
    ]
   },
@@ -52253,20 +52253,20 @@
    "nombre": "Palo Alto Networks",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 404.58,
-   "cambio": 1.76,
+   "precio": 461.91,
+   "cambio": 14.17,
    "tendencia": "alcista",
-   "estado": "fuera",
-   "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 64.3,
-   "adx": 18.0,
+   "estado": "vigilando",
+   "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
+   "rsi": 74.0,
+   "adx": 20.4,
    "backtest": {
     "operaciones": 26,
     "acierto": 61.5,
     "factor_beneficio": 1.76,
     "r_promedio": 0.31,
     "retorno_estrategia": 11.4,
-    "retorno_comprar_mantener": 1090.9,
+    "retorno_comprar_mantener": 1259.7,
     "max_drawdown": 4.3,
     "desde": "2019-09-30",
     "ultimas": [
@@ -52329,16 +52329,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     180.85,
-     180.85,
-     173.11,
-     179.32,
-     172.45,
-     169.09,
-     178.91
-    ],
     [
      "2026-05-01",
      182.0,
@@ -53828,6 +53818,16 @@
      361.88,
      359.36,
      308.69
+    ],
+    [
+     "2026-12-03",
+     446.39,
+     474.29,
+     444.91,
+     461.91,
+     371.41,
+     363.38,
+     310.22
     ]
    ]
   },
@@ -53836,20 +53836,20 @@
    "nombre": "Costco",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 1090.29,
-   "cambio": 1.23,
+   "precio": 1095.26,
+   "cambio": 0.46,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
-   "rsi": 66.2,
-   "adx": 48.4,
+   "rsi": 67.3,
+   "adx": 48.1,
    "backtest": {
     "operaciones": 33,
     "acierto": 66.7,
     "factor_beneficio": 1.73,
     "r_promedio": 0.36,
     "retorno_estrategia": 7.5,
-    "retorno_comprar_mantener": 329.0,
+    "retorno_comprar_mantener": 330.9,
     "max_drawdown": 2.6,
     "desde": "2019-09-30",
     "ultimas": [
@@ -53912,16 +53912,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     964.86,
-     985.42,
-     964.73,
-     982.36,
-     969.03,
-     960.19,
-     929.23
-    ],
     [
      "2026-05-01",
      984.61,
@@ -54044,7 +54034,7 @@
     ],
     [
      "2026-05-19",
-     1044.36,
+     1044.37,
      1063.27,
      1039.61,
      1061.16,
@@ -54246,7 +54236,7 @@
      "2026-06-17",
      950.3,
      953.9,
-     932.03,
+     932.04,
      936.33,
      955.86,
      963.75,
@@ -55411,6 +55401,16 @@
      1059.46,
      1009.64,
      953.86
+    ],
+    [
+     "2026-12-03",
+     1085.55,
+     1107.16,
+     1083.96,
+     1095.26,
+     1062.87,
+     1013.0,
+     955.27
     ]
    ]
   },
@@ -55419,20 +55419,20 @@
    "nombre": "NEAR",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 3.4592,
-   "cambio": 10.14,
+   "precio": 3.2958,
+   "cambio": -5.57,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 44.3,
-   "adx": 23.6,
+   "rsi": 55.5,
+   "adx": 22.5,
    "backtest": {
     "operaciones": 24,
     "acierto": 54.2,
     "factor_beneficio": 1.67,
     "r_promedio": 0.34,
     "retorno_estrategia": 27.0,
-    "retorno_comprar_mantener": -41.0,
+    "retorno_comprar_mantener": -34.5,
     "max_drawdown": 7.5,
     "desde": "2021-05-07",
     "ultimas": [
@@ -55495,16 +55495,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-07",
-     2.0504,
-     2.078,
-     1.9743,
-     1.9752,
-     1.988,
-     1.9728,
-     1.8009
-    ],
     [
      "2026-07-08",
      1.9752,
@@ -56986,14 +56976,24 @@
      3.0224
     ],
     [
+     "2026-12-03",
+     3.1408,
+     3.5501,
+     2.997,
+     3.4901,
+     3.2172,
+     3.528,
+     3.027
+    ],
+    [
      "2026-12-04",
      3.49,
      3.5071,
-     3.4548,
-     3.4592,
-     3.2143,
-     3.5268,
-     3.0267
+     3.2318,
+     3.2958,
+     3.2247,
+     3.5189,
+     3.0297
     ]
    ]
   },
@@ -57002,20 +57002,20 @@
    "nombre": "Plata ETF (SLV)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 40.25,
-   "cambio": 3.15,
+   "precio": 41.53,
+   "cambio": 3.18,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 40.5,
-   "adx": 37.2,
+   "rsi": 45.1,
+   "adx": 35.6,
    "backtest": {
     "operaciones": 16,
     "acierto": 62.5,
     "factor_beneficio": 1.63,
     "r_promedio": 0.46,
     "retorno_estrategia": 4.7,
-    "retorno_comprar_mantener": 152.8,
+    "retorno_comprar_mantener": 160.9,
     "max_drawdown": 2.9,
     "desde": "2019-09-30",
     "ultimas": [
@@ -57078,16 +57078,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     66.7,
-     66.81,
-     65.88,
-     66.66,
-     68.46,
-     69.64,
-     59.08
-    ],
     [
      "2026-05-01",
      67.58,
@@ -58577,6 +58567,16 @@
      41.78,
      46.78,
      54.54
+    ],
+    [
+     "2026-12-03",
+     41.57,
+     42.24,
+     41.48,
+     41.53,
+     41.75,
+     46.58,
+     54.41
     ]
    ]
   },
@@ -58585,20 +58585,20 @@
    "nombre": "Intuitive Surgical",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 420.49,
-   "cambio": 0.96,
+   "precio": 419.0,
+   "cambio": -0.35,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 46.1,
-   "adx": 14.8,
+   "rsi": 45.5,
+   "adx": 15.3,
    "backtest": {
     "operaciones": 27,
     "acierto": 63.0,
     "factor_beneficio": 1.59,
     "r_promedio": 0.21,
     "retorno_estrategia": 6.8,
-    "retorno_comprar_mantener": 133.6,
+    "retorno_comprar_mantener": 132.8,
     "max_drawdown": 2.8,
     "desde": "2019-09-30",
     "ultimas": [
@@ -58661,16 +58661,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     452.68,
-     458.29,
-     449.83,
-     457.61,
-     466.19,
-     476.84,
-     500.52
-    ],
     [
      "2026-05-01",
      458.86,
@@ -60160,6 +60150,16 @@
      428.84,
      424.6,
      431.08
+    ],
+    [
+     "2026-12-03",
+     411.68,
+     419.09,
+     408.66,
+     419.0,
+     427.9,
+     424.38,
+     430.96
     ]
    ]
   },
@@ -60168,20 +60168,20 @@
    "nombre": "Zoetis",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 78.0,
-   "cambio": -1.32,
+   "precio": 78.59,
+   "cambio": 0.76,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 43.4,
-   "adx": 26.8,
+   "rsi": 45.0,
+   "adx": 25.3,
    "backtest": {
     "operaciones": 18,
     "acierto": 66.7,
     "factor_beneficio": 1.53,
     "r_promedio": 0.27,
     "retorno_estrategia": 3.4,
-    "retorno_comprar_mantener": -32.6,
+    "retorno_comprar_mantener": -32.1,
     "max_drawdown": 2.8,
     "desde": "2019-09-30",
     "ultimas": [
@@ -60244,16 +60244,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     112.49,
-     113.97,
-     112.24,
-     113.41,
-     115.98,
-     117.72,
-     128.84
-    ],
     [
      "2026-05-01",
      114.64,
@@ -61743,6 +61733,16 @@
      80.97,
      79.35,
      88.98
+    ],
+    [
+     "2026-12-03",
+     76.82,
+     78.85,
+     76.4,
+     78.59,
+     80.74,
+     79.32,
+     88.88
     ]
    ]
   },
@@ -61751,20 +61751,20 @@
    "nombre": "S&P Global",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 468.0,
-   "cambio": 1.64,
+   "precio": 461.07,
+   "cambio": -1.48,
    "tendencia": "alcista",
-   "estado": "vigilando",
-   "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
-   "rsi": 59.7,
-   "adx": 31.4,
+   "estado": "en_operacion",
+   "nota": "Operación de compra abierta desde 2026-12-03",
+   "rsi": 54.3,
+   "adx": 30.4,
    "backtest": {
     "operaciones": 20,
     "acierto": 55.0,
     "factor_beneficio": 1.52,
     "r_promedio": 0.16,
     "retorno_estrategia": 4.3,
-    "retorno_comprar_mantener": 114.6,
+    "retorno_comprar_mantener": 111.5,
     "max_drawdown": 2.7,
     "desde": "2019-09-30",
     "ultimas": [
@@ -61827,16 +61827,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     405.03,
-     407.92,
-     400.96,
-     405.25,
-     407.86,
-     412.41,
-     444.45
-    ],
     [
      "2026-05-01",
      409.23,
@@ -63326,6 +63316,16 @@
      457.34,
      445.57,
      431.48
+    ],
+    [
+     "2026-12-03",
+     459.6,
+     462.08,
+     455.37,
+     461.07,
+     457.7,
+     446.17,
+     431.78
     ]
    ]
   },
@@ -63334,20 +63334,20 @@
    "nombre": "Goldman Sachs",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 846.95,
-   "cambio": 0.35,
+   "precio": 842.57,
+   "cambio": -0.52,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 47.0,
-   "adx": 22.9,
+   "rsi": 46.1,
+   "adx": 22.5,
    "backtest": {
     "operaciones": 31,
     "acierto": 54.8,
     "factor_beneficio": 1.47,
     "r_promedio": 0.23,
     "retorno_estrategia": 6.9,
-    "retorno_comprar_mantener": 383.8,
+    "retorno_comprar_mantener": 381.3,
     "max_drawdown": 3.2,
     "desde": "2019-09-30",
     "ultimas": [
@@ -63410,16 +63410,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     896.69,
-     914.01,
-     891.36,
-     909.84,
-     893.0,
-     874.01,
-     804.3
-    ],
     [
      "2026-05-01",
      902.59,
@@ -63543,7 +63533,7 @@
     [
      "2026-05-19",
      919.15,
-     925.48,
+     925.47,
      909.88,
      914.74,
      917.4,
@@ -64909,6 +64899,16 @@
      850.78,
      886.04,
      913.25
+    ],
+    [
+     "2026-12-03",
+     831.52,
+     848.48,
+     830.8,
+     842.57,
+     850.0,
+     884.34,
+     912.55
     ]
    ]
   },
@@ -64917,12 +64917,12 @@
    "nombre": "Chainlink",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 8.666,
-   "cambio": -1.92,
+   "precio": 8.368,
+   "cambio": -2.73,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 38.2,
+   "rsi": 35.4,
    "adx": 30.2,
    "backtest": {
     "operaciones": 35,
@@ -64930,7 +64930,7 @@
     "factor_beneficio": 1.47,
     "r_promedio": 0.25,
     "retorno_estrategia": 22.8,
-    "retorno_comprar_mantener": 289.6,
+    "retorno_comprar_mantener": 279.4,
     "max_drawdown": 11.7,
     "desde": "2019-06-27",
     "ultimas": [
@@ -64993,16 +64993,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-07",
-     8.0157,
-     8.0563,
-     7.8171,
-     7.8576,
-     7.784,
-     8.1595,
-     10.09
-    ],
     [
      "2026-07-08",
      7.8576,
@@ -66484,14 +66474,24 @@
      10.63
     ],
     [
+     "2026-12-03",
+     8.8353,
+     8.9253,
+     8.1982,
+     8.6029,
+     9.2332,
+     10.12,
+     10.61
+    ],
+    [
      "2026-12-04",
      8.603,
      8.6973,
-     8.5969,
-     8.666,
-     9.2393,
-     10.12,
-     10.61
+     8.3757,
+     8.368,
+     9.1508,
+     10.05,
+     10.58
     ]
    ]
   },
@@ -66500,20 +66500,20 @@
    "nombre": "Linde",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 523.16,
-   "cambio": -0.11,
+   "precio": 528.14,
+   "cambio": 1.26,
    "tendencia": "alcista",
    "estado": "en_operacion",
    "nota": "Operación de compra abierta desde 2026-11-30",
-   "rsi": 55.8,
-   "adx": 20.4,
+   "rsi": 60.0,
+   "adx": 20.0,
    "backtest": {
     "operaciones": 28,
     "acierto": 60.7,
     "factor_beneficio": 1.46,
     "r_promedio": 0.22,
     "retorno_estrategia": 4.4,
-    "retorno_comprar_mantener": 198.5,
+    "retorno_comprar_mantener": 202.2,
     "max_drawdown": 3.6,
     "desde": "2019-09-30",
     "ultimas": [
@@ -66577,1504 +66577,1504 @@
    },
    "velas": [
     [
-     "2026-04-30",
-     498.76,
-     504.39,
-     496.45,
-     497.92,
-     497.95,
-     488.25,
-     461.79
-    ],
-    [
      "2026-05-01",
-     500.13,
-     517.93,
-     498.78,
-     504.66,
-     498.59,
-     488.9,
-     462.22
+     498.6,
+     516.35,
+     497.25,
+     503.11,
+     497.06,
+     487.4,
+     460.8
     ],
     [
      "2026-05-04",
-     500.34,
-     503.05,
-     489.35,
-     490.38,
-     497.81,
-     488.96,
-     462.5
+     498.81,
+     501.51,
+     487.85,
+     488.88,
+     496.28,
+     487.46,
+     461.08
     ],
     [
      "2026-05-05",
-     491.41,
-     499.98,
-     487.25,
-     497.08,
-     497.74,
-     489.27,
-     462.84
+     489.91,
+     498.45,
+     485.76,
+     495.56,
+     496.21,
+     487.78,
+     461.43
     ],
     [
      "2026-05-06",
-     494.33,
-     501.92,
-     493.88,
-     498.65,
-     497.82,
-     489.64,
-     463.2
+     492.82,
+     500.39,
+     492.37,
+     497.12,
+     496.3,
+     488.14,
+     461.78
     ],
     [
      "2026-05-07",
-     497.71,
-     500.5,
-     490.34,
-     490.68,
-     497.14,
-     489.68,
-     463.47
+     496.19,
+     498.97,
+     488.84,
+     489.18,
+     495.62,
+     488.18,
+     462.05
     ],
     [
      "2026-05-08",
-     490.83,
-     494.38,
-     489.1,
-     489.99,
-     496.46,
-     489.69,
-     463.74
+     489.33,
+     492.87,
+     487.6,
+     488.49,
+     494.94,
+     488.2,
+     462.32
     ],
     [
      "2026-05-11",
-     490.74,
-     502.96,
-     490.68,
-     501.16,
-     496.91,
-     490.14,
-     464.11
+     489.24,
+     501.42,
+     489.18,
+     499.63,
+     495.39,
+     488.64,
+     462.69
     ],
     [
      "2026-05-12",
-     500.95,
-     502.53,
-     493.55,
-     500.63,
-     497.26,
-     490.55,
-     464.47
+     499.42,
+     500.99,
+     492.04,
+     499.1,
+     495.74,
+     489.05,
+     463.05
     ],
     [
      "2026-05-13",
-     500.97,
-     512.44,
-     500.44,
-     509.96,
-     498.47,
-     491.32,
-     464.92
+     499.44,
+     510.87,
+     498.91,
+     508.4,
+     496.95,
+     489.81,
+     463.5
     ],
     [
      "2026-05-14",
-     510.75,
-     511.48,
-     505.02,
-     508.36,
-     499.42,
-     491.98,
-     465.36
+     509.19,
+     509.92,
+     503.48,
+     506.81,
+     497.89,
+     490.48,
+     463.93
     ],
     [
      "2026-05-15",
-     513.45,
-     513.69,
-     500.89,
-     502.86,
-     499.74,
-     492.41,
-     465.73
+     511.88,
+     512.12,
+     499.36,
+     501.32,
+     498.21,
+     490.9,
+     464.31
     ],
     [
      "2026-05-18",
-     503.17,
-     510.83,
-     501.41,
-     507.58,
-     500.49,
-     493.01,
-     466.15
+     501.63,
+     509.26,
+     499.87,
+     506.03,
+     498.96,
+     491.5,
+     464.72
     ],
     [
      "2026-05-19",
-     505.44,
-     507.09,
-     501.56,
-     502.82,
-     500.71,
-     493.39,
-     466.51
+     503.9,
+     505.54,
+     500.02,
+     501.28,
+     499.18,
+     491.88,
+     465.08
     ],
     [
      "2026-05-20",
-     497.09,
-     509.1,
-     496.76,
-     503.38,
-     500.96,
-     493.78,
-     466.88
+     495.57,
+     507.54,
+     495.24,
+     501.84,
+     499.43,
+     492.27,
+     465.45
     ],
     [
      "2026-05-21",
-     506.19,
-     513.21,
-     502.5,
-     511.2,
-     501.94,
-     494.47,
-     467.32
+     504.64,
+     511.64,
+     500.96,
+     509.64,
+     500.41,
+     492.95,
+     465.89
     ],
     [
      "2026-05-22",
-     513.7,
-     517.88,
-     511.67,
-     514.25,
-     503.11,
-     495.24,
-     467.79
+     512.13,
+     516.3,
+     510.11,
+     512.68,
+     501.57,
+     493.73,
+     466.36
     ],
     [
      "2026-05-26",
-     514.52,
-     515.75,
-     509.4,
-     511.66,
-     503.93,
-     495.89,
-     468.22
+     512.95,
+     514.17,
+     507.84,
+     510.1,
+     502.39,
+     494.37,
+     466.79
     ],
     [
      "2026-05-27",
-     509.68,
-     512.53,
-     504.43,
-     504.61,
-     503.99,
-     496.23,
-     468.58
+     508.13,
+     510.96,
+     502.89,
+     503.06,
+     502.45,
+     494.71,
+     467.15
     ],
     [
      "2026-05-28",
-     504.58,
-     504.98,
-     495.38,
-     498.76,
-     503.49,
-     496.33,
-     468.88
+     503.03,
+     503.44,
+     493.86,
+     497.23,
+     501.95,
+     494.81,
+     467.45
     ],
     [
      "2026-05-29",
-     496.79,
-     499.3,
-     492.15,
-     494.49,
-     502.64,
-     496.25,
-     469.14
+     495.27,
+     497.77,
+     490.64,
+     492.98,
+     501.1,
+     494.74,
+     467.7
     ],
     [
      "2026-06-01",
-     492.96,
-     495.14,
-     485.74,
-     494.21,
-     501.83,
-     496.17,
-     469.39
+     491.45,
+     493.62,
+     484.25,
+     492.7,
+     500.3,
+     494.66,
+     467.95
     ],
     [
      "2026-06-02",
-     490.3,
-     496.58,
-     487.29,
-     492.72,
-     500.97,
-     496.04,
-     469.62
+     488.8,
+     495.06,
+     485.8,
+     491.22,
+     499.43,
+     494.52,
+     468.19
     ],
     [
      "2026-06-03",
-     494.95,
-     508.92,
-     492.95,
-     504.31,
-     501.28,
-     496.36,
-     469.97
+     493.44,
+     507.36,
+     491.45,
+     502.77,
+     499.75,
+     494.85,
+     468.53
     ],
     [
      "2026-06-04",
-     506.94,
-     510.48,
-     502.85,
-     505.78,
-     501.71,
-     496.73,
-     470.32
+     505.39,
+     508.92,
+     501.32,
+     504.24,
+     500.18,
+     495.21,
+     468.88
     ],
     [
      "2026-06-05",
-     510.61,
-     515.92,
-     505.36,
-     506.23,
-     502.14,
-     497.11,
-     470.68
+     509.05,
+     514.34,
+     503.81,
+     504.68,
+     500.61,
+     495.59,
+     469.24
     ],
     [
      "2026-06-08",
-     505.47,
-     508.6,
-     498.31,
-     500.27,
-     501.97,
-     497.23,
-     470.97
+     503.92,
+     507.04,
+     496.78,
+     498.74,
+     500.43,
+     495.71,
+     469.53
     ],
     [
      "2026-06-09",
-     506.28,
-     515.38,
-     504.7,
-     513.9,
-     503.1,
-     497.88,
-     471.4
+     504.73,
+     513.81,
+     503.15,
+     512.33,
+     501.56,
+     496.36,
+     469.96
     ],
     [
      "2026-06-10",
-     520.54,
-     521.17,
-     503.31,
-     507.49,
-     503.52,
-     498.26,
-     471.76
+     518.94,
+     519.58,
+     501.77,
+     505.94,
+     501.98,
+     496.74,
+     470.32
     ],
     [
      "2026-06-11",
-     512.33,
-     516.89,
-     510.32,
-     513.75,
-     504.49,
-     498.87,
-     472.18
+     510.77,
+     515.31,
+     508.76,
+     512.18,
+     502.95,
+     497.34,
+     470.73
     ],
     [
      "2026-06-12",
-     516.7,
-     524.09,
-     515.49,
-     521.85,
-     506.15,
-     499.77,
-     472.67
+     515.12,
+     522.49,
+     513.92,
+     520.26,
+     504.6,
+     498.24,
+     471.23
     ],
     [
      "2026-06-15",
-     517.37,
-     524.14,
-     516.07,
-     519.77,
-     507.44,
-     500.55,
-     473.14
+     515.78,
+     522.54,
+     514.49,
+     518.18,
+     505.89,
+     499.02,
+     471.69
     ],
     [
      "2026-06-16",
-     518.85,
-     521.92,
-     511.88,
-     516.47,
-     508.3,
-     501.18,
-     473.57
+     517.26,
+     520.33,
+     510.32,
+     514.89,
+     506.75,
+     499.64,
+     472.12
     ],
     [
      "2026-06-17",
-     512.34,
-     517.89,
-     509.73,
-     514.16,
-     508.86,
-     501.69,
-     473.98
+     510.78,
+     516.31,
+     508.17,
+     512.58,
+     507.3,
+     500.15,
+     472.53
     ],
     [
      "2026-06-18",
-     514.36,
-     517.14,
-     509.48,
-     510.47,
-     509.01,
-     502.03,
-     474.34
+     512.78,
+     515.56,
+     507.92,
+     508.91,
+     507.46,
+     500.5,
+     472.89
     ],
     [
      "2026-06-22",
-     506.3,
-     516.29,
-     505.46,
-     515.01,
-     509.59,
-     502.54,
-     474.74
+     504.75,
+     514.71,
+     503.91,
+     513.44,
+     508.03,
+     501.0,
+     473.29
     ],
     [
      "2026-06-23",
-     522.16,
-     522.16,
-     507.06,
-     510.58,
-     509.68,
-     502.86,
-     475.1
+     520.56,
+     520.56,
+     505.51,
+     509.02,
+     508.12,
+     501.32,
+     473.65
     ],
     [
      "2026-06-24",
-     513.07,
-     520.97,
-     512.71,
-     514.04,
-     510.1,
-     503.29,
-     475.49
+     511.5,
+     519.38,
+     511.14,
+     512.47,
+     508.54,
+     501.75,
+     474.03
     ],
     [
      "2026-06-25",
-     513.6,
-     526.21,
-     512.11,
-     520.57,
-     511.09,
-     503.97,
-     475.94
+     512.03,
+     524.6,
+     510.55,
+     518.97,
+     509.53,
+     502.43,
+     474.48
     ],
     [
      "2026-06-26",
-     519.29,
-     523.28,
-     516.66,
-     517.91,
-     511.74,
-     504.52,
-     476.35
+     517.7,
+     521.68,
+     515.08,
+     516.33,
+     510.18,
+     502.97,
+     474.9
     ],
     [
      "2026-06-29",
-     517.42,
-     517.97,
-     505.12,
-     509.38,
-     511.52,
-     504.71,
-     476.68
+     515.83,
+     516.39,
+     503.57,
+     507.82,
+     509.95,
+     503.16,
+     475.23
     ],
     [
      "2026-06-30",
-     510.68,
-     520.87,
-     509.89,
-     517.24,
-     512.06,
-     505.2,
-     477.09
+     509.12,
+     519.28,
+     508.33,
+     515.65,
+     510.5,
+     503.65,
+     475.63
     ],
     [
      "2026-07-01",
-     523.59,
-     537.18,
-     515.3,
-     531.8,
-     513.94,
-     506.24,
-     477.63
+     521.98,
+     535.54,
+     513.73,
+     530.17,
+     512.37,
+     504.69,
+     476.17
     ],
     [
      "2026-07-02",
-     533.69,
-     545.42,
-     531.21,
-     544.85,
-     516.88,
-     507.76,
-     478.3
+     532.06,
+     543.76,
+     529.59,
+     543.18,
+     515.3,
+     506.2,
+     476.84
     ],
     [
      "2026-07-06",
-     541.94,
-     542.32,
-     529.46,
-     538.75,
-     518.97,
-     508.97,
-     478.9
+     540.28,
+     540.67,
+     527.84,
+     537.1,
+     517.38,
+     507.42,
+     477.44
     ],
     [
      "2026-07-07",
-     545.19,
-     546.4,
-     533.6,
-     536.46,
-     520.63,
-     510.05,
-     479.47
+     543.53,
+     544.73,
+     531.97,
+     534.82,
+     519.04,
+     508.49,
+     478.01
     ],
     [
      "2026-07-08",
-     534.36,
-     535.29,
-     524.47,
-     525.94,
-     521.14,
-     510.67,
-     479.94
+     532.73,
+     533.65,
+     522.87,
+     524.33,
+     519.54,
+     509.11,
+     478.47
     ],
     [
      "2026-07-09",
-     524.27,
-     526.11,
-     517.31,
-     523.83,
-     521.4,
-     511.19,
-     480.37
+     522.67,
+     524.5,
+     515.72,
+     522.23,
+     519.8,
+     509.63,
+     478.9
     ],
     [
      "2026-07-10",
-     523.35,
-     530.96,
-     521.76,
-     528.05,
-     522.03,
-     511.85,
-     480.85
+     521.75,
+     529.34,
+     520.17,
+     526.44,
+     520.43,
+     510.29,
+     479.38
     ],
     [
      "2026-07-13",
-     529.18,
-     530.7,
-     519.77,
-     522.34,
-     522.06,
-     512.26,
-     481.26
+     527.56,
+     529.08,
+     518.18,
+     520.74,
+     520.46,
+     510.7,
+     479.79
     ],
     [
      "2026-07-14",
-     522.68,
-     529.88,
-     519.29,
-     520.82,
-     521.94,
-     512.6,
-     481.65
+     521.08,
+     528.25,
+     517.7,
+     519.23,
+     520.34,
+     511.03,
+     480.18
     ],
     [
      "2026-07-15",
-     516.94,
-     519.4,
-     511.71,
-     512.46,
-     521.04,
-     512.59,
-     481.96
+     515.36,
+     517.81,
+     510.15,
+     510.9,
+     519.45,
+     511.02,
+     480.49
     ],
     [
      "2026-07-16",
-     511.56,
-     520.45,
-     508.99,
-     519.03,
-     520.85,
-     512.84,
-     482.33
+     509.99,
+     518.85,
+     507.44,
+     517.44,
+     519.25,
+     511.28,
+     480.85
     ],
     [
      "2026-07-17",
-     520.47,
-     525.73,
-     510.02,
-     511.54,
-     519.96,
-     512.79,
-     482.62
+     518.87,
+     524.12,
+     508.46,
+     509.97,
+     518.37,
+     511.23,
+     481.14
     ],
     [
      "2026-07-20",
-     511.89,
-     514.8,
-     509.26,
-     510.37,
-     519.05,
-     512.7,
-     482.9
+     510.33,
+     513.23,
+     507.71,
+     508.81,
+     517.46,
+     511.13,
+     481.42
     ],
     [
      "2026-07-21",
-     510.22,
-     511.15,
-     501.21,
-     503.37,
-     517.55,
-     512.33,
-     483.1
+     508.66,
+     509.58,
+     499.68,
+     501.83,
+     515.97,
+     510.77,
+     481.62
     ],
     [
      "2026-07-22",
-     505.19,
-     509.28,
-     503.44,
-     507.0,
-     516.55,
-     512.12,
-     483.34
-    ],
-    [
-     "2026-07-23",
-     502.22,
-     509.24,
-     500.45,
-     504.66,
-     515.42,
-     511.83,
-     483.55
-    ],
-    [
-     "2026-07-24",
-     503.79,
-     511.24,
-     503.23,
-     510.6,
-     514.96,
-     511.78,
-     483.82
-    ],
-    [
-     "2026-07-27",
-     511.65,
-     513.31,
-     504.81,
-     505.36,
-     514.04,
-     511.53,
-     484.03
-    ],
-    [
-     "2026-07-28",
-     510.38,
-     520.29,
-     508.32,
-     509.5,
-     513.61,
-     511.45,
-     484.29
-    ],
-    [
-     "2026-07-29",
-     510.1,
-     511.96,
-     503.48,
-     509.49,
-     513.22,
-     511.37,
-     484.54
-    ],
-    [
-     "2026-07-30",
-     508.74,
-     513.09,
-     500.97,
-     506.97,
-     512.62,
-     511.2,
-     484.76
-    ],
-    [
-     "2026-07-31",
-     473.42,
-     482.36,
-     465.35,
-     476.81,
-     509.21,
-     509.85,
-     484.68
-    ],
-    [
-     "2026-08-03",
-     481.48,
-     483.41,
-     474.85,
-     478.88,
-     506.32,
-     508.64,
-     484.62
-    ],
-    [
-     "2026-08-04",
-     480.41,
-     484.01,
-     476.93,
-     483.05,
-     504.11,
-     507.63,
-     484.61
-    ],
-    [
-     "2026-08-05",
-     488.82,
-     493.11,
-     487.12,
-     489.44,
-     502.71,
-     506.92,
-     484.66
-    ],
-    [
-     "2026-08-06",
-     496.3,
-     497.54,
-     487.74,
-     488.5,
-     501.36,
-     506.2,
-     484.69
-    ],
-    [
-     "2026-08-07",
-     484.98,
-     491.42,
-     484.6,
-     488.37,
-     500.12,
-     505.5,
-     484.73
-    ],
-    [
-     "2026-08-10",
-     487.68,
-     490.96,
-     485.42,
-     490.84,
-     499.24,
-     504.92,
-     484.79
-    ],
-    [
-     "2026-08-11",
-     489.43,
-     494.33,
-     488.37,
-     488.92,
-     498.25,
-     504.3,
-     484.83
-    ],
-    [
-     "2026-08-12",
-     486.25,
-     488.73,
-     477.18,
-     477.86,
-     496.31,
-     503.26,
-     484.76
-    ],
-    [
-     "2026-08-13",
-     478.28,
-     481.7,
-     474.19,
-     476.63,
-     494.44,
-     502.22,
-     484.68
-    ],
-    [
-     "2026-08-14",
-     477.52,
-     481.9,
-     475.56,
-     481.16,
-     493.17,
-     501.39,
-     484.65
-    ],
-    [
-     "2026-08-17",
-     480.42,
-     480.79,
-     471.5,
-     472.77,
-     491.23,
-     500.27,
-     484.53
-    ],
-    [
-     "2026-08-18",
-     480.09,
-     481.89,
-     476.14,
-     477.14,
-     489.89,
-     499.36,
-     484.46
-    ],
-    [
-     "2026-08-19",
-     476.92,
-     482.38,
-     476.43,
-     479.55,
-     488.9,
-     498.58,
-     484.41
-    ],
-    [
-     "2026-08-20",
-     479.67,
-     488.19,
-     477.8,
-     479.71,
-     488.03,
-     497.84,
-     484.36
-    ],
-    [
-     "2026-08-21",
-     484.75,
-     490.16,
-     480.89,
-     485.97,
-     487.83,
-     497.38,
-     484.38
-    ],
-    [
-     "2026-08-24",
-     486.84,
-     489.88,
-     483.41,
-     488.42,
-     487.89,
-     497.03,
-     484.42
-    ],
-    [
-     "2026-08-25",
-     487.59,
-     489.01,
-     483.53,
-     485.6,
-     487.67,
-     496.58,
-     484.43
-    ],
-    [
-     "2026-08-26",
-     486.95,
-     492.88,
-     486.41,
-     488.72,
-     487.77,
-     496.27,
-     484.47
-    ],
-    [
-     "2026-08-27",
-     482.98,
-     485.09,
-     479.42,
-     483.76,
-     487.39,
-     495.78,
-     484.46
-    ],
-    [
-     "2026-08-28",
-     485.4,
-     487.99,
-     485.1,
-     487.9,
-     487.44,
-     495.47,
-     484.5
-    ],
-    [
-     "2026-08-31",
-     487.44,
-     490.87,
-     484.85,
-     487.97,
-     487.49,
-     495.18,
-     484.53
-    ],
-    [
-     "2026-09-01",
-     486.9,
-     487.36,
-     480.58,
-     485.16,
-     487.27,
-     494.78,
-     484.54
-    ],
-    [
-     "2026-09-02",
-     486.39,
-     489.37,
-     483.93,
-     485.85,
-     487.13,
-     494.43,
-     484.55
-    ],
-    [
-     "2026-09-03",
-     487.9,
-     491.98,
-     480.05,
-     482.19,
-     486.66,
-     493.95,
-     484.53
-    ],
-    [
-     "2026-09-04",
-     479.25,
-     482.96,
-     476.48,
-     477.57,
-     485.8,
-     493.31,
-     484.46
-    ],
-    [
-     "2026-09-08",
-     474.01,
-     474.01,
-     466.0,
-     468.38,
-     484.14,
-     492.33,
-     484.3
-    ],
-    [
-     "2026-09-09",
-     468.38,
-     468.38,
-     463.37,
-     466.65,
-     482.47,
-     491.33,
-     484.12
-    ],
-    [
-     "2026-09-10",
-     465.41,
-     467.13,
-     460.2,
-     461.62,
-     480.49,
-     490.16,
-     483.9
-    ],
-    [
-     "2026-09-11",
-     462.83,
-     467.66,
-     460.69,
-     466.22,
-     479.13,
-     489.22,
-     483.72
-    ],
-    [
-     "2026-09-14",
-     467.88,
-     467.88,
-     461.35,
-     464.41,
-     477.73,
-     488.25,
-     483.53
-    ],
-    [
-     "2026-09-15",
-     462.19,
-     464.04,
-     459.58,
-     462.96,
-     476.32,
-     487.26,
-     483.33
-    ],
-    [
-     "2026-09-16",
-     462.86,
-     466.24,
-     459.77,
-     462.09,
-     474.96,
-     486.27,
-     483.12
-    ],
-    [
-     "2026-09-17",
-     461.32,
-     462.96,
-     455.7,
-     458.48,
-     473.39,
-     485.18,
-     482.87
-    ],
-    [
-     "2026-09-18",
-     458.38,
-     461.7,
-     454.19,
-     460.4,
-     472.16,
-     484.21,
-     482.65
-    ],
-    [
-     "2026-09-21",
-     460.87,
-     461.43,
-     456.41,
-     457.5,
-     470.76,
-     483.16,
-     482.4
-    ],
-    [
-     "2026-09-22",
-     458.06,
-     465.95,
-     455.27,
-     464.91,
-     470.2,
-     482.45,
-     482.22
-    ],
-    [
-     "2026-09-23",
-     463.83,
-     472.59,
-     463.01,
-     469.72,
-     470.16,
-     481.95,
-     482.1
-    ],
-    [
-     "2026-09-24",
-     470.0,
-     472.27,
-     466.4,
-     468.14,
-     469.97,
-     481.41,
-     481.96
-    ],
-    [
-     "2026-09-25",
-     465.75,
-     470.44,
-     465.75,
-     469.89,
-     469.96,
-     480.95,
-     481.84
-    ],
-    [
-     "2026-09-28",
-     467.38,
-     474.05,
-     465.01,
-     472.04,
-     470.16,
-     480.6,
-     481.74
-    ],
-    [
-     "2026-09-29",
-     472.9,
-     477.52,
-     471.4,
-     473.37,
-     470.46,
-     480.32,
-     481.66
-    ],
-    [
-     "2026-09-30",
-     476.19,
-     480.56,
-     474.55,
-     474.65,
-     470.86,
-     480.1,
-     481.59
-    ],
-    [
-     "2026-10-01",
-     472.0,
-     472.0,
-     462.37,
-     469.45,
-     470.73,
-     479.68,
-     481.47
-    ],
-    [
-     "2026-10-02",
-     472.48,
-     483.41,
-     470.55,
-     479.48,
-     471.56,
-     479.67,
-     481.45
-    ],
-    [
-     "2026-10-05",
-     480.09,
-     485.94,
-     476.58,
-     482.38,
-     472.59,
-     479.78,
-     481.46
-    ],
-    [
-     "2026-10-06",
-     482.87,
-     492.1,
-     482.69,
-     489.95,
-     474.24,
-     480.18,
-     481.54
-    ],
-    [
-     "2026-10-07",
-     490.54,
-     490.55,
-     483.69,
-     483.98,
-     475.17,
-     480.33,
-     481.57
-    ],
-    [
-     "2026-10-08",
-     484.43,
-     486.67,
-     480.22,
-     481.7,
-     475.79,
-     480.38,
-     481.57
-    ],
-    [
-     "2026-10-09",
-     479.05,
-     485.83,
-     479.0,
-     483.73,
-     476.55,
-     480.51,
-     481.59
-    ],
-    [
-     "2026-10-12",
-     483.09,
-     490.99,
-     482.51,
-     487.35,
-     477.58,
-     480.78,
-     481.65
-    ],
-    [
-     "2026-10-13",
-     491.38,
-     494.13,
-     489.2,
-     492.11,
-     478.96,
-     481.22,
-     481.75
-    ],
-    [
-     "2026-10-14",
-     493.58,
-     494.23,
-     489.11,
-     492.7,
-     480.27,
-     481.67,
+     503.64,
+     507.73,
+     501.9,
+     505.45,
+     514.97,
+     510.56,
      481.86
     ],
     [
-     "2026-10-15",
-     496.76,
-     499.2,
-     492.88,
-     493.22,
-     481.5,
-     482.13,
-     481.97
+     "2026-07-23",
+     500.68,
+     507.69,
+     498.92,
+     503.11,
+     513.84,
+     510.27,
+     482.07
     ],
     [
-     "2026-10-16",
-     492.74,
-     502.14,
-     492.74,
-     498.43,
+     "2026-07-24",
+     502.25,
+     509.67,
+     501.69,
+     509.04,
+     513.38,
+     510.22,
+     482.34
+    ],
+    [
+     "2026-07-27",
+     510.08,
+     511.74,
+     503.26,
+     503.81,
+     512.47,
+     509.97,
+     482.55
+    ],
+    [
+     "2026-07-28",
+     508.82,
+     518.7,
+     506.76,
+     507.94,
+     512.04,
+     509.89,
+     482.81
+    ],
+    [
+     "2026-07-29",
+     508.54,
+     510.4,
+     501.94,
+     507.93,
+     511.65,
+     509.81,
+     483.06
+    ],
+    [
+     "2026-07-30",
+     507.19,
+     511.52,
+     499.44,
+     505.42,
+     511.06,
+     509.64,
+     483.28
+    ],
+    [
+     "2026-07-31",
+     471.97,
+     480.89,
+     463.92,
+     475.35,
+     507.66,
+     508.29,
+     483.2
+    ],
+    [
+     "2026-08-03",
+     480.01,
+     481.93,
+     473.39,
+     477.42,
+     504.78,
+     507.08,
+     483.14
+    ],
+    [
+     "2026-08-04",
+     478.94,
+     482.53,
+     475.47,
+     481.57,
+     502.57,
+     506.08,
+     483.13
+    ],
+    [
+     "2026-08-05",
+     487.33,
+     491.6,
+     485.63,
+     487.94,
+     501.17,
+     505.37,
+     483.17
+    ],
+    [
+     "2026-08-06",
+     494.78,
+     496.02,
+     486.25,
+     487.01,
+     499.82,
+     504.65,
+     483.21
+    ],
+    [
+     "2026-08-07",
+     483.5,
+     489.92,
      483.12,
-     482.77,
-     482.14
-    ],
-    [
-     "2026-10-19",
-     497.97,
-     504.85,
-     497.76,
-     503.44,
-     485.05,
-     483.58,
-     482.35
-    ],
-    [
-     "2026-10-20",
-     505.36,
-     506.38,
-     496.68,
-     501.89,
-     486.65,
-     484.3,
-     482.54
-    ],
-    [
-     "2026-10-21",
-     497.25,
-     502.18,
-     496.68,
-     500.57,
-     487.98,
-     484.93,
-     482.72
-    ],
-    [
-     "2026-10-22",
-     500.85,
-     510.84,
-     500.29,
-     510.36,
-     490.11,
-     485.93,
-     483.0
-    ],
-    [
-     "2026-10-23",
-     509.7,
-     512.49,
-     505.29,
-     508.83,
-     491.89,
-     486.83,
+     486.88,
+     498.59,
+     503.95,
      483.25
     ],
     [
+     "2026-08-10",
+     486.19,
+     489.46,
+     483.94,
+     489.34,
+     497.71,
+     503.38,
+     483.31
+    ],
+    [
+     "2026-08-11",
+     487.93,
+     492.82,
+     486.88,
+     487.42,
+     496.73,
+     502.75,
+     483.35
+    ],
+    [
+     "2026-08-12",
+     484.76,
+     487.24,
+     475.72,
+     476.39,
+     494.79,
+     501.72,
+     483.28
+    ],
+    [
+     "2026-08-13",
+     476.82,
+     480.23,
+     472.74,
+     475.17,
+     492.93,
+     500.68,
+     483.2
+    ],
+    [
+     "2026-08-14",
+     476.06,
+     480.43,
+     474.11,
+     479.68,
+     491.66,
+     499.86,
+     483.17
+    ],
+    [
+     "2026-08-17",
+     478.95,
+     479.32,
+     470.06,
+     471.33,
+     489.73,
+     498.74,
+     483.05
+    ],
+    [
+     "2026-08-18",
+     478.62,
+     480.42,
+     474.69,
+     475.68,
+     488.39,
+     497.83,
+     482.97
+    ],
+    [
+     "2026-08-19",
+     475.46,
+     480.91,
+     474.97,
+     478.08,
+     487.41,
+     497.06,
+     482.93
+    ],
+    [
+     "2026-08-20",
+     478.2,
+     486.7,
+     476.34,
+     478.24,
+     486.54,
+     496.32,
+     482.88
+    ],
+    [
+     "2026-08-21",
+     483.27,
+     488.66,
+     479.42,
+     484.48,
+     486.34,
+     495.86,
+     482.9
+    ],
+    [
+     "2026-08-24",
+     485.35,
+     488.38,
+     481.93,
+     486.93,
+     486.4,
+     495.51,
+     482.94
+    ],
+    [
+     "2026-08-25",
+     486.1,
+     487.51,
+     482.05,
+     484.12,
+     486.18,
+     495.06,
+     482.95
+    ],
+    [
+     "2026-08-26",
+     485.46,
+     491.37,
+     484.92,
+     487.23,
+     486.28,
+     494.75,
+     482.99
+    ],
+    [
+     "2026-08-27",
+     481.5,
+     483.61,
+     477.95,
+     482.28,
+     485.9,
+     494.26,
+     482.98
+    ],
+    [
+     "2026-08-28",
+     483.92,
+     486.5,
+     483.62,
+     486.41,
+     485.95,
+     493.96,
+     483.02
+    ],
+    [
+     "2026-08-31",
+     485.95,
+     489.37,
+     483.37,
+     486.48,
+     486.0,
+     493.66,
+     483.05
+    ],
+    [
+     "2026-09-01",
+     485.41,
+     485.86,
+     479.11,
+     483.68,
+     485.78,
+     493.27,
+     483.06
+    ],
+    [
+     "2026-09-02",
+     484.9,
+     487.87,
+     482.45,
+     484.36,
+     485.64,
+     492.92,
+     483.07
+    ],
+    [
+     "2026-09-03",
+     486.41,
+     490.48,
+     478.58,
+     480.72,
+     485.17,
+     492.44,
+     483.05
+    ],
+    [
+     "2026-09-04",
+     477.78,
+     481.48,
+     475.02,
+     476.11,
+     484.31,
+     491.8,
+     482.98
+    ],
+    [
+     "2026-09-08",
+     472.56,
+     472.56,
+     464.57,
+     466.95,
+     482.66,
+     490.83,
+     482.82
+    ],
+    [
+     "2026-09-09",
+     466.95,
+     466.95,
+     461.95,
+     465.22,
+     481.0,
+     489.82,
+     482.64
+    ],
+    [
+     "2026-09-10",
+     463.99,
+     465.7,
+     458.79,
+     460.21,
+     479.02,
+     488.66,
+     482.42
+    ],
+    [
+     "2026-09-11",
+     461.41,
+     466.23,
+     459.28,
+     464.79,
+     477.66,
+     487.73,
+     482.24
+    ],
+    [
+     "2026-09-14",
+     466.45,
+     466.45,
+     459.94,
+     462.99,
+     476.26,
+     486.76,
+     482.05
+    ],
+    [
+     "2026-09-15",
+     460.78,
+     462.62,
+     458.17,
+     461.54,
+     474.86,
+     485.77,
+     481.85
+    ],
+    [
+     "2026-09-16",
+     461.44,
+     464.81,
+     458.36,
+     460.68,
+     473.51,
+     484.78,
+     481.64
+    ],
+    [
+     "2026-09-17",
+     459.91,
+     461.54,
+     454.31,
+     457.08,
+     471.95,
+     483.7,
+     481.39
+    ],
+    [
+     "2026-09-18",
+     456.98,
+     460.29,
+     452.8,
+     458.99,
+     470.71,
+     482.73,
+     481.17
+    ],
+    [
+     "2026-09-21",
+     459.46,
+     460.02,
+     455.01,
+     456.1,
+     469.32,
+     481.68,
+     480.92
+    ],
+    [
+     "2026-09-22",
+     456.66,
+     464.52,
+     453.88,
+     463.49,
+     468.77,
+     480.97,
+     480.75
+    ],
+    [
+     "2026-09-23",
+     462.41,
+     471.14,
+     461.59,
+     468.28,
+     468.72,
+     480.47,
+     480.62
+    ],
+    [
+     "2026-09-24",
+     468.56,
+     470.83,
+     464.97,
+     466.71,
+     468.53,
+     479.93,
+     480.49
+    ],
+    [
+     "2026-09-25",
+     464.33,
+     469.0,
+     464.33,
+     468.45,
+     468.52,
+     479.48,
+     480.37
+    ],
+    [
+     "2026-09-28",
+     465.95,
+     472.6,
+     463.59,
+     470.6,
+     468.72,
+     479.13,
+     480.27
+    ],
+    [
+     "2026-09-29",
+     471.45,
+     476.06,
+     469.96,
+     471.92,
+     469.02,
+     478.85,
+     480.19
+    ],
+    [
+     "2026-09-30",
+     474.73,
+     479.09,
+     473.1,
+     473.2,
+     469.42,
+     478.63,
+     480.12
+    ],
+    [
+     "2026-10-01",
+     470.56,
+     470.56,
+     460.96,
+     468.01,
+     469.29,
+     478.21,
+     480.0
+    ],
+    [
+     "2026-10-02",
+     471.04,
+     481.93,
+     469.11,
+     478.01,
+     470.12,
+     478.21,
+     479.98
+    ],
+    [
+     "2026-10-05",
+     478.62,
+     484.45,
+     475.12,
+     480.9,
+     471.15,
+     478.31,
+     479.99
+    ],
+    [
+     "2026-10-06",
+     481.39,
+     490.6,
+     481.21,
+     488.45,
+     472.79,
+     478.71,
+     480.07
+    ],
+    [
+     "2026-10-07",
+     489.04,
+     489.05,
+     482.21,
+     482.5,
+     473.72,
+     478.86,
+     480.09
+    ],
+    [
+     "2026-10-08",
+     482.95,
+     485.18,
+     478.75,
+     480.23,
+     474.34,
+     478.91,
+     480.09
+    ],
+    [
+     "2026-10-09",
+     477.58,
+     484.34,
+     477.54,
+     482.25,
+     475.09,
+     479.04,
+     480.12
+    ],
+    [
+     "2026-10-12",
+     481.61,
+     489.49,
+     481.03,
+     485.86,
+     476.12,
+     479.31,
+     480.17
+    ],
+    [
+     "2026-10-13",
+     489.88,
+     492.62,
+     487.7,
+     490.6,
+     477.5,
+     479.75,
+     480.28
+    ],
+    [
+     "2026-10-14",
+     492.07,
+     492.72,
+     487.61,
+     491.19,
+     478.8,
+     480.2,
+     480.39
+    ],
+    [
+     "2026-10-15",
+     495.24,
+     497.67,
+     491.37,
+     491.71,
+     480.03,
+     480.65,
+     480.5
+    ],
+    [
+     "2026-10-16",
+     491.23,
+     500.6,
+     491.23,
+     496.91,
+     481.64,
+     481.29,
+     480.66
+    ],
+    [
+     "2026-10-19",
+     496.45,
+     503.31,
+     496.24,
+     501.9,
+     483.57,
+     482.1,
+     480.87
+    ],
+    [
+     "2026-10-20",
+     503.81,
+     504.83,
+     495.16,
+     500.36,
+     485.17,
+     482.81,
+     481.07
+    ],
+    [
+     "2026-10-21",
+     495.73,
+     500.64,
+     495.16,
+     499.04,
+     486.49,
+     483.45,
+     481.25
+    ],
+    [
+     "2026-10-22",
+     499.32,
+     509.28,
+     498.76,
+     508.8,
+     488.61,
+     484.44,
+     481.52
+    ],
+    [
+     "2026-10-23",
+     508.14,
+     510.92,
+     503.74,
+     507.27,
+     490.39,
+     485.34,
+     481.78
+    ],
+    [
      "2026-10-26",
-     508.76,
-     510.93,
-     507.13,
-     507.56,
-     493.39,
-     487.64,
-     483.5
+     507.2,
+     509.37,
+     505.58,
+     506.01,
+     491.88,
+     486.15,
+     482.02
     ],
     [
      "2026-10-27",
-     504.56,
-     509.0,
-     504.56,
-     508.65,
-     494.84,
-     488.47,
-     483.75
+     503.02,
+     507.44,
+     503.02,
+     507.09,
+     493.33,
+     486.97,
+     482.27
     ],
     [
      "2026-10-28",
-     505.56,
-     509.55,
-     503.51,
-     508.16,
-     496.11,
-     489.24,
-     483.99
+     504.01,
+     507.99,
+     501.97,
+     506.61,
+     494.59,
+     487.74,
+     482.51
     ],
     [
      "2026-10-29",
-     509.39,
-     513.26,
-     498.35,
-     503.15,
-     496.78,
-     489.78,
-     484.18
+     507.83,
+     511.69,
+     496.83,
+     501.61,
+     495.26,
+     488.29,
+     482.7
     ],
     [
      "2026-10-30",
-     509.55,
-     517.7,
-     508.73,
-     514.24,
-     498.44,
-     490.74,
-     484.48
+     507.99,
+     516.12,
+     507.17,
+     512.67,
+     496.92,
+     489.24,
+     483.0
     ],
     [
      "2026-11-02",
-     519.34,
-     522.93,
-     516.12,
-     519.72,
-     500.47,
-     491.88,
-     484.83
+     517.75,
+     521.33,
+     514.54,
+     518.13,
+     498.94,
+     490.37,
+     483.35
     ],
     [
      "2026-11-03",
-     518.94,
-     519.34,
-     511.26,
-     511.55,
-     501.52,
-     492.65,
-     485.1
+     517.35,
+     517.75,
+     509.7,
+     509.99,
+     499.99,
+     491.14,
+     483.61
     ],
     [
      "2026-11-04",
-     520.31,
-     526.56,
-     513.02,
-     524.74,
-     503.73,
-     493.91,
-     485.49
+     518.72,
+     524.95,
+     511.45,
+     523.14,
+     502.19,
+     492.4,
+     484.01
     ],
     [
      "2026-11-05",
-     531.36,
-     533.39,
-     517.17,
-     521.23,
-     505.4,
-     494.98,
-     485.85
+     529.73,
+     531.76,
+     515.59,
+     519.64,
+     503.86,
+     493.47,
+     484.36
     ],
     [
      "2026-11-06",
-     510.86,
-     522.0,
-     510.01,
-     515.25,
-     506.34,
-     495.78,
-     486.14
+     509.3,
+     520.4,
+     508.45,
+     513.67,
+     504.79,
+     494.26,
+     484.65
     ],
     [
      "2026-11-09",
-     516.56,
-     523.42,
-     512.51,
-     520.33,
-     507.67,
-     496.74,
-     486.48
+     514.98,
+     521.82,
+     510.94,
+     518.74,
+     506.12,
+     495.22,
+     484.99
     ],
     [
      "2026-11-10",
-     517.74,
-     523.51,
-     517.01,
-     521.78,
-     509.02,
-     497.72,
-     486.83
+     516.16,
+     521.91,
+     515.43,
+     520.18,
+     507.46,
+     496.2,
+     485.34
     ],
     [
      "2026-11-11",
-     522.68,
-     526.75,
-     519.3,
-     526.55,
-     510.69,
-     498.85,
-     487.22
+     521.08,
+     525.14,
+     517.71,
+     524.94,
+     509.12,
+     497.33,
+     485.73
     ],
     [
      "2026-11-12",
-     529.77,
-     530.2,
-     521.93,
-     522.49,
-     511.81,
-     499.78,
-     487.58
+     528.15,
+     528.58,
+     520.33,
+     520.89,
+     510.24,
+     498.25,
+     486.08
     ],
     [
      "2026-11-13",
-     526.15,
-     526.94,
-     521.47,
-     526.06,
-     513.17,
-     500.81,
-     487.96
+     524.54,
+     525.33,
+     519.88,
+     524.45,
+     511.6,
+     499.28,
+     486.47
     ],
     [
      "2026-11-16",
-     528.72,
-     530.35,
-     522.36,
-     523.46,
-     514.15,
-     501.7,
-     488.31
+     527.1,
+     528.73,
+     520.76,
+     521.86,
+     512.57,
+     500.16,
+     486.82
     ],
     [
      "2026-11-17",
-     519.47,
-     525.3,
-     514.34,
-     515.11,
-     514.24,
-     502.22,
-     488.58
+     517.88,
+     523.69,
+     512.77,
+     513.53,
+     512.67,
+     500.69,
+     487.08
     ],
     [
      "2026-11-18",
-     511.29,
-     513.27,
-     508.0,
-     512.16,
-     514.04,
-     502.61,
-     488.81
+     509.73,
+     511.7,
+     506.45,
+     510.59,
+     512.47,
+     501.08,
+     487.32
     ],
     [
      "2026-11-19",
-     512.64,
-     515.92,
-     509.33,
-     510.21,
-     513.68,
-     502.91,
-     489.03
+     511.07,
+     514.34,
+     507.77,
+     508.65,
+     512.1,
+     501.37,
+     487.53
     ],
     [
      "2026-11-20",
-     511.75,
-     516.43,
-     500.26,
-     502.83,
-     512.64,
-     502.91,
-     489.16
+     510.18,
+     514.85,
+     498.73,
+     501.29,
+     511.08,
+     501.37,
+     487.67
     ],
     [
      "2026-11-23",
-     508.63,
-     517.3,
-     506.42,
-     517.0,
-     513.06,
-     503.46,
-     489.44
+     507.07,
+     515.72,
+     504.87,
+     515.42,
+     511.49,
+     501.92,
+     487.94
     ],
     [
      "2026-11-24",
-     515.48,
-     519.64,
-     511.78,
-     516.83,
-     513.42,
-     503.98,
-     489.71
+     513.9,
+     518.05,
+     510.21,
+     515.25,
+     511.85,
+     502.44,
+     488.22
     ],
     [
      "2026-11-25",
-     514.75,
-     528.37,
-     513.0,
-     524.61,
-     514.48,
-     504.79,
-     490.06
+     513.18,
+     526.75,
+     511.43,
+     523.01,
+     512.91,
+     503.25,
+     488.56
     ],
     [
      "2026-11-27",
-     525.02,
-     532.83,
-     524.36,
-     532.61,
-     516.21,
-     505.88,
-     490.48
+     523.41,
+     531.2,
+     522.76,
+     530.98,
+     514.63,
+     504.34,
+     488.98
     ],
     [
      "2026-11-30",
-     532.44,
-     533.94,
-     527.94,
-     530.34,
-     517.56,
-     506.84,
-     490.88
+     530.81,
+     532.31,
+     526.33,
+     528.72,
+     515.97,
+     505.29,
+     489.38
     ],
     [
      "2026-12-01",
-     528.97,
-     530.17,
-     519.61,
-     523.75,
-     518.15,
-     507.51,
-     491.21
+     527.35,
+     528.55,
+     518.02,
+     522.15,
+     516.56,
+     505.95,
+     489.71
     ],
     [
      "2026-12-02",
-     523.16,
-     524.58,
-     518.59,
-     523.16,
-     518.62,
-     508.12,
-     491.53
+     521.56,
+     522.98,
+     517.0,
+     521.56,
+     517.04,
+     506.57,
+     490.02
+    ],
+    [
+     "2026-12-03",
+     517.6,
+     530.04,
+     517.6,
+     528.14,
+     518.09,
+     507.41,
+     490.4
     ]
    ]
   },
@@ -68083,12 +68083,12 @@
    "nombre": "CrowdStrike",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 239.25,
-   "cambio": 2.7,
+   "precio": 271.62,
+   "cambio": 13.53,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
-   "rsi": 53.9,
+   "rsi": 65.3,
    "adx": 17.4,
    "backtest": {
     "operaciones": 32,
@@ -68096,7 +68096,7 @@
     "factor_beneficio": 1.46,
     "r_promedio": 0.16,
     "retorno_estrategia": 12.2,
-    "retorno_comprar_mantener": 1555.1,
+    "retorno_comprar_mantener": 1779.1,
     "max_drawdown": 6.3,
     "desde": "2020-04-03",
     "ultimas": [
@@ -68159,16 +68159,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     111.75,
-     112.5,
-     108.14,
-     111.44,
-     108.15,
-     106.35,
-     109.8
-    ],
     [
      "2026-05-01",
      113.67,
@@ -69658,6 +69648,16 @@
      229.69,
      232.77,
      194.42
+    ],
+    [
+     "2026-12-03",
+     260.75,
+     278.37,
+     259.67,
+     271.62,
+     233.69,
+     234.29,
+     195.19
     ]
    ]
   },
@@ -69666,20 +69666,20 @@
    "nombre": "Bitcoin Cash",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 207.01,
-   "cambio": -3.05,
+   "precio": 197.58,
+   "cambio": -5.06,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 44.0,
-   "adx": 36.7,
+   "rsi": 40.1,
+   "adx": 36.4,
    "backtest": {
     "operaciones": 37,
     "acierto": 48.6,
     "factor_beneficio": 1.44,
     "r_promedio": 0.19,
     "retorno_estrategia": 19.0,
-    "retorno_comprar_mantener": -48.3,
+    "retorno_comprar_mantener": -49.6,
     "max_drawdown": 7.5,
     "desde": "2019-06-27",
     "ultimas": [
@@ -69742,16 +69742,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-07",
-     241.79,
-     244.43,
-     235.48,
-     239.47,
-     221.23,
-     257.11,
-     392.57
-    ],
     [
      "2026-07-08",
      239.47,
@@ -71233,14 +71223,24 @@
      281.36
     ],
     [
+     "2026-12-03",
+     213.52,
+     216.86,
+     191.83,
+     208.12,
+     214.25,
+     233.98,
+     280.63
+    ],
+    [
      "2026-12-04",
      208.09,
      208.48,
-     206.99,
-     207.01,
-     214.14,
-     233.93,
-     280.62
+     196.46,
+     197.58,
+     212.66,
+     232.55,
+     279.8
     ]
    ]
   },
@@ -71249,20 +71249,20 @@
    "nombre": "Mastercard",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 672.19,
-   "cambio": 1.63,
+   "precio": 666.83,
+   "cambio": -0.8,
    "tendencia": "alcista",
    "estado": "en_operacion",
    "nota": "Operación de compra abierta desde 2026-12-02",
-   "rsi": 63.7,
-   "adx": 29.0,
+   "rsi": 60.5,
+   "adx": 28.5,
    "backtest": {
     "operaciones": 20,
     "acierto": 60.0,
     "factor_beneficio": 1.43,
     "r_promedio": 0.24,
     "retorno_estrategia": 3.0,
-    "retorno_comprar_mantener": 158.0,
+    "retorno_comprar_mantener": 155.9,
     "max_drawdown": 2.0,
     "desde": "2019-09-30",
     "ultimas": [
@@ -71325,16 +71325,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-04-30",
-     502.89,
-     512.51,
-     497.37,
-     501.32,
-     506.92,
-     510.34,
-     531.28
-    ],
     [
      "2026-05-01",
      504.39,
@@ -72824,6 +72814,16 @@
      649.79,
      626.69,
      572.13
+    ],
+    [
+     "2026-12-03",
+     660.54,
+     667.29,
+     657.16,
+     666.83,
+     651.42,
+     628.26,
+     573.08
     ]
    ]
   }
@@ -72841,13 +72841,13 @@
    "tp1_ok": false,
    "confianza": 81,
    "motivo": "cruce MACD",
-   "precio": 90.25,
+   "precio": 91.45,
    "tamano": {
     "unidades": 1.0825,
     "valor": 95.29,
     "riesgo": 10.0
    },
-   "flotante": -2.52
+   "flotante": -3.89
   },
   {
    "ticker": "LIN",
@@ -72861,13 +72861,13 @@
    "tp1_ok": false,
    "confianza": 83,
    "motivo": "cruce MACD",
-   "precio": 523.16,
+   "precio": 528.14,
    "tamano": {
     "unidades": 0.52409,
     "valor": 277.95,
     "riesgo": 10.0
    },
-   "flotante": -1.35
+   "flotante": -0.41
   },
   {
    "ticker": "MA",
@@ -72881,10 +72881,50 @@
    "tp1_ok": false,
    "confianza": 79,
    "motivo": "cruce MACD",
-   "precio": 672.19,
+   "precio": 666.83,
    "tamano": {
     "unidades": 0.361436,
     "valor": 242.95,
+    "riesgo": 10.0
+   },
+   "flotante": -0.8
+  },
+  {
+   "ticker": "CL=F",
+   "nombre": "Petróleo WTI",
+   "lado": "venta",
+   "fecha": "2026-12-03",
+   "entrada": 84.36,
+   "stop": 91.95,
+   "tp1": 76.77,
+   "tp2": 69.18,
+   "tp1_ok": false,
+   "confianza": 64,
+   "motivo": "rebote en EMA20",
+   "precio": 83.18,
+   "tamano": {
+    "unidades": 1.3176,
+    "valor": 111.15,
+    "riesgo": 10.0
+   },
+   "flotante": 1.4
+  },
+  {
+   "ticker": "SPGI",
+   "nombre": "S&P Global",
+   "lado": "compra",
+   "fecha": "2026-12-03",
+   "entrada": 461.07,
+   "stop": 439.83,
+   "tp1": 482.31,
+   "tp2": 503.54,
+   "tp1_ok": false,
+   "confianza": 70,
+   "motivo": "rebote en EMA20",
+   "precio": 461.07,
+   "tamano": {
+    "unidades": 0.470884,
+    "valor": 217.11,
     "riesgo": 10.0
    },
    "flotante": -0.0
@@ -72893,6 +72933,20 @@
  "historial": [],
  "estadisticas": {},
  "alertas": [
+  {
+   "fecha": "2026-12-04 08:52 UTC",
+   "tipo": "entrada",
+   "ticker": "SPGI",
+   "nombre": "S&P Global",
+   "texto": "🟢 <b>ENTRADA COMPRA · S&P Global</b> (SPGI)\nPrecio: <b>461.07</b>\n🛑 Stop: 439.83 (-4.6%)\n🎯 Objetivo 1: 482.31 (+4.6%) → cierra 50% y sube el stop a la entrada\n🎯 Objetivo 2: 503.54 (+9.2%)\nConfianza: <b>70/100</b> · rebote en EMA20\nTamaño sugerido: 0.4709 unid. ≈ $217 (arriesgas $10)\nHistórico 2019–hoy: 55.0% acierto · factor 1.52 · 20 operaciones\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
+  {
+   "fecha": "2026-12-04 08:52 UTC",
+   "tipo": "entrada",
+   "ticker": "CL=F",
+   "nombre": "Petróleo WTI",
+   "texto": "⚠️ <b>Historial negativo: solo para seguimiento</b>\n🔻 <b>ENTRADA VENTA EN CORTO · Petróleo WTI</b> (CL=F)\nPrecio: <b>84.36</b>\n🛑 Stop: 91.95 (+9.0%)\n🎯 Objetivo 1: 76.77 (-9.0%) → cierra 50% y sube el stop a la entrada\n🎯 Objetivo 2: 69.18 (-18.0%)\nConfianza: <b>64/100</b> · rebote en EMA20\nTamaño sugerido: 1.318 unid. ≈ $111 (arriesgas $10)\nHistórico 2019–hoy: 39.0% acierto · factor 0.55 · 41 operaciones\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
   {
    "fecha": "2026-12-03 14:27 UTC",
    "tipo": "entrada",

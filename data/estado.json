@@ -33,7 +33,7 @@
    "fecha": "2026-11-30",
    "confianza": 83,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-02",
+   "ultima_vela": "2026-12-03",
    "tamano": {
     "unidades": 0.52409,
     "valor": 277.95,
@@ -56,7 +56,7 @@
    "fecha": "2026-12-02",
    "confianza": 79,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-02",
+   "ultima_vela": "2026-12-03",
    "tamano": {
     "unidades": 0.361436,
     "valor": 242.95,
@@ -65,10 +65,70 @@
    "nombre": "Mastercard",
    "tipo": "accion",
    "stooq": "ma.us"
+  },
+  "CL=F": {
+   "lado": "venta",
+   "entrada": 84.36000061035156,
+   "stop": 91.94949792465503,
+   "stop_inicial": 91.94949792465503,
+   "tp1": 76.77050329604809,
+   "tp2": 69.18100598174463,
+   "tp1_ok": false,
+   "abierta": 1.0,
+   "r_acum": 0.0,
+   "fecha": "2026-12-03",
+   "confianza": 64,
+   "motivo": "rebote en EMA20",
+   "ultima_vela": "2026-12-03",
+   "tamano": {
+    "unidades": 1.3176,
+    "valor": 111.15,
+    "riesgo": 10.0
+   },
+   "nombre": "Petróleo WTI",
+   "tipo": "materia",
+   "stooq": "cl.f"
+  },
+  "SPGI": {
+   "lado": "compra",
+   "entrada": 461.07000732421875,
+   "stop": 439.8333649415109,
+   "stop_inicial": 439.8333649415109,
+   "tp1": 482.3066497069266,
+   "tp2": 503.5432920896344,
+   "tp1_ok": false,
+   "abierta": 1.0,
+   "r_acum": 0.0,
+   "fecha": "2026-12-03",
+   "confianza": 70,
+   "motivo": "rebote en EMA20",
+   "ultima_vela": "2026-12-03",
+   "tamano": {
+    "unidades": 0.470884,
+    "valor": 217.11,
+    "riesgo": 10.0
+   },
+   "nombre": "S&P Global",
+   "tipo": "accion",
+   "stooq": "spgi.us"
   }
  },
  "historial": [],
  "alertas": [
+  {
+   "fecha": "2026-12-04 08:52 UTC",
+   "tipo": "entrada",
+   "ticker": "SPGI",
+   "nombre": "S&P Global",
+   "texto": "🟢 <b>ENTRADA COMPRA · S&P Global</b> (SPGI)\nPrecio: <b>461.07</b>\n🛑 Stop: 439.83 (-4.6%)\n🎯 Objetivo 1: 482.31 (+4.6%) → cierra 50% y sube el stop a la entrada\n🎯 Objetivo 2: 503.54 (+9.2%)\nConfianza: <b>70/100</b> · rebote en EMA20\nTamaño sugerido: 0.4709 unid. ≈ $217 (arriesgas $10)\nHistórico 2019–hoy: 55.0% acierto · factor 1.52 · 20 operaciones\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
+  {
+   "fecha": "2026-12-04 08:52 UTC",
+   "tipo": "entrada",
+   "ticker": "CL=F",
+   "nombre": "Petróleo WTI",
+   "texto": "⚠️ <b>Historial negativo: solo para seguimiento</b>\n🔻 <b>ENTRADA VENTA EN CORTO · Petróleo WTI</b> (CL=F)\nPrecio: <b>84.36</b>\n🛑 Stop: 91.95 (+9.0%)\n🎯 Objetivo 1: 76.77 (-9.0%) → cierra 50% y sube el stop a la entrada\n🎯 Objetivo 2: 69.18 (-18.0%)\nConfianza: <b>64/100</b> · rebote en EMA20\nTamaño sugerido: 1.318 unid. ≈ $111 (arriesgas $10)\nHistórico 2019–hoy: 39.0% acierto · factor 0.55 · 41 operaciones\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
   {
    "fecha": "2026-12-03 14:27 UTC",
    "tipo": "entrada",
@@ -94,6 +154,8 @@
  "ultima_senal": {
   "BZ=F": "2026-11-30",
   "LIN": "2026-11-30",
-  "MA": "2026-12-02"
+  "MA": "2026-12-02",
+  "CL=F": "2026-12-03",
+  "SPGI": "2026-12-03"
  }
 }
