@@ -13,7 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-03",
+   "ultima_vela": "2026-12-04",
    "tamano": {
     "unidades": 1.0825,
     "valor": 95.29,
@@ -33,7 +33,7 @@
    "fecha": "2026-11-30",
    "confianza": 83,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-03",
+   "ultima_vela": "2026-12-04",
    "tamano": {
     "unidades": 0.52409,
     "valor": 277.95,
@@ -56,7 +56,7 @@
    "fecha": "2026-12-02",
    "confianza": 79,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-03",
+   "ultima_vela": "2026-12-04",
    "tamano": {
     "unidades": 0.361436,
     "valor": 242.95,
@@ -79,7 +79,7 @@
    "fecha": "2026-12-03",
    "confianza": 64,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-03",
+   "ultima_vela": "2026-12-04",
    "tamano": {
     "unidades": 1.3176,
     "valor": 111.15,
@@ -102,7 +102,7 @@
    "fecha": "2026-12-03",
    "confianza": 70,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-03",
+   "ultima_vela": "2026-12-04",
    "tamano": {
     "unidades": 0.470884,
     "valor": 217.11,
@@ -111,10 +111,40 @@
    "nombre": "S&P Global",
    "tipo": "accion",
    "stooq": "spgi.us"
+  },
+  "REGN": {
+   "lado": "compra",
+   "entrada": 1018.8400268554688,
+   "stop": 962.4905955597338,
+   "stop_inicial": 962.4905955597338,
+   "tp1": 1075.1894581512038,
+   "tp2": 1131.5388894469386,
+   "tp1_ok": false,
+   "abierta": 1.0,
+   "r_acum": 0.0,
+   "fecha": "2026-12-04",
+   "confianza": 90,
+   "motivo": "cruce MACD",
+   "ultima_vela": "2026-12-04",
+   "tamano": {
+    "unidades": 0.177464,
+    "valor": 180.81,
+    "riesgo": 10.0
+   },
+   "nombre": "Regeneron",
+   "tipo": "accion",
+   "stooq": "regn.us"
   }
  },
  "historial": [],
  "alertas": [
+  {
+   "fecha": "2026-12-05 05:56 UTC",
+   "tipo": "entrada",
+   "ticker": "REGN",
+   "nombre": "Regeneron",
+   "texto": "🟢 <b>ENTRADA COMPRA · Regeneron</b> (REGN)\nPrecio: <b>1,019</b>\n🛑 Stop: 962.49 (-5.5%)\n🎯 Objetivo 1: 1,075 (+5.5%) → cierra 50% y sube el stop a la entrada\n🎯 Objetivo 2: 1,132 (+11.1%)\nConfianza: <b>90/100</b> · cruce MACD\nTamaño sugerido: 0.1775 unid. ≈ $181 (arriesgas $10)\nHistórico 2019–hoy: 66.7% acierto · factor 2.41 · 24 operaciones\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
   {
    "fecha": "2026-12-04 08:52 UTC",
    "tipo": "entrada",
@@ -156,6 +186,7 @@
   "LIN": "2026-11-30",
   "MA": "2026-12-02",
   "CL=F": "2026-12-03",
-  "SPGI": "2026-12-03"
+  "SPGI": "2026-12-03",
+  "REGN": "2026-12-04"
  }
 }
