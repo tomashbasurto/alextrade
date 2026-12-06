@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06 08:00 UTC",
+ "generado": "2026-12-06 12:52 UTC",
  "demo": false,
  "config": {
   "capital": 1000.0,
@@ -14,8 +14,8 @@
    "nombre": "Bitcoin",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 43939.1,
-   "cambio": 2.14,
+   "precio": 46620.13,
+   "cambio": 8.37,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -1583,12 +1583,12 @@
     [
      "2026-12-06",
      43019.67,
-     44387.29,
+     47126.23,
      42935.33,
-     43939.1,
-     57172.44,
-     65552.79,
-     72567.03
+     46620.13,
+     57427.78,
+     65657.93,
+     72593.7
     ]
    ]
   },
@@ -1597,8 +1597,8 @@
    "nombre": "Ethereum",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 1400.6,
-   "cambio": 5.48,
+   "precio": 1437.51,
+   "cambio": 8.26,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -3166,12 +3166,12 @@
     [
      "2026-12-06",
      1327.94,
-     1400.36,
+     1448.69,
      1327.94,
-     1400.6,
-     1651.86,
-     1905.81,
-     2166.08
+     1437.51,
+     1655.38,
+     1907.26,
+     2166.45
     ]
    ]
   },
@@ -3180,8 +3180,8 @@
    "nombre": "Solana",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 59.16,
-   "cambio": 4.63,
+   "precio": 61.39,
+   "cambio": 8.57,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -4749,12 +4749,12 @@
     [
      "2026-12-06",
      56.54,
-     59.54,
+     61.81,
      56.54,
-     59.16,
-     69.58,
-     80.14,
-     91.26
+     61.39,
+     69.79,
+     80.23,
+     91.28
     ]
    ]
   },
@@ -4763,8 +4763,8 @@
    "nombre": "BNB",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 439.03,
-   "cambio": 3.45,
+   "precio": 458.64,
+   "cambio": 8.08,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -6332,12 +6332,12 @@
     [
      "2026-12-06",
      424.37,
-     442.3,
+     460.17,
      424.37,
-     439.03,
-     536.74,
-     605.4,
-     660.76
+     458.64,
+     538.61,
+     606.17,
+     660.96
     ]
    ]
   },
@@ -6346,8 +6346,8 @@
    "nombre": "XRP",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 0.7477,
-   "cambio": 1.54,
+   "precio": 0.7766,
+   "cambio": 5.46,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -7915,12 +7915,12 @@
     [
      "2026-12-06",
      0.736376,
-     0.748408,
+     0.778522,
      0.734942,
-     0.7477,
-     0.905148,
-     1.0433,
-     1.2514
+     0.7766,
+     0.9079,
+     1.0445,
+     1.2517
     ]
    ]
   },
@@ -11236,7 +11236,7 @@
      217.7,
      222.88,
      214.09,
-     219.92,
+     219.93,
      204.17,
      194.91,
      179.54
@@ -54024,7 +54024,7 @@
     ],
     [
      "2026-05-19",
-     1044.37,
+     1044.36,
      1063.27,
      1039.61,
      1061.16,
@@ -54226,7 +54226,7 @@
      "2026-06-17",
      950.3,
      953.9,
-     932.04,
+     932.03,
      936.33,
      955.86,
      963.75,
@@ -55419,8 +55419,8 @@
    "nombre": "NEAR",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 2.8474,
-   "cambio": 1.02,
+   "precio": 3.0076,
+   "cambio": 6.7,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -56988,12 +56988,12 @@
     [
      "2026-12-06",
      2.8187,
-     2.8563,
+     2.9938,
      2.7927,
-     2.8474,
-     3.1264,
-     3.4535,
-     3.0224
+     3.0076,
+     3.1417,
+     3.4597,
+     3.024
     ]
    ]
   },
@@ -64917,8 +64917,8 @@
    "nombre": "Chainlink",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 7.362,
-   "cambio": 1.36,
+   "precio": 7.623,
+   "cambio": 4.96,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -66486,11 +66486,11 @@
     [
      "2026-12-06",
      7.2632,
-     7.4639,
+     7.6296,
      7.2632,
-     7.362,
-     8.7527,
-     9.8081,
+     7.623,
+     8.7775,
+     9.8183,
      10.51
     ]
    ]
@@ -69666,8 +69666,8 @@
    "nombre": "Bitcoin Cash",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 164.62,
-   "cambio": 4.55,
+   "precio": 175.68,
+   "cambio": 11.58,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -71235,12 +71235,12 @@
     [
      "2026-12-06",
      157.45,
-     165.84,
+     175.31,
      157.45,
-     164.62,
-     201.35,
-     226.14,
-     277.21
+     175.68,
+     202.41,
+     226.57,
+     277.32
     ]
    ]
   },
