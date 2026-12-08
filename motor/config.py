@@ -71,7 +71,8 @@ EMA_LENTA = 200
 ADX_MIN = 20          # fuerza mínima de tendencia
 ATR_STOP = 2.0        # stop loss = entrada - 2 ATR
 ATR_TP1 = 2.0         # objetivo 1 (+2 ATR): sube el stop a la entrada (break-even)
-ATR_TP2 = 4.0         # objetivo 2 (+4 ATR): cierra la operación
+ATR_TP2 = 4.0         # objetivo 2 de referencia (+4 ATR); con stop que sube no se cierra ahí
+TRAILING_ATR = 2.5    # tras el objetivo 1, el stop sube a 2,5 ATR bajo el máximo (ganó en las pruebas)
 CONFIANZA_MIN = 55    # no alerta entradas con puntaje menor
 
 # ---------------- Gestión de riesgo ----------------

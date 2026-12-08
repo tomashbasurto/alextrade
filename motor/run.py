@@ -241,7 +241,7 @@ def main():
                 tam = tamano(p, tipo)
                 lineas.append(f"{'⭐ ' if k == 0 else '• '}<b>{a['nombre']}</b> ({a['ticker']}): ahora {A.fmt(a['precio'])} "
                               f"(señal {A.fmt(p['entrada'])}) · stop {A.fmt(p['stop'])} · obj. 1 {A.fmt(p['tp1'])}\n"
-                              f"   Neto: obj. 1 {n['tp1']:+.1f}% · obj. 2 {n['tp2']:+.1f}% · stop {n['stop']:+.1f}% · monto ${tam['monto']:.0f}")
+                              f"   Neto: obj. 1 {n['tp1']:+.1f}% · stop {n['stop']:+.1f}% · monto ${tam['monto']:.0f}")
             lineas.append("⭐ = la mejor según confianza, historial y ganancia neta.")
         else:
             lineas = ["☀️ Hoy no hay señales abiertas que convenga tomar. Espera la próxima alerta."]

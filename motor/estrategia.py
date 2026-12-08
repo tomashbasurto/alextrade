@@ -140,8 +140,8 @@ def gestionar(pos, r, revisar_tendencia=True):
         pos["tp1_ok"] = True
         pos["stop"] = pos["entrada"]
         eventos.append({"tipo": "tp1", "precio": float(pos["tp1"])})
-    # 3) objetivo 2: cierra el resto
-    if s * (alto - pos["tp2"]) >= 0:
+    # 3) objetivo 2: cierra el resto (solo si no se usa el stop que sube)
+    if not C.TRAILING_ATR and s * (alto - pos["tp2"]) >= 0:
         pos["r_acum"] += pos["abierta"] * r_de(pos["tp2"])
         pos["abierta"] = 0
         eventos.append({"tipo": "tp2", "precio": float(pos["tp2"])})
@@ -151,6 +151,20 @@ def gestionar(pos, r, revisar_tendencia=True):
         pos["r_acum"] += pos["abierta"] * r_de(r.Close)
         pos["abierta"] = 0
         eventos.append({"tipo": "tendencia_rota", "precio": float(r.Close)})
+        return eventos
+    # 5) stop que sube: después del objetivo 1 sigue al precio a TRAILING_ATR de distancia
+    if C.TRAILING_ATR and pos["tp1_ok"]:
+        atr = pos.get("atr") or abs(pos["tp1"] - pos["entrada"]) / C.ATR_TP1
+        ext = pos.get("extremo", pos["entrada"])
+        ext = max(ext, r.High) if s == 1 else min(ext, r.Low)
+        pos["extremo"] = float(ext)
+        nuevo = ext - s * C.TRAILING_ATR * atr
+        if s * (nuevo - pos["stop"]) > 0:
+            pos["stop"] = float(nuevo)
+            avisado = pos.get("stop_avisado", pos["entrada"])
+            if s * (nuevo - avisado) >= 0.5 * atr:
+                pos["stop_avisado"] = float(nuevo)
+                eventos.append({"tipo": "stop_sube", "precio": float(nuevo)})
     return eventos
 
 
@@ -159,7 +173,7 @@ def nueva_posicion(sig, fecha):
         "lado": sig["lado"], "entrada": sig["entrada"], "stop": sig["stop"],
         "stop_inicial": sig["stop"], "tp1": sig["tp1"], "tp2": sig["tp2"],
         "tp1_ok": False, "abierta": 1.0, "r_acum": 0.0, "fecha": fecha,
-        "confianza": sig["confianza"], "motivo": sig["motivo"],
+        "confianza": sig["confianza"], "motivo": sig["motivo"], "atr": sig["atr"],
     }
 
 

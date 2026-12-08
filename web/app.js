@@ -9,7 +9,7 @@ const dec = x => x == null ? "–" : String(x).replace(".", ",");
 const cls = x => x > 0 ? "up" : x < 0 ? "down" : "mute";
 const TIPOS = {todos:"Todos", cripto:"Cripto", accion:"Acciones", materia:"Oro y petróleo"};
 const ESTADO = {en_operacion:["En operación","up"], vigilando:["Vigilando","warn"], fuera:["Fuera","mute"]};
-const EVT = {entrada:"Entrada", tp1:"Objetivo 1", tp2:"Objetivo 2", stop:"Stop", break_even:"Salida en entrada", tendencia_rota:"Tendencia rota"};
+const EVT = {entrada:"Entrada", tp1:"Objetivo 1", tp2:"Objetivo 2", stop_sube:"Sube el stop", stop:"Stop", break_even:"Salida en entrada", tendencia_rota:"Tendencia rota"};
 let ESC = null;
 async function cargarEscaner() {
   if (window.DATOS_INCRUSTADOS) return;
