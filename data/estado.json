@@ -13,12 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-04",
-   "tamano": {
-    "unidades": 1.0825,
-    "valor": 95.29,
-    "riesgo": 10.0
-   }
+   "ultima_vela": "2026-12-07"
   },
   "LIN": {
    "lado": "compra",
@@ -33,12 +28,7 @@
    "fecha": "2026-11-30",
    "confianza": 83,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-04",
-   "tamano": {
-    "unidades": 0.52409,
-    "valor": 277.95,
-    "riesgo": 10.0
-   },
+   "ultima_vela": "2026-12-07",
    "nombre": "Linde",
    "tipo": "accion",
    "stooq": "lin.us"
@@ -56,12 +46,7 @@
    "fecha": "2026-12-02",
    "confianza": 79,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-04",
-   "tamano": {
-    "unidades": 0.361436,
-    "valor": 242.95,
-    "riesgo": 10.0
-   },
+   "ultima_vela": "2026-12-07",
    "nombre": "Mastercard",
    "tipo": "accion",
    "stooq": "ma.us"
@@ -79,12 +64,7 @@
    "fecha": "2026-12-03",
    "confianza": 64,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-04",
-   "tamano": {
-    "unidades": 1.3176,
-    "valor": 111.15,
-    "riesgo": 10.0
-   },
+   "ultima_vela": "2026-12-07",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "stooq": "cl.f"
@@ -102,12 +82,7 @@
    "fecha": "2026-12-03",
    "confianza": 70,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-04",
-   "tamano": {
-    "unidades": 0.470884,
-    "valor": 217.11,
-    "riesgo": 10.0
-   },
+   "ultima_vela": "2026-12-07",
    "nombre": "S&P Global",
    "tipo": "accion",
    "stooq": "spgi.us"
@@ -125,12 +100,7 @@
    "fecha": "2026-12-04",
    "confianza": 90,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-04",
-   "tamano": {
-    "unidades": 0.177464,
-    "valor": 180.81,
-    "riesgo": 10.0
-   },
+   "ultima_vela": "2026-12-07",
    "nombre": "Regeneron",
    "tipo": "accion",
    "stooq": "regn.us"
