@@ -1,0 +1,26 @@
+name: Experimentos AlexTrade
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  experimentos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python motor/experimentos.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "alextrade-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add web/data/experimentos.json
+          git commit -m "Experimentos $(date -u +'%Y-%m-%d')" || echo "Sin cambios"
+          git pull --rebase -q && git push
