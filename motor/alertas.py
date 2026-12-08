@@ -42,7 +42,8 @@ def enviar(texto, titulo="AlexTrade"):
             print("ntfy falló:", e)
 
 
-def msg_entrada(nombre, ticker, sig, tam, bt):
+def msg_entrada(nombre, ticker, sig, tam, bt, neto, estrella=False, bolsa_cerrada=False):
+    """Devuelve (texto para Telegram, texto público sin montos)."""
     s = 1 if sig["lado"] == "compra" else -1
     e = sig["entrada"]
     icono = "🟢" if s == 1 else "🔻"
@@ -51,18 +52,27 @@ def msg_entrada(nombre, ticker, sig, tam, bt):
     t = []
     if bt.get("operaciones") and pf is not None and pf < 1:
         t.append("⚠️ <b>Historial negativo: solo para seguimiento</b>")
+    elif estrella:
+        t.append("⭐ <b>Mejor señal de esta revisión</b>")
     t += [f"{icono} <b>ENTRADA {lado} · {nombre}</b> ({ticker})",
-         f"Precio: <b>{fmt(e)}</b>",
-         f"🛑 Stop: {fmt(sig['stop'])} ({pct(e, sig['stop']):+.1f}%)",
-         f"🎯 Objetivo 1: {fmt(sig['tp1'])} ({pct(e, sig['tp1']):+.1f}%) → cierra 50% y sube el stop a la entrada",
-         f"🎯 Objetivo 2: {fmt(sig['tp2'])} ({pct(e, sig['tp2']):+.1f}%)",
-         f"Confianza: <b>{sig['confianza']}/100</b> · {sig['motivo']}",
-         f"Tamaño sugerido: {tam['unidades']:.4g} unid. ≈ ${tam['valor']:,.0f} (arriesgas ${tam['riesgo']:,.0f})"]
+          f"Precio: <b>{fmt(e)}</b>",
+          f"🛑 Stop: {fmt(sig['stop'])} ({pct(e, sig['stop']):+.1f}%)",
+          f"🎯 Objetivo 1: {fmt(sig['tp1'])} ({pct(e, sig['tp1']):+.1f}%) → cierra 50% y sube el stop a la entrada",
+          f"🎯 Objetivo 2: {fmt(sig['tp2'])} ({pct(e, sig['tp2']):+.1f}%)",
+          f"Confianza: <b>{sig['confianza']}/100</b> · {sig['motivo']}",
+          f"Con comisión (~{neto['costo']:.1f}% por lado): objetivo 1 ≈ {neto['tp1']:+.1f}% · objetivo 2 ≈ {neto['tp2']:+.1f}% · stop ≈ {neto['stop']:+.1f}%"]
+    if neto["tp1"] <= 0:
+        t.append("⚠️ La comisión se come el objetivo 1: solo vale la pena si llega al objetivo 2")
+    t.append(f"💵 Monto sugerido: ${tam['monto']:.0f} (si toca el stop pierdes ~${tam['perdida']:.2f}, comisión incluida)")
     if bt.get("operaciones"):
         t.append(f"Histórico {bt['desde'][:4]}–hoy: {bt['acierto']}% acierto · "
                  f"factor {bt['factor_beneficio']} · {bt['operaciones']} operaciones")
+    if bolsa_cerrada:
+        t.append("⏰ Bolsa cerrada: espera a las 8:30 (Ecuador) y usa orden límite")
     t.append("<i>Señal automática, no es asesoría financiera.</i>")
-    return "\n".join(t)
+    privado = "\n".join(t)
+    publico = "\n".join(x for x in t if not x.startswith("💵"))
+    return privado, publico
 
 
 TEXTOS = {

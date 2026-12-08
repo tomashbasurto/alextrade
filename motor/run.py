@@ -6,7 +6,7 @@ Uso:  python motor/run.py            (ejecución normal)
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import numpy as np
 
@@ -43,11 +43,35 @@ def r2(x, nd=None):
     return round(x, nd)
 
 
-def tamano(sig):
+def neto(sig, tipo, precio=None):
+    """Resultado % neto de comisiones (ida y vuelta) si toca cada nivel, desde 'precio' o la entrada."""
+    c = C.COSTO_LADO.get(tipo, 0.001)
+    e = precio or sig["entrada"]
+    s = 1 if sig["lado"] == "compra" else -1
+    f = lambda x: s * (x / e - 1) * 100 - 2 * c * 100  # noqa: E731
+    return {"costo": c * 100, "tp1": f(sig["tp1"]), "tp2": f(sig["tp2"]), "stop": f(sig["stop"])}
+
+
+def tamano(sig, tipo):
+    """Monto sugerido para arriesgar ~1 % del capital real (privado), con mínimo de orden."""
+    n = neto(sig, tipo)
+    perdida_pct = abs(n["stop"]) / 100
     riesgo = C.CAPITAL * C.RIESGO_POR_OPERACION
-    dist = abs(sig["entrada"] - sig["stop"])
-    u = riesgo / dist if dist else 0
-    return {"unidades": u, "valor": u * sig["entrada"], "riesgo": riesgo}
+    monto = riesgo / perdida_pct if perdida_pct else C.MIN_ORDEN
+    monto = max(C.MIN_ORDEN, min(monto, C.CAPITAL * 0.5))
+    monto = min(monto, C.CAPITAL)
+    return {"monto": monto, "perdida": monto * perdida_pct}
+
+
+def puntaje(sig, bt, n):
+    pf = bt.get("factor_beneficio") or 0
+    return sig["confianza"] * 0.5 + min(pf, 3) * 15 + n["tp2"] * 2
+
+
+def bolsa_abierta(ahora_utc):
+    ec = ahora_utc - timedelta(hours=5)
+    minutos = ec.hour * 60 + ec.minute
+    return ec.weekday() < 5 and 8 * 60 + 30 <= minutos < 15 * 60
 
 
 def registrar(estado, tipo, ticker, nombre, texto, ahora):
@@ -58,6 +82,7 @@ def registrar(estado, tipo, ticker, nombre, texto, ahora):
 
 def main():
     resumen = "--resumen" in sys.argv
+    manana = "--manana" in sys.argv
     ahora_dt = datetime.now(timezone.utc)
     if os.getenv("HOY_PRUEBA"):  # solo para pruebas
         ahora_dt = datetime.fromisoformat(os.getenv("HOY_PRUEBA")).replace(tzinfo=timezone.utc)
@@ -65,6 +90,9 @@ def main():
     hoy = ahora_dt.date()
     estado = cargar()
     salida = []
+    nuevas, bts = [], {}
+    for p_ in estado["abiertas"].values():
+        p_.pop("tamano", None)   # los montos no se guardan en el repositorio público
 
     lista = dict(C.ACTIVOS)
     for t, p in estado["abiertas"].items():
@@ -82,6 +110,7 @@ def main():
         parcial = df[df.index.date >= hoy]
         corto = C.PERMITIR_CORTOS.get(tipo, False)
         bt = E.backtest(cerr, corto)
+        bts[ticker] = bt
 
         # ---- 1) gestionar operación abierta ----
         pos = estado["abiertas"].get(ticker)
@@ -112,14 +141,12 @@ def main():
         ult = str(cerr.index[-1].date())
         sig = E.senal(cerr, len(cerr) - 1, corto)
         if not pos and sig and estado["ultima_senal"].get(ticker) != ult:
-            tam = tamano(sig)
-            txt = A.msg_entrada(nombre, ticker, sig, tam, bt)
-            A.enviar(txt)
-            registrar(estado, "entrada", ticker, nombre, txt, ahora)
+            n = neto(sig, tipo)
+            nuevas.append({"ticker": ticker, "nombre": nombre, "tipo": tipo, "sig": sig, "bt": bt,
+                           "neto": n, "puntaje": puntaje(sig, bt, n)})
             estado["ultima_senal"][ticker] = ult
             pos = E.nueva_posicion(sig, ult)
             pos["ultima_vela"] = ult
-            pos["tamano"] = {k: r2(v) for k, v in tam.items()}
             pos["nombre"], pos["tipo"], pos["stooq"] = nombre, tipo, stooq
             estado["abiertas"][ticker] = pos
 
@@ -153,6 +180,16 @@ def main():
                        r2(x.ema20), r2(x.ema50), r2(x.ema200)] for f, x in v.iterrows()],
         })
 
+    # ---- enviar entradas nuevas: la mejor primero, con estrella si hay varias ----
+    buenas = [x for x in nuevas if (x["bt"].get("factor_beneficio") or 0) >= 1]
+    mejor = max(buenas, key=lambda x: x["puntaje"])["ticker"] if len(nuevas) > 1 and buenas else None
+    for x in sorted(nuevas, key=lambda x: -x["puntaje"]):
+        cerrada = x["tipo"] == "accion" and not bolsa_abierta(ahora_dt)
+        privado, publico = A.msg_entrada(x["nombre"], x["ticker"], x["sig"], tamano(x["sig"], x["tipo"]),
+                                         x["bt"], x["neto"], x["ticker"] == mejor, cerrada)
+        A.enviar(privado)
+        registrar(estado, "entrada", x["ticker"], x["nombre"], publico, ahora)
+
     # abiertas enriquecidas con precio actual
     precios = {a["ticker"]: a.get("precio") for a in salida}
     abiertas = []
@@ -163,7 +200,6 @@ def main():
                          "fecha": p["fecha"], "entrada": r2(p["entrada"]), "stop": r2(p["stop"]),
                          "tp1": r2(p["tp1"]), "tp2": r2(p["tp2"]), "tp1_ok": p["tp1_ok"],
                          "confianza": p["confianza"], "motivo": p["motivo"], "precio": pr,
-                         "tamano": p.get("tamano"),
                          "flotante": r2(s * (pr / p["entrada"] - 1) * 100, 2) if pr else None})
 
     hist = estado["historial"]
@@ -179,6 +215,37 @@ def main():
                 "atr_stop": C.ATR_STOP, "atr_tp1": C.ATR_TP1, "atr_tp2": C.ATR_TP2},
              "activos": salida, "abiertas": abiertas, "historial": hist[:100],
              "estadisticas": stats, "alertas": estado["alertas"][:40]}, F_SALIDA)
+
+    if manana:
+        validas = []
+        for a in abiertas:
+            p = estado["abiertas"][a["ticker"]]
+            bt = bts.get(a["ticker"], {})
+            pf = bt.get("factor_beneficio") or 0
+            pr = a.get("precio")
+            if not pr or p["tp1_ok"] or pf < 1:
+                continue
+            dias = (hoy - datetime.fromisoformat(p["fecha"]).date()).days
+            s_ = 1 if p["lado"] == "compra" else -1
+            subio = s_ * (pr / p["entrada"] - 1) * 100
+            al_stop = s_ * (pr - p["stop"]) / pr * 100
+            if dias > 7 or subio > 1.5 or al_stop < 1.5:
+                continue
+            tipo = p.get("tipo") or C.ACTIVOS.get(a["ticker"], ("", "accion"))[1]
+            n = neto(p, tipo, pr)
+            validas.append((puntaje(p, bt, n), a, p, n, tipo))
+        validas.sort(key=lambda v: -v[0])
+        if validas:
+            lineas = ["☀️ <b>Señales que todavía valen hoy</b> (bolsa abierta 8:30–15:00)"]
+            for k, (_, a, p, n, tipo) in enumerate(validas):
+                tam = tamano(p, tipo)
+                lineas.append(f"{'⭐ ' if k == 0 else '• '}<b>{a['nombre']}</b> ({a['ticker']}): ahora {A.fmt(a['precio'])} "
+                              f"(señal {A.fmt(p['entrada'])}) · stop {A.fmt(p['stop'])} · obj. 1 {A.fmt(p['tp1'])}\n"
+                              f"   Neto: obj. 1 {n['tp1']:+.1f}% · obj. 2 {n['tp2']:+.1f}% · stop {n['stop']:+.1f}% · monto ${tam['monto']:.0f}")
+            lineas.append("⭐ = la mejor según confianza, historial y ganancia neta.")
+        else:
+            lineas = ["☀️ Hoy no hay señales abiertas que convenga tomar. Espera la próxima alerta."]
+        A.enviar("\n".join(lineas), "Senales de hoy")
 
     if resumen:
         lineas = [f"📊 <b>Resumen AlexTrade</b> · {hoy}"]

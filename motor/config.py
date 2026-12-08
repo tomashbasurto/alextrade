@@ -75,7 +75,12 @@ ATR_TP2 = 4.0         # objetivo 2 (+4 ATR): cierra la operación
 CONFIANZA_MIN = 55    # no alerta entradas con puntaje menor
 
 # ---------------- Gestión de riesgo ----------------
-CAPITAL = 1000.0      # capital de referencia en USD (solo para calcular tamaño sugerido)
+import os as _os
+# Capital real: se lee del secreto privado CAPITAL_USD de GitHub (no se publica). Sin él, 1000 de referencia.
+CAPITAL = float(_os.getenv("CAPITAL_USD") or 1000)
+# Costo aproximado por lado (compra o venta). Acciones en Binance con montos chicos: ~1,4 % visto en la práctica.
+COSTO_LADO = {"accion": 0.014, "cripto": 0.001, "materia": 0.001}
+MIN_ORDEN = 5.0       # orden mínima en Binance (USD)
 RIESGO_POR_OPERACION = 0.01   # 1 % del capital arriesgado por operación
 
 # ---------------- Backtest ----------------

@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "30 0 * * *"     # 19:30 Ecuador: cierre diario + resumen
     - cron: "0 */4 * * *"    # cada 4 h: vigila stops y objetivos
+    - cron: "45 13 * * 1-5"  # 8:45 Ecuador, lunes a viernes: señales que todavía valen
   workflow_dispatch:          # botón "Run workflow" para ejecutarlo a mano
 
 permissions:
@@ -33,8 +34,11 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          CAPITAL_USD: ${{ secrets.CAPITAL_USD }}
         run: |
-          if [ "${{ github.event.schedule }}" = "30 0 * * *" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event.schedule }}" = "45 13 * * 1-5" ]; then
+            python motor/run.py --manana
+          elif [ "${{ github.event.schedule }}" = "30 0 * * *" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python motor/run.py --resumen
           else
             python motor/run.py
