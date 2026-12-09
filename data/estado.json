@@ -13,7 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-07"
+   "ultima_vela": "2026-12-08"
   },
   "LIN": {
    "lado": "compra",
@@ -28,7 +28,7 @@
    "fecha": "2026-11-30",
    "confianza": 83,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-07",
+   "ultima_vela": "2026-12-08",
    "nombre": "Linde",
    "tipo": "accion",
    "stooq": "lin.us"
@@ -46,7 +46,7 @@
    "fecha": "2026-12-02",
    "confianza": 79,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-07",
+   "ultima_vela": "2026-12-08",
    "nombre": "Mastercard",
    "tipo": "accion",
    "stooq": "ma.us"
@@ -64,7 +64,7 @@
    "fecha": "2026-12-03",
    "confianza": 64,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-07",
+   "ultima_vela": "2026-12-08",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "stooq": "cl.f"
@@ -82,7 +82,7 @@
    "fecha": "2026-12-03",
    "confianza": 70,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-07",
+   "ultima_vela": "2026-12-08",
    "nombre": "S&P Global",
    "tipo": "accion",
    "stooq": "spgi.us"
@@ -100,7 +100,7 @@
    "fecha": "2026-12-04",
    "confianza": 90,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-07",
+   "ultima_vela": "2026-12-08",
    "nombre": "Regeneron",
    "tipo": "accion",
    "stooq": "regn.us"
