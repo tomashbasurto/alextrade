@@ -15,24 +15,6 @@
    "motivo": "cruce MACD",
    "ultima_vela": "2026-12-09"
   },
-  "LIN": {
-   "lado": "compra",
-   "entrada": 530.3400268554688,
-   "stop": 511.25933365038287,
-   "stop_inicial": 511.25933365038287,
-   "tp1": 549.4207200605547,
-   "tp2": 568.5014132656405,
-   "tp1_ok": false,
-   "abierta": 1.0,
-   "r_acum": 0.0,
-   "fecha": "2026-11-30",
-   "confianza": 83,
-   "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-09",
-   "nombre": "Linde",
-   "tipo": "accion",
-   "stooq": "lin.us"
-  },
   "MA": {
    "lado": "compra",
    "entrada": 672.1900024414062,
@@ -106,8 +88,26 @@
    "stooq": "regn.us"
   }
  },
- "historial": [],
+ "historial": [
+  {
+   "ticker": "LIN",
+   "nombre": "Linde",
+   "lado": "compra",
+   "fecha": "2026-11-30",
+   "salida": "2026-12-10",
+   "entrada": 530.34,
+   "resultado": -3.6,
+   "r": -1.0
+  }
+ ],
  "alertas": [
+  {
+   "fecha": "2026-12-10 19:13 UTC",
+   "tipo": "stop",
+   "ticker": "LIN",
+   "nombre": "Linde",
+   "texto": "🔴 <b>STOP LOSS · Linde</b> (LIN, compra)\nPrecio: <b>511.26</b> · entrada 530.34\nCierra la posición. Resultado: -3.6%"
+  },
   {
    "fecha": "2026-12-05 05:56 UTC",
    "tipo": "entrada",
