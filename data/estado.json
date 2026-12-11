@@ -13,7 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-09"
+   "ultima_vela": "2026-12-10"
   },
   "MA": {
    "lado": "compra",
@@ -28,7 +28,7 @@
    "fecha": "2026-12-02",
    "confianza": 79,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-09",
+   "ultima_vela": "2026-12-10",
    "nombre": "Mastercard",
    "tipo": "accion",
    "stooq": "ma.us"
@@ -46,7 +46,7 @@
    "fecha": "2026-12-03",
    "confianza": 64,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-09",
+   "ultima_vela": "2026-12-10",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "stooq": "cl.f"
@@ -64,7 +64,7 @@
    "fecha": "2026-12-03",
    "confianza": 70,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-09",
+   "ultima_vela": "2026-12-10",
    "nombre": "S&P Global",
    "tipo": "accion",
    "stooq": "spgi.us"
@@ -82,10 +82,29 @@
    "fecha": "2026-12-04",
    "confianza": 90,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-09",
+   "ultima_vela": "2026-12-10",
    "nombre": "Regeneron",
    "tipo": "accion",
    "stooq": "regn.us"
+  },
+  "GC=F": {
+   "lado": "venta",
+   "entrada": 3745.800048828125,
+   "stop": 3977.633813382986,
+   "stop_inicial": 3977.633813382986,
+   "tp1": 3513.966284273264,
+   "tp2": 3282.1325197184033,
+   "tp1_ok": false,
+   "abierta": 1.0,
+   "r_acum": 0.0,
+   "fecha": "2026-12-10",
+   "confianza": 68,
+   "motivo": "rebote en EMA20",
+   "atr": 115.91688227743046,
+   "ultima_vela": "2026-12-10",
+   "nombre": "Oro",
+   "tipo": "materia",
+   "stooq": "gc.f"
   }
  },
  "historial": [
@@ -101,6 +120,13 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-11 06:49 UTC",
+   "tipo": "entrada",
+   "ticker": "GC=F",
+   "nombre": "Oro",
+   "texto": "🔻 <b>ENTRADA VENTA EN CORTO · Oro</b> (GC=F)\nPrecio: <b>3,746</b>\n🛑 Stop: 3,978 (+6.2%)\n🎯 Objetivo 1: 3,514 (-6.2%) → cierra 50% y sube el stop a la entrada\n📈 Después del objetivo 1 el stop sube solo detrás del precio: te avisaré para que lo actualices\nConfianza: <b>68/100</b> · rebote en EMA20\nCon comisión (~0.1% por lado): objetivo 1 ≈ +6.0% · stop ≈ -6.4%\nHistórico 2019–hoy: 51.1% acierto · factor 1.34 · 47 operaciones\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
   {
    "fecha": "2026-12-10 19:13 UTC",
    "tipo": "stop",
@@ -157,6 +183,7 @@
   "MA": "2026-12-02",
   "CL=F": "2026-12-03",
   "SPGI": "2026-12-03",
-  "REGN": "2026-12-04"
+  "REGN": "2026-12-04",
+  "GC=F": "2026-12-10"
  }
 }
