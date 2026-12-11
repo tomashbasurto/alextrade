@@ -36,20 +36,21 @@
   "CL=F": {
    "lado": "venta",
    "entrada": 84.36000061035156,
-   "stop": 91.94949792465503,
+   "stop": 84.36000061035156,
    "stop_inicial": 91.94949792465503,
    "tp1": 76.77050329604809,
    "tp2": 69.18100598174463,
-   "tp1_ok": false,
-   "abierta": 1.0,
-   "r_acum": 0.0,
+   "tp1_ok": true,
+   "abierta": 0.5,
+   "r_acum": 0.5,
    "fecha": "2026-12-03",
    "confianza": 64,
    "motivo": "rebote en EMA20",
    "ultima_vela": "2026-12-10",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
-   "stooq": "cl.f"
+   "stooq": "cl.f",
+   "extremo": 75.70999908447266
   },
   "SPGI": {
    "lado": "compra",
@@ -120,6 +121,13 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-11 15:38 UTC",
+   "tipo": "tp1",
+   "ticker": "CL=F",
+   "nombre": "Petróleo WTI",
+   "texto": "🎯 <b>OBJETIVO 1 · Petróleo WTI</b> (CL=F, venta)\nPrecio: <b>76.77</b> · entrada 84.36\nCierra el 50 %. Stop movido a la entrada (84.36): esta operación ya no puede perder."
+  },
   {
    "fecha": "2026-12-11 06:49 UTC",
    "tipo": "entrada",
