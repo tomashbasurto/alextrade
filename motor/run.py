@@ -1,12 +1,17 @@
 """AlexTrade Señales: revisa mercados, gestiona operaciones, envía alertas y genera signals.json.
 
-Uso:  python motor/run.py            (ejecución normal)
-      python motor/run.py --resumen  (además envía resumen diario por Telegram)
+Uso:  python motor/run.py            (ejecución normal; corre cada hora)
+      python motor/run.py --resumen  (fuerza el resumen diario)
+      python motor/run.py --manana   (fuerza el aviso de la mañana)
+
+El resumen y el aviso de la mañana se envían solos una vez al día, en la primera ejecución
+que cae dentro de su horario. Así no se pierden aunque GitHub salte o atrase una ejecución.
 """
 import json
 import os
 import sys
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 import numpy as np
 
@@ -19,6 +24,8 @@ import estrategia as E  # noqa: E402
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F_ESTADO = os.path.join(RAIZ, "data", "estado.json")
 F_SALIDA = os.path.join(RAIZ, "web", "data", "signals.json")
+NY = ZoneInfo("America/New_York")
+EC = ZoneInfo("America/Guayaquil")
 
 
 def cargar():
@@ -68,10 +75,31 @@ def puntaje(sig, bt, n):
     return sig["confianza"] * 0.5 + min(pf, 3) * 15 + n["tp2"] * 2
 
 
+def horario_bolsa(ahora_utc):
+    """Apertura y cierre de la bolsa de EE. UU. (9:30–16:00 Nueva York) en hora de Ecuador.
+    En invierno de EE. UU. es 9:30–16:00 en Ecuador; con su horario de verano, 8:30–15:00."""
+    ny = ahora_utc.astimezone(NY)
+    abre = ny.replace(hour=9, minute=30, second=0, microsecond=0).astimezone(EC)
+    cierra = ny.replace(hour=16, minute=0, second=0, microsecond=0).astimezone(EC)
+    return abre, cierra
+
+
 def bolsa_abierta(ahora_utc):
-    ec = ahora_utc - timedelta(hours=5)
-    minutos = ec.hour * 60 + ec.minute
-    return ec.weekday() < 5 and 8 * 60 + 30 <= minutos < 15 * 60
+    abre, cierra = horario_bolsa(ahora_utc)
+    return abre.weekday() < 5 and abre <= ahora_utc.astimezone(EC) < cierra
+
+
+def hhmm(d):
+    return f"{d.hour}:{d.minute:02d}"
+
+
+def toca_aviso(estado, clave, dia):
+    """True si el aviso 'clave' todavía no se envió para 'dia'."""
+    return estado.get("avisos", {}).get(clave) != str(dia)
+
+
+def marcar_aviso(estado, clave, dia):
+    estado.setdefault("avisos", {})[clave] = str(dia)
 
 
 def registrar(estado, tipo, ticker, nombre, texto, ahora):
@@ -81,14 +109,22 @@ def registrar(estado, tipo, ticker, nombre, texto, ahora):
 
 
 def main():
-    resumen = "--resumen" in sys.argv
-    manana = "--manana" in sys.argv
     ahora_dt = datetime.now(timezone.utc)
     if os.getenv("HOY_PRUEBA"):  # solo para pruebas
         ahora_dt = datetime.fromisoformat(os.getenv("HOY_PRUEBA")).replace(tzinfo=timezone.utc)
     ahora = ahora_dt.strftime("%Y-%m-%d %H:%M UTC")
     hoy = ahora_dt.date()
     estado = cargar()
+    ec = ahora_dt.astimezone(EC)
+    abre, cierra = horario_bolsa(ahora_dt)
+    # Resumen: desde las 19:00 de Ecuador (vela diaria cerrada) hasta las 6:00, una vez por día.
+    dia_resumen = (ec - timedelta(hours=19)).date()
+    resumen = "--resumen" in sys.argv or (
+        (ec.hour >= 19 or ec.hour < 6) and toca_aviso(estado, "resumen", dia_resumen))
+    # Aviso de la mañana: días de bolsa, desde 1 h antes de la apertura hasta 3 h después.
+    manana = "--manana" in sys.argv or (
+        abre.weekday() < 5 and abre - timedelta(hours=1) <= ec < abre + timedelta(hours=3)
+        and toca_aviso(estado, "manana", ec.date()))
     salida = []
     nuevas, bts = [], {}
     for p_ in estado["abiertas"].values():
@@ -109,7 +145,7 @@ def main():
         cerr = df[df.index.date < hoy]            # solo velas diarias cerradas
         parcial = df[df.index.date >= hoy]
         corto = C.PERMITIR_CORTOS.get(tipo, False)
-        bt = E.backtest(cerr, corto)
+        bt = E.backtest(cerr, corto, costo=C.COSTO_LADO.get(tipo, C.COMISION))
         bts[ticker] = bt
 
         # ---- 1) gestionar operación abierta ----
@@ -184,7 +220,7 @@ def main():
     buenas = [x for x in nuevas if (x["bt"].get("factor_beneficio") or 0) >= 1]
     mejor = max(buenas, key=lambda x: x["puntaje"])["ticker"] if len(nuevas) > 1 and buenas else None
     for x in sorted(nuevas, key=lambda x: -x["puntaje"]):
-        cerrada = x["tipo"] == "accion" and not bolsa_abierta(ahora_dt)
+        cerrada = hhmm(abre) if x["tipo"] == "accion" and not bolsa_abierta(ahora_dt) else False
         privado, publico = A.msg_entrada(x["nombre"], x["ticker"], x["sig"], tamano(x["sig"], x["tipo"]),
                                          x["bt"], x["neto"], x["ticker"] == mejor, cerrada)
         A.enviar(privado)
@@ -212,7 +248,8 @@ def main():
     guardar(estado, F_ESTADO)
     guardar({"generado": ahora, "demo": False, "config": {
                 "capital": C.CAPITAL, "riesgo": C.RIESGO_POR_OPERACION,
-                "atr_stop": C.ATR_STOP, "atr_tp1": C.ATR_TP1, "atr_tp2": C.ATR_TP2},
+                "atr_stop": C.ATR_STOP, "atr_tp1": C.ATR_TP1, "atr_tp2": C.ATR_TP2,
+                "costo_lado": C.COSTO_LADO},
              "activos": salida, "abiertas": abiertas, "historial": hist[:100],
              "estadisticas": stats, "alertas": estado["alertas"][:40]}, F_SALIDA)
 
@@ -236,7 +273,7 @@ def main():
             validas.append((puntaje(p, bt, n), a, p, n, tipo))
         validas.sort(key=lambda v: -v[0])
         if validas:
-            lineas = ["☀️ <b>Señales que todavía valen hoy</b> (bolsa abierta 8:30–15:00)"]
+            lineas = [f"☀️ <b>Señales que todavía valen hoy</b> (bolsa abierta {hhmm(abre)}–{hhmm(cierra)}, hora de Ecuador)"]
             for k, (_, a, p, n, tipo) in enumerate(validas):
                 tam = tamano(p, tipo)
                 lineas.append(f"{'⭐ ' if k == 0 else '• '}<b>{a['nombre']}</b> ({a['ticker']}): ahora {A.fmt(a['precio'])} "
@@ -246,9 +283,10 @@ def main():
         else:
             lineas = ["☀️ Hoy no hay señales abiertas que convenga tomar. Espera la próxima alerta."]
         A.enviar("\n".join(lineas), "Senales de hoy")
+        marcar_aviso(estado, "manana", ec.date())
 
     if resumen:
-        lineas = [f"📊 <b>Resumen AlexTrade</b> · {hoy}"]
+        lineas = [f"📊 <b>Resumen AlexTrade</b> · {dia_resumen}"]
         if abiertas:
             lineas.append("<b>Operaciones abiertas:</b>")
             for a in abiertas:
@@ -259,6 +297,15 @@ def main():
         if vig:
             lineas.append("👀 En tendencia, esperando entrada: " + ", ".join(vig))
         A.enviar("\n".join(lineas), "Resumen AlexTrade")
+        marcar_aviso(estado, "resumen", dia_resumen)
+    if manana or resumen:
+        guardar(estado, F_ESTADO)
+    if A.FALLIDOS:
+        print("::error::Telegram no aceptó: " + ", ".join(A.FALLIDOS))
+        salida_gh = os.getenv("GITHUB_OUTPUT")
+        if salida_gh:
+            with open(salida_gh, "a", encoding="utf-8") as f:
+                f.write(f"fallos={len(A.FALLIDOS)}\n")
     print("Listo:", ahora)
 
 

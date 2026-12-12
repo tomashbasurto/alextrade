@@ -1,11 +1,13 @@
 """Envío de alertas por Telegram (y ntfy opcional)."""
 import os
+import re
 
 import requests
 
 TOKEN = os.getenv("TELEGRAM_TOKEN", "")
 CHAT = os.getenv("TELEGRAM_CHAT_ID", "")
 NTFY = os.getenv("NTFY_TOPIC", "")
+FALLIDOS = []   # mensajes que Telegram no aceptó en esta ejecución
 
 
 def fmt(x):
@@ -24,26 +26,46 @@ def pct(a, b):
     return (b / a - 1) * 100
 
 
+def html_seguro(texto):
+    """Escapa los & sueltos (S&P Global, AT&T): Telegram rechaza el mensaje entero si no."""
+    return re.sub(r"&(?!(?:amp|lt|gt|quot|#\d+);)", "&amp;", texto)
+
+
+def plano(texto):
+    return re.sub(r"</?(?:b|i)>", "", texto)
+
+
 def enviar(texto, titulo="AlexTrade"):
+    """Envía por Telegram. Si Telegram rechaza el formato, lo reenvía como texto simple.
+    Devuelve True si llegó. Los fallos quedan en el registro de GitHub Actions."""
     print("ALERTA:\n" + texto + "\n")
+    ok = not (TOKEN and CHAT)
     if TOKEN and CHAT:
-        try:
-            requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage",
-                          json={"chat_id": CHAT, "text": texto, "parse_mode": "HTML",
-                                "disable_web_page_preview": True}, timeout=20)
-        except Exception as e:  # noqa: BLE001
-            print("Telegram falló:", e)
+        url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
+        intentos = [{"text": html_seguro(texto), "parse_mode": "HTML"}, {"text": plano(texto)}]
+        for datos in intentos:
+            try:
+                r = requests.post(url, json={"chat_id": CHAT, "disable_web_page_preview": True, **datos}, timeout=20)
+                if r.ok:
+                    ok = True
+                    break
+                print(f"::warning::Telegram rechazó el mensaje ({r.status_code}): {r.text[:200]}")
+            except Exception as e:  # noqa: BLE001
+                print(f"::warning::Telegram falló: {e}")
     if NTFY:
         try:
-            plano = texto.replace("<b>", "").replace("</b>", "").replace("<i>", "").replace("</i>", "")
-            requests.post(f"https://ntfy.sh/{NTFY}", data=plano.encode(),
+            requests.post(f"https://ntfy.sh/{NTFY}", data=plano(texto).encode(),
                           headers={"Title": titulo, "Tags": "chart_with_upwards_trend"}, timeout=20)
         except Exception as e:  # noqa: BLE001
             print("ntfy falló:", e)
+    if not ok:
+        FALLIDOS.append(titulo)
+    return ok
 
 
 def msg_entrada(nombre, ticker, sig, tam, bt, neto, estrella=False, bolsa_cerrada=False):
-    """Devuelve (texto para Telegram, texto público sin montos)."""
+    """Devuelve (texto para Telegram, texto público sin montos).
+    bolsa_cerrada: hora de apertura en Ecuador (texto) si la bolsa está cerrada, o False."""
     s = 1 if sig["lado"] == "compra" else -1
     e = sig["entrada"]
     icono = "🟢" if s == 1 else "🔻"
@@ -68,7 +90,7 @@ def msg_entrada(nombre, ticker, sig, tam, bt, neto, estrella=False, bolsa_cerrad
         t.append(f"Histórico {bt['desde'][:4]}–hoy: {bt['acierto']}% acierto · "
                  f"factor {bt['factor_beneficio']} · {bt['operaciones']} operaciones")
     if bolsa_cerrada:
-        t.append("⏰ Bolsa cerrada: espera a las 8:30 (Ecuador) y usa orden límite")
+        t.append(f"⏰ Bolsa cerrada: abre a las {bolsa_cerrada} (hora de Ecuador). Usa orden límite")
     t.append("<i>Señal automática, no es asesoría financiera.</i>")
     privado = "\n".join(t)
     publico = "\n".join(x for x in t if not x.startswith("💵"))

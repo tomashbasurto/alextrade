@@ -2,6 +2,7 @@
 
 Criterio para "pasa": al menos 15 operaciones, factor de beneficio total >= 1,3
 y factor >= 1,0 en cada mitad del periodo (para descartar resultados de pura suerte).
+Cada activo se mide con su costo real por lado (config.COSTO_LADO).
 """
 import json
 import os
@@ -41,7 +42,8 @@ def main():
         if df is None:
             continue
         df = E.calcular(df)
-        bt = E.backtest(df, False, todas=True)
+        costo = C.COSTO_LADO.get("cripto" if tipo == "cripto" else "accion", C.COMISION)
+        bt = E.backtest(df, False, todas=True, costo=costo)
         n = bt.get("operaciones", 0)
         if not n:
             filas.append({"ticker": t, "tipo": tipo, "operaciones": 0, "pasa": False})
@@ -59,7 +61,8 @@ def main():
                       "en_app": t in C.ACTIVOS})
     filas.sort(key=lambda f: (f["pasa"], f.get("factor") or 0), reverse=True)
     salida = {"generado": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "anios": ANIOS,
-              "criterio": "≥15 operaciones, factor ≥1,3 y ≥1,0 en cada mitad del periodo",
+              "criterio": "≥15 operaciones, factor ≥1,3 y ≥1,0 en cada mitad del periodo, con tu costo real (acciones %s %%, cripto %s %% por lado)" % (
+                  f"{C.COSTO_LADO['accion'] * 100:.1f}".replace(".", ","), f"{C.COSTO_LADO['cripto'] * 100:.1f}".replace(".", ",")),
               "probados": len(filas), "pasan": sum(f["pasa"] for f in filas), "activos": filas}
     ruta = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "web", "data", "escaner.json")
     with open(ruta, "w", encoding="utf-8") as f:

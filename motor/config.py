@@ -80,10 +80,11 @@ import os as _os
 # Capital real: se lee del secreto privado CAPITAL_USD de GitHub (no se publica). Sin él, 1000 de referencia.
 CAPITAL = float(_os.getenv("CAPITAL_USD") or 1000)
 # Costo aproximado por lado (compra o venta). Acciones en Binance con montos chicos: ~1,4 % visto en la práctica.
+# Se usa en las alertas, en el backtest de cada activo y en el escáner, para que los resultados sean los reales.
 COSTO_LADO = {"accion": 0.014, "cripto": 0.001, "materia": 0.001}
 MIN_ORDEN = 5.0       # orden mínima en Binance (USD)
 RIESGO_POR_OPERACION = 0.01   # 1 % del capital arriesgado por operación
 
 # ---------------- Backtest ----------------
 ANIOS_BACKTEST = 8   # igual que el escáner
-COMISION = 0.001      # 0,1 % por lado
+COMISION = 0.001      # costo por defecto si un mercado no aparece en COSTO_LADO

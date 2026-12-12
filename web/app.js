@@ -157,10 +157,17 @@ function vHistorial() {
    <p class="sub">Resultado por operación completa (50 % se cierra en el objetivo 1). No incluye comisiones.</p>`;
 }
 
+function costos() {
+  const c = (D.config || {}).costo_lado;
+  if (!c) return "";
+  const p = x => (x * 100).toFixed(1).replace(".", ",") + " %";
+  return ` y tu costo real por lado (acciones ${p(c.accion)}, cripto ${p(c.cripto)})`;
+}
+
 function vBacktest() {
   const l = D.activos.filter(a => a.backtest && a.backtest.operaciones).sort((a, b) => (b.backtest.factor_beneficio || 0) - (a.backtest.factor_beneficio || 0));
   return `<h2>Backtest: la estrategia en datos históricos</h2>
-   <p class="sub">Desde ${esc(l[0]?.backtest.desde || "")} hasta hoy, con la misma regla de las alertas. Factor sobre 1,0 = ganó más de lo que perdió. Caída = la peor racha de pérdidas. Resultados pasados no garantizan los futuros.</p>
+   <p class="sub">Desde ${esc(l[0]?.backtest.desde || "")} hasta hoy, con la misma regla de las alertas${costos()}. Factor sobre 1,0 = ganó más de lo que perdió. Caída = la peor racha de pérdidas. Resultados pasados no garantizan los futuros.</p>
    <div class="card"><div class="scroll"><table><thead><tr><th>Activo</th><th class="num">Oper.</th><th class="num">Acierto</th><th class="num">Factor</th><th class="num">Caída</th></tr></thead><tbody>
    ${l.map(a => { const b = a.backtest; return `<tr class="mk" data-t="${esc(a.ticker)}" style="display:table-row"><td>${esc(a.nombre)}</td><td class="num">${b.operaciones}</td><td class="num">${dec(b.acierto)}%</td><td class="num ${b.factor_beneficio >= 1 ? "up" : "down"}">${dec(b.factor_beneficio)}</td><td class="num">${dec(b.max_drawdown)}%</td></tr>`; }).join("")}
    </tbody></table></div></div>${vEscaner()}`;

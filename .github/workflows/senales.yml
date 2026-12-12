@@ -2,9 +2,10 @@ name: Señales AlexTrade
 
 on:
   schedule:
-    - cron: "30 0 * * *"     # 19:30 Ecuador: cierre diario + resumen
-    - cron: "0 */4 * * *"    # cada 4 h: vigila stops y objetivos
-    - cron: "45 13 * * 1-5"  # 8:45 Ecuador, lunes a viernes: señales que todavía valen
+    # Cada hora al minuto 23. GitHub salta o atrasa muchas ejecuciones (sobre todo en punto),
+    # así que el motor decide solo cuándo toca el resumen (desde las 19:00 de Ecuador) y el
+    # aviso de la mañana (cerca de la apertura de la bolsa), una vez al día cada uno.
+    - cron: "23 * * * *"
   workflow_dispatch:          # botón "Run workflow" para ejecutarlo a mano
 
 permissions:
@@ -19,6 +20,8 @@ concurrency:
 jobs:
   senales:
     runs-on: ubuntu-latest
+    outputs:
+      fallos: ${{ steps.motor.outputs.fallos }}
     steps:
       - uses: actions/checkout@v4
 
@@ -30,19 +33,13 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Revisar mercados y enviar alertas
+        id: motor
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           CAPITAL_USD: ${{ secrets.CAPITAL_USD }}
-        run: |
-          if [ "${{ github.event.schedule }}" = "45 13 * * 1-5" ]; then
-            python motor/run.py --manana
-          elif [ "${{ github.event.schedule }}" = "30 0 * * *" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            python motor/run.py --resumen
-          else
-            python motor/run.py
-          fi
+        run: python motor/run.py
 
       - name: Guardar estado
         run: |
@@ -71,3 +68,13 @@ jobs:
         run: sleep 60
       - if: steps.intento1.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+  # Si Telegram rechazó algún mensaje, la ejecución queda en rojo y GitHub te avisa por correo.
+  comprobar:
+    needs: [senales, publicar]
+    if: always() && needs.senales.outputs.fallos != ''
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::Telegram no aceptó ${{ needs.senales.outputs.fallos }} mensaje(s). Revisa el paso 'Revisar mercados' de esta ejecución."
+          exit 1

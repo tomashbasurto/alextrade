@@ -28,9 +28,14 @@ Alertas de entrada y salida para cripto, acciones, oro y petróleo. La estrategi
 
 ## Horarios
 
-- **19:30 (hora de Ecuador):** revisa el cierre diario, envía las entradas nuevas y el resumen del día.
-- **Cada 4 horas:** vigila los stops y los objetivos de las operaciones abiertas.
-- GitHub a veces retrasa las ejecuciones programadas entre 5 y 20 minutos.
+- **Cada hora (minuto 23):** vigila stops y objetivos, y busca entradas nuevas. GitHub salta o atrasa muchas ejecuciones programadas, por eso corre seguido.
+- **Resumen del día:** lo manda la primera ejecución después de las 19:00 (hora de Ecuador), una vez por día.
+- **Aviso de la mañana:** en días de bolsa, la primera ejecución desde 1 hora antes de la apertura. La bolsa de EE. UU. abre 9:30–16:00 en Ecuador en invierno de EE. UU. y 8:30–15:00 con su horario de verano; el motor lo calcula solo.
+- Si Telegram rechaza un mensaje, el motor lo reenvía como texto simple y, si aun así falla, la ejecución queda en rojo y GitHub te avisa por correo.
+
+## Costos
+
+El backtest de cada activo, el escáner y las alertas usan el costo real por lado de `COSTO_LADO` en `motor/config.py` (acciones 1,4 %, cripto 0,1 %).
 
 ## Antes de usar dinero real
 

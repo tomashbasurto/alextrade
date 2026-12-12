@@ -184,7 +184,9 @@ def resultado_pct(pos):
 
 
 # ---------------- Backtest ----------------
-def backtest(df, permitir_corto=False, todas=False):
+def backtest(df, permitir_corto=False, todas=False, costo=None):
+    """costo: comisión por lado (0,014 = 1,4 %). Sin dato usa C.COMISION."""
+    costo = C.COMISION if costo is None else costo
     ops, pos = [], None
     capital, pico, max_dd = 1.0, 1.0, 0.0
     for i in range(C.EMA_LENTA + 5, len(df)):
@@ -192,7 +194,7 @@ def backtest(df, permitir_corto=False, todas=False):
         if pos:
             gestionar(pos, r)
             if pos["abierta"] == 0:
-                pct = resultado_pct(pos) - 2 * C.COMISION * 100
+                pct = resultado_pct(pos) - 2 * costo * 100
                 capital *= 1 + pct / 100 * 0.25   # 25 % del capital por operación
                 pico = max(pico, capital)
                 max_dd = max(max_dd, 1 - capital / pico)
@@ -220,5 +222,6 @@ def backtest(df, permitir_corto=False, todas=False):
         "retorno_comprar_mantener": round((df.Close.iloc[-1] / ini - 1) * 100, 1),
         "max_drawdown": round(max_dd * 100, 1),
         "desde": str(df.index[C.EMA_LENTA + 5].date()),
+        "costo_lado": round(costo * 100, 2),
         "ultimas": ops if todas else ops[-8:],
     }
