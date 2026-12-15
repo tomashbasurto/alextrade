@@ -13,7 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-11"
+   "ultima_vela": "2026-12-14"
   },
   "MA": {
    "lado": "compra",
@@ -28,7 +28,7 @@
    "fecha": "2026-12-02",
    "confianza": 79,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-11",
+   "ultima_vela": "2026-12-14",
    "nombre": "Mastercard",
    "tipo": "accion",
    "stooq": "ma.us"
@@ -46,29 +46,11 @@
    "fecha": "2026-12-03",
    "confianza": 64,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-11",
+   "ultima_vela": "2026-12-14",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "stooq": "cl.f",
    "extremo": 75.68000030517578
-  },
-  "SPGI": {
-   "lado": "compra",
-   "entrada": 461.07000732421875,
-   "stop": 439.8333649415109,
-   "stop_inicial": 439.8333649415109,
-   "tp1": 482.3066497069266,
-   "tp2": 503.5432920896344,
-   "tp1_ok": false,
-   "abierta": 1.0,
-   "r_acum": 0.0,
-   "fecha": "2026-12-03",
-   "confianza": 70,
-   "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-11",
-   "nombre": "S&P Global",
-   "tipo": "accion",
-   "stooq": "spgi.us"
   },
   "REGN": {
    "lado": "compra",
@@ -83,7 +65,7 @@
    "fecha": "2026-12-04",
    "confianza": 90,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-11",
+   "ultima_vela": "2026-12-14",
    "nombre": "Regeneron",
    "tipo": "accion",
    "stooq": "regn.us"
@@ -102,13 +84,23 @@
    "confianza": 68,
    "motivo": "rebote en EMA20",
    "atr": 115.91688227743046,
-   "ultima_vela": "2026-12-11",
+   "ultima_vela": "2026-12-14",
    "nombre": "Oro",
    "tipo": "materia",
    "stooq": "gc.f"
   }
  },
  "historial": [
+  {
+   "ticker": "SPGI",
+   "nombre": "S&P Global",
+   "lado": "compra",
+   "fecha": "2026-12-03",
+   "salida": "2026-12-14",
+   "entrada": 461.07,
+   "resultado": -3.13,
+   "r": -0.68
+  },
   {
    "ticker": "LIN",
    "nombre": "Linde",
@@ -121,6 +113,13 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-15 03:54 UTC",
+   "tipo": "tendencia_rota",
+   "ticker": "SPGI",
+   "nombre": "S&P Global",
+   "texto": "🟠 <b>TENDENCIA ROTA · S&P Global</b> (SPGI, compra)\nPrecio: <b>446.66</b> · entrada 461.07\nEl precio cerró al otro lado de la EMA50. Cierra lo que queda. Resultado total: -3.1%"
+  },
   {
    "fecha": "2026-12-11 15:38 UTC",
    "tipo": "tp1",
@@ -195,6 +194,6 @@
   "GC=F": "2026-12-10"
  },
  "avisos": {
-  "resumen": "2026-12-13"
+  "resumen": "2026-12-14"
  }
 }
