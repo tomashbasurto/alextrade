@@ -13,25 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-14"
-  },
-  "MA": {
-   "lado": "compra",
-   "entrada": 672.1900024414062,
-   "stop": 644.5225814215694,
-   "stop_inicial": 644.5225814215694,
-   "tp1": 699.8574234612431,
-   "tp2": 727.52484448108,
-   "tp1_ok": false,
-   "abierta": 1.0,
-   "r_acum": 0.0,
-   "fecha": "2026-12-02",
-   "confianza": 79,
-   "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-14",
-   "nombre": "Mastercard",
-   "tipo": "accion",
-   "stooq": "ma.us"
+   "ultima_vela": "2026-12-15"
   },
   "CL=F": {
    "lado": "venta",
@@ -46,7 +28,7 @@
    "fecha": "2026-12-03",
    "confianza": 64,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-14",
+   "ultima_vela": "2026-12-15",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "stooq": "cl.f",
@@ -65,7 +47,7 @@
    "fecha": "2026-12-04",
    "confianza": 90,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-14",
+   "ultima_vela": "2026-12-15",
    "nombre": "Regeneron",
    "tipo": "accion",
    "stooq": "regn.us"
@@ -84,13 +66,23 @@
    "confianza": 68,
    "motivo": "rebote en EMA20",
    "atr": 115.91688227743046,
-   "ultima_vela": "2026-12-14",
+   "ultima_vela": "2026-12-15",
    "nombre": "Oro",
    "tipo": "materia",
    "stooq": "gc.f"
   }
  },
  "historial": [
+  {
+   "ticker": "MA",
+   "nombre": "Mastercard",
+   "lado": "compra",
+   "fecha": "2026-12-02",
+   "salida": "2026-12-15",
+   "entrada": 672.19,
+   "resultado": -4.12,
+   "r": -1.0
+  },
   {
    "ticker": "SPGI",
    "nombre": "S&P Global",
@@ -113,6 +105,13 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-16 00:35 UTC",
+   "tipo": "stop",
+   "ticker": "MA",
+   "nombre": "Mastercard",
+   "texto": "🔴 <b>STOP LOSS · Mastercard</b> (MA, compra)\nPrecio: <b>644.52</b> · entrada 672.19\nCierra la posición. Resultado: -4.1%"
+  },
   {
    "fecha": "2026-12-15 03:54 UTC",
    "tipo": "tendencia_rota",
@@ -194,6 +193,6 @@
   "GC=F": "2026-12-10"
  },
  "avisos": {
-  "resumen": "2026-12-14"
+  "resumen": "2026-12-15"
  }
 }
