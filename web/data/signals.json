@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 15:52 UTC",
+ "generado": "2026-12-18 20:40 UTC",
  "demo": false,
  "config": {
   "capital": 24.0,
@@ -19,8 +19,8 @@
    "nombre": "Bitcoin",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 45000.86,
-   "cambio": 0.51,
+   "precio": 45548.26,
+   "cambio": 1.73,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -1589,12 +1589,12 @@
     [
      "2026-12-18",
      44769.47,
-     45415.12,
+     45884.19,
      43881.87,
-     45000.86,
-     49448.47,
-     58271.65,
-     69634.1
+     45548.26,
+     49500.6,
+     58293.12,
+     69639.55
     ]
    ]
   },
@@ -1603,8 +1603,8 @@
    "nombre": "Ethereum",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 1480.68,
-   "cambio": 3.17,
+   "precio": 1496.65,
+   "cambio": 4.28,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -3173,12 +3173,12 @@
     [
      "2026-12-18",
      1435.15,
-     1482.28,
+     1506.25,
      1415.64,
-     1480.68,
-     1499.64,
-     1727.09,
-     2083.84
+     1496.65,
+     1501.16,
+     1727.72,
+     2084.0
     ]
    ]
   },
@@ -3187,8 +3187,8 @@
    "nombre": "Solana",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 56.0,
-   "cambio": 0.02,
+   "precio": 57.32,
+   "cambio": 2.38,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -4757,12 +4757,12 @@
     [
      "2026-12-18",
      55.99,
-     56.65,
+     57.98,
      54.66,
-     56.0,
-     60.67,
-     71.4,
-     87.43
+     57.32,
+     60.79,
+     71.45,
+     87.44
     ]
    ]
   },
@@ -4771,8 +4771,8 @@
    "nombre": "BNB",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 438.9,
-   "cambio": 0.94,
+   "precio": 443.48,
+   "cambio": 2.0,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -6341,12 +6341,12 @@
     [
      "2026-12-18",
      434.79,
-     439.94,
+     444.47,
      428.61,
-     438.9,
-     469.89,
-     543.39,
-     636.21
+     443.48,
+     470.33,
+     543.57,
+     636.26
     ]
    ]
   },
@@ -6355,8 +6355,8 @@
    "nombre": "XRP",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 0.7605,
-   "cambio": -0.07,
+   "precio": 0.7696,
+   "cambio": 1.12,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -7927,10 +7927,10 @@
      0.761063,
      0.772831,
      0.748917,
-     0.7605,
-     0.808111,
-     0.939166,
-     1.1972
+     0.7696,
+     0.808978,
+     0.939523,
+     1.1973
     ]
    ]
   },
@@ -7939,8 +7939,8 @@
    "nombre": "Apple",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 335.37,
-   "cambio": 2.02,
+   "precio": 337.17,
+   "cambio": 2.57,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -9509,12 +9509,12 @@
     [
      "2026-12-18",
      331.94,
-     336.36,
+     338.6,
      326.33,
-     335.37,
-     341.3,
-     341.83,
-     315.13
+     337.17,
+     341.47,
+     341.91,
+     315.15
     ]
    ]
   },
@@ -9523,8 +9523,8 @@
    "nombre": "Microsoft",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 448.9,
-   "cambio": 2.21,
+   "precio": 452.72,
+   "cambio": 3.08,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -11093,12 +11093,12 @@
     [
      "2026-12-18",
      445.0,
-     449.22,
+     453.75,
      441.78,
-     448.9,
-     460.27,
-     482.77,
-     468.46
+     452.72,
+     460.63,
+     482.92,
+     468.5
     ]
    ]
   },
@@ -11107,8 +11107,8 @@
    "nombre": "Nvidia",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 136.78,
-   "cambio": -0.72,
+   "precio": 140.0,
+   "cambio": 1.62,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -12677,12 +12677,12 @@
     [
      "2026-12-18",
      137.65,
-     137.69,
+     140.39,
      134.57,
-     136.78,
-     140.57,
-     164.64,
-     189.56
+     140.0,
+     140.88,
+     164.77,
+     189.6
     ]
    ]
   },
@@ -12691,8 +12691,8 @@
    "nombre": "Tesla",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 388.71,
-   "cambio": 3.37,
+   "precio": 388.46,
+   "cambio": 3.31,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -14261,11 +14261,11 @@
     [
      "2026-12-18",
      375.46,
-     392.37,
+     393.58,
      374.59,
-     388.71,
-     377.15,
-     378.28,
+     388.46,
+     377.13,
+     378.27,
      379.19
     ]
    ]
@@ -14275,8 +14275,8 @@
    "nombre": "Amazon",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 265.2,
-   "cambio": 2.23,
+   "precio": 265.02,
+   "cambio": 2.16,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -15845,11 +15845,11 @@
     [
      "2026-12-18",
      260.82,
-     265.4,
+     266.7,
      258.89,
-     265.2,
-     256.34,
-     256.18,
+     265.02,
+     256.32,
+     256.17,
      249.1
     ]
    ]
@@ -15859,8 +15859,8 @@
    "nombre": "Google",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 280.74,
-   "cambio": 0.29,
+   "precio": 282.86,
+   "cambio": 1.05,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -17429,12 +17429,12 @@
     [
      "2026-12-18",
      279.32,
-     281.07,
+     283.27,
      276.03,
-     280.74,
-     279.73,
-     294.73,
-     315.48
+     282.86,
+     279.93,
+     294.81,
+     315.5
     ]
    ]
   },
@@ -17443,8 +17443,8 @@
    "nombre": "Meta",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 713.6,
-   "cambio": 1.39,
+   "precio": 712.59,
+   "cambio": 1.25,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -17755,7 +17755,7 @@
      571.13,
      574.92,
      558.94,
-     562.98,
+     562.97,
      590.2,
      606.26,
      634.64
@@ -19015,10 +19015,10 @@
      710.09,
      716.38,
      706.7,
-     713.6,
-     657.6,
-     649.55,
-     640.12
+     712.59,
+     657.51,
+     649.51,
+     640.11
     ]
    ]
   },
@@ -19027,8 +19027,8 @@
    "nombre": "S&P 500 (SPY)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 723.67,
-   "cambio": 0.63,
+   "precio": 726.95,
+   "cambio": 1.09,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -20597,12 +20597,12 @@
     [
      "2026-12-18",
      716.97,
-     724.19,
+     728.45,
      714.7,
-     723.67,
-     719.24,
-     734.43,
-     729.31
+     726.95,
+     719.55,
+     734.56,
+     729.34
     ]
    ]
   },
@@ -20611,8 +20611,8 @@
    "nombre": "Nasdaq 100 (QQQ)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 671.52,
-   "cambio": 0.62,
+   "precio": 676.57,
+   "cambio": 1.38,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -22181,12 +22181,12 @@
     [
      "2026-12-18",
      664.88,
-     672.1,
+     677.28,
      663.34,
-     671.52,
-     653.52,
-     671.75,
-     676.04
+     676.57,
+     654.01,
+     671.95,
+     676.09
     ]
    ]
   },
@@ -22195,8 +22195,8 @@
    "nombre": "Oro ETF (GLD)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 332.81,
-   "cambio": -1.88,
+   "precio": 334.68,
+   "cambio": -1.33,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -23765,12 +23765,12 @@
     [
      "2026-12-18",
      333.3,
-     333.71,
-     332.2,
-     332.81,
-     341.15,
-     353.46,
-     378.48
+     335.51,
+     332.19,
+     334.68,
+     341.33,
+     353.54,
+     378.5
     ]
    ]
   },
@@ -23779,8 +23779,8 @@
    "nombre": "Petróleo ETF (USO)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 137.12,
-   "cambio": 0.81,
+   "precio": 136.63,
+   "cambio": 0.45,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -25350,10 +25350,10 @@
      "2026-12-18",
      136.39,
      137.59,
-     136.17,
-     137.12,
-     136.84,
-     141.31,
+     136.07,
+     136.63,
+     136.79,
+     141.29,
      129.83
     ]
    ]
@@ -25363,8 +25363,8 @@
    "nombre": "Oro",
    "tipo": "materia",
    "fuente": "Yahoo",
-   "precio": 3648.6,
-   "cambio": -2.3,
+   "precio": 3672.5,
+   "cambio": -1.66,
    "tendencia": "bajista",
    "estado": "en_operacion",
    "nota": "Operación de venta abierta desde 2026-12-10",
@@ -26935,10 +26935,10 @@
      3675.7,
      3731.8,
      3644.3,
-     3648.6,
-     3738.33,
-     3873.3,
-     4146.85
+     3672.5,
+     3740.6,
+     3874.24,
+     4147.08
     ]
    ]
   },
@@ -26947,8 +26947,8 @@
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "fuente": "Yahoo",
-   "precio": 81.42,
-   "cambio": -0.11,
+   "precio": 80.93,
+   "cambio": -0.71,
    "tendencia": "bajista",
    "estado": "en_operacion",
    "nota": "Operación de venta abierta desde 2026-12-03",
@@ -28519,10 +28519,10 @@
      78.69,
      81.53,
      79.85,
-     81.42,
-     82.15,
-     86.09,
-     85.21
+     80.93,
+     82.1,
+     86.07,
+     85.2
     ]
    ]
   },
@@ -28531,8 +28531,8 @@
    "nombre": "Petróleo Brent",
    "tipo": "materia",
    "fuente": "Yahoo",
-   "precio": 88.45,
-   "cambio": -1.35,
+   "precio": 88.07,
+   "cambio": -1.77,
    "tendencia": "bajista",
    "estado": "en_operacion",
    "nota": "Operación de venta abierta desde 2026-11-30",
@@ -30103,9 +30103,9 @@
      87.29,
      88.57,
      86.64,
-     88.45,
-     90.38,
-     94.61,
+     88.07,
+     90.34,
+     94.59,
      92.17
     ]
    ]
@@ -30115,8 +30115,8 @@
    "nombre": "Walmart",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 121.95,
-   "cambio": 1.52,
+   "precio": 121.69,
+   "cambio": 1.31,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
@@ -31685,11 +31685,11 @@
     [
      "2026-12-18",
      121.5,
-     122.02,
+     122.77,
      120.38,
-     121.95,
-     124.09,
-     122.37,
+     121.69,
+     124.07,
+     122.36,
      116.85
     ]
    ]
@@ -31699,8 +31699,8 @@
    "nombre": "RTX",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 200.41,
-   "cambio": 1.94,
+   "precio": 201.34,
+   "cambio": 2.41,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -33269,12 +33269,12 @@
     [
      "2026-12-18",
      197.7,
-     200.68,
+     202.74,
      197.21,
-     200.41,
-     200.37,
-     198.26,
-     192.11
+     201.34,
+     200.46,
+     198.3,
+     192.12
     ]
    ]
   },
@@ -33283,8 +33283,8 @@
    "nombre": "Arista Networks",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 224.1,
-   "cambio": 2.02,
+   "precio": 226.2,
+   "cambio": 2.97,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -34853,12 +34853,12 @@
     [
      "2026-12-18",
      217.41,
-     226.2,
+     229.68,
      217.41,
-     224.1,
-     195.89,
-     191.09,
-     175.33
+     226.2,
+     196.09,
+     191.18,
+     175.35
     ]
    ]
   },
@@ -34867,8 +34867,8 @@
    "nombre": "Caterpillar",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 571.53,
-   "cambio": 0.33,
+   "precio": 573.61,
+   "cambio": 0.7,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -36439,10 +36439,10 @@
      565.76,
      579.72,
      566.55,
-     571.53,
-     564.15,
-     617.37,
-     710.25
+     573.61,
+     564.34,
+     617.45,
+     710.27
     ]
    ]
   },
@@ -36451,8 +36451,8 @@
    "nombre": "Semiconductores (SMH)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 461.07,
-   "cambio": -1.54,
+   "precio": 468.82,
+   "cambio": 0.12,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -38021,12 +38021,12 @@
     [
      "2026-12-18",
      461.01,
-     463.41,
+     470.0,
      453.92,
-     461.07,
-     445.54,
-     479.44,
-     499.8
+     468.82,
+     446.28,
+     479.74,
+     499.88
     ]
    ]
   },
@@ -38035,8 +38035,8 @@
    "nombre": "Regeneron",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 1025.79,
-   "cambio": 0.2,
+   "precio": 1034.91,
+   "cambio": 1.09,
    "tendencia": "alcista",
    "estado": "en_operacion",
    "nota": "Operación de compra abierta desde 2026-12-04",
@@ -39605,12 +39605,12 @@
     [
      "2026-12-18",
      1024.74,
-     1028.48,
+     1035.36,
      1012.29,
-     1025.79,
-     1003.79,
-     939.6,
-     806.9
+     1034.91,
+     1004.66,
+     939.96,
+     806.99
     ]
    ]
   },
@@ -39619,8 +39619,8 @@
    "nombre": "Broadcom",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 388.46,
-   "cambio": -0.15,
+   "precio": 390.39,
+   "cambio": 0.34,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -41189,12 +41189,12 @@
     [
      "2026-12-18",
      385.4,
-     390.65,
+     393.65,
      381.96,
-     388.46,
-     343.78,
-     340.86,
-     351.75
+     390.39,
+     343.96,
+     340.93,
+     351.77
     ]
    ]
   },
@@ -41203,8 +41203,8 @@
    "nombre": "Starbucks",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 104.81,
-   "cambio": 1.98,
+   "precio": 105.1,
+   "cambio": 2.26,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
@@ -42773,11 +42773,11 @@
     [
      "2026-12-18",
      102.98,
-     104.93,
+     105.86,
      102.89,
-     104.81,
-     105.38,
-     104.38,
+     105.1,
+     105.41,
+     104.39,
      100.06
     ]
    ]
@@ -42787,8 +42787,8 @@
    "nombre": "Philip Morris",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 181.98,
-   "cambio": 1.71,
+   "precio": 180.45,
+   "cambio": 0.85,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -44357,12 +44357,12 @@
     [
      "2026-12-18",
      179.79,
-     182.15,
+     182.86,
      179.31,
-     181.98,
-     184.76,
-     189.09,
-     182.88
+     180.45,
+     184.61,
+     189.03,
+     182.86
     ]
    ]
   },
@@ -44371,8 +44371,8 @@
    "nombre": "AT&T",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 23.2,
-   "cambio": 1.96,
+   "precio": 23.45,
+   "cambio": 3.05,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -45941,11 +45941,11 @@
     [
      "2026-12-18",
      22.88,
-     23.26,
+     23.49,
      22.8,
-     23.2,
-     22.63,
-     22.73,
+     23.45,
+     22.66,
+     22.74,
      23.57
     ]
    ]
@@ -45955,8 +45955,8 @@
    "nombre": "GE Aerospace",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 335.33,
-   "cambio": 1.05,
+   "precio": 338.83,
+   "cambio": 2.1,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -45964,10 +45964,10 @@
    "adx": 12.3,
    "backtest": {
     "operaciones": 29,
-    "acierto": 51.7,
-    "factor_beneficio": 0.84,
-    "r_promedio": 0.45,
-    "retorno_estrategia": -3.5,
+    "acierto": 48.3,
+    "factor_beneficio": 0.71,
+    "r_promedio": 0.36,
+    "retorno_estrategia": -7.0,
     "retorno_comprar_mantener": 681.9,
     "max_drawdown": 8.7,
     "desde": "2019-10-11",
@@ -47525,12 +47525,12 @@
     [
      "2026-12-18",
      332.01,
-     336.17,
+     339.35,
      330.99,
-     335.33,
-     331.52,
-     327.03,
-     320.79
+     338.83,
+     331.85,
+     327.17,
+     320.83
     ]
    ]
   },
@@ -47539,8 +47539,8 @@
    "nombre": "BlackRock",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 1107.79,
-   "cambio": 1.35,
+   "precio": 1114.87,
+   "cambio": 2.0,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -47690,7 +47690,7 @@
      "2026-05-28",
      1038.44,
      1045.63,
-     1028.61,
+     1028.62,
      1030.08,
      1047.04,
      1032.53,
@@ -49109,12 +49109,12 @@
     [
      "2026-12-18",
      1095.73,
-     1109.08,
+     1119.63,
      1092.24,
-     1107.79,
-     1117.52,
-     1125.38,
-     1085.98
+     1114.87,
+     1118.19,
+     1125.66,
+     1086.05
     ]
    ]
   },
@@ -49123,8 +49123,8 @@
    "nombre": "Palantir",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 205.12,
-   "cambio": 5.3,
+   "precio": 204.02,
+   "cambio": 4.73,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -50695,10 +50695,10 @@
      195.77,
      206.32,
      194.15,
-     205.12,
-     181.0,
-     178.07,
-     164.92
+     204.02,
+     180.9,
+     178.03,
+     164.91
     ]
    ]
   },
@@ -50707,8 +50707,8 @@
    "nombre": "KLA",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 150.11,
-   "cambio": -0.79,
+   "precio": 153.62,
+   "cambio": 1.53,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -52277,12 +52277,12 @@
     [
      "2026-12-18",
      148.97,
-     151.51,
+     153.62,
      146.45,
-     150.11,
-     144.01,
-     152.7,
-     166.0
+     153.62,
+     144.34,
+     152.84,
+     166.04
     ]
    ]
   },
@@ -52291,8 +52291,8 @@
    "nombre": "Palo Alto Networks",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 502.27,
-   "cambio": 7.79,
+   "precio": 487.45,
+   "cambio": 4.6,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
@@ -53863,10 +53863,10 @@
      480.9,
      503.5,
      479.68,
-     502.27,
-     429.44,
-     396.73,
-     325.46
+     487.45,
+     428.02,
+     396.14,
+     325.31
     ]
    ]
   },
@@ -53875,8 +53875,8 @@
    "nombre": "Costco",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 1034.75,
-   "cambio": 1.48,
+   "precio": 1037.26,
+   "cambio": 1.72,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
@@ -53964,7 +53964,7 @@
     ],
     [
      "2026-05-19",
-     1044.37,
+     1044.36,
      1063.27,
      1039.61,
      1061.16,
@@ -54166,7 +54166,7 @@
      "2026-06-17",
      950.3,
      953.9,
-     932.04,
+     932.03,
      936.33,
      955.86,
      963.75,
@@ -55445,12 +55445,12 @@
     [
      "2026-12-18",
      1027.68,
-     1034.75,
+     1041.95,
      1020.33,
-     1034.75,
-     1051.35,
-     1026.47,
-     965.51
+     1037.26,
+     1051.59,
+     1026.57,
+     965.54
     ]
    ]
   },
@@ -55459,8 +55459,8 @@
    "nombre": "NEAR",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 2.287,
-   "cambio": 2.66,
+   "precio": 2.3381,
+   "cambio": 4.95,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -57029,12 +57029,12 @@
     [
      "2026-12-18",
      2.2277,
-     2.3,
+     2.3464,
      2.2277,
-     2.287,
-     2.6503,
-     3.0865,
-     2.9651
+     2.3381,
+     2.6552,
+     3.0885,
+     2.9656
     ]
    ]
   },
@@ -57043,8 +57043,8 @@
    "nombre": "Plata ETF (SLV)",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 38.19,
-   "cambio": -2.79,
+   "precio": 38.64,
+   "cambio": -1.65,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -58613,12 +58613,12 @@
     [
      "2026-12-18",
      38.11,
-     38.37,
+     38.87,
      38.05,
-     38.19,
-     40.14,
-     44.07,
-     52.87
+     38.64,
+     40.18,
+     44.09,
+     52.88
     ]
    ]
   },
@@ -58627,8 +58627,8 @@
    "nombre": "Intuitive Surgical",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 420.55,
-   "cambio": 2.52,
+   "precio": 419.63,
+   "cambio": 2.29,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -60199,10 +60199,10 @@
      411.54,
      421.66,
      409.37,
-     420.55,
-     416.48,
-     419.64,
-     428.91
+     419.63,
+     416.39,
+     419.61,
+     428.9
     ]
    ]
   },
@@ -60211,8 +60211,8 @@
    "nombre": "Zoetis",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 80.04,
-   "cambio": 1.71,
+   "precio": 80.47,
+   "cambio": 2.26,
    "tendencia": "lateral",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -61781,11 +61781,11 @@
     [
      "2026-12-18",
      78.86,
-     80.36,
+     80.8,
      78.75,
-     80.04,
-     80.4,
-     79.76,
+     80.47,
+     80.44,
+     79.77,
      88.03
     ]
    ]
@@ -61795,8 +61795,8 @@
    "nombre": "S&P Global",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 460.07,
-   "cambio": 1.34,
+   "precio": 461.95,
+   "cambio": 1.76,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
@@ -63365,12 +63365,12 @@
     [
      "2026-12-18",
      453.96,
-     460.31,
+     463.31,
      453.09,
-     460.07,
-     457.95,
-     450.93,
-     434.75
+     461.95,
+     458.13,
+     451.01,
+     434.77
     ]
    ]
   },
@@ -63379,8 +63379,8 @@
    "nombre": "Goldman Sachs",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 822.36,
-   "cambio": 0.96,
+   "precio": 823.24,
+   "cambio": 1.07,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -63469,7 +63469,7 @@
     [
      "2026-05-19",
      919.15,
-     925.48,
+     925.47,
      909.88,
      914.74,
      917.4,
@@ -64951,10 +64951,10 @@
      818.0,
      833.84,
      814.27,
-     822.36,
-     817.08,
-     854.53,
-     900.9
+     823.24,
+     817.16,
+     854.56,
+     900.91
     ]
    ]
   },
@@ -64963,8 +64963,8 @@
    "nombre": "Chainlink",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 7.722,
-   "cambio": 3.75,
+   "precio": 7.739,
+   "cambio": 3.98,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -66533,11 +66533,11 @@
     [
      "2026-12-18",
      7.443,
-     7.7233,
+     7.8077,
      7.443,
-     7.722,
-     7.7047,
-     8.8344,
+     7.739,
+     7.7064,
+     8.835,
      10.14
     ]
    ]
@@ -66547,8 +66547,8 @@
    "nombre": "Linde",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 495.76,
-   "cambio": 0.71,
+   "precio": 496.21,
+   "cambio": 0.81,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
@@ -68117,11 +68117,11 @@
     [
      "2026-12-18",
      493.59,
-     495.88,
+     497.59,
      491.9,
-     495.76,
-     507.43,
-     506.32,
+     496.21,
+     507.47,
+     506.34,
      491.98
     ]
    ]
@@ -68131,8 +68131,8 @@
    "nombre": "CrowdStrike",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 262.09,
-   "cambio": 8.71,
+   "precio": 256.1,
+   "cambio": 6.22,
    "tendencia": "alcista",
    "estado": "fuera",
    "nota": "Sin tendencia clara (mercado lateral)",
@@ -69701,12 +69701,12 @@
     [
      "2026-12-18",
      247.12,
-     262.87,
+     262.9,
      246.86,
-     262.09,
-     239.75,
-     237.45,
-     200.22
+     256.1,
+     239.18,
+     237.21,
+     200.16
     ]
    ]
   },
@@ -69715,8 +69715,8 @@
    "nombre": "Bitcoin Cash",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 175.57,
-   "cambio": -2.3,
+   "precio": 178.61,
+   "cambio": -0.61,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -71287,10 +71287,10 @@
      179.7,
      181.68,
      171.77,
-     175.57,
-     187.97,
-     209.82,
-     266.66
+     178.61,
+     188.26,
+     209.94,
+     266.69
     ]
    ]
   },
@@ -71299,8 +71299,8 @@
    "nombre": "Mastercard",
    "tipo": "accion",
    "fuente": "Yahoo",
-   "precio": 657.25,
-   "cambio": 1.78,
+   "precio": 654.36,
+   "cambio": 1.33,
    "tendencia": "alcista",
    "estado": "vigilando",
    "nota": "Tendencia alcista fuerte: esperando gatillo de entrada",
@@ -72869,12 +72869,12 @@
     [
      "2026-12-18",
      648.92,
-     658.28,
+     661.0,
      648.5,
-     657.25,
-     655.3,
-     639.22,
-     582.13
+     654.36,
+     655.03,
+     639.11,
+     582.1
     ]
    ]
   }
@@ -72892,8 +72892,8 @@
    "tp1_ok": false,
    "confianza": 81,
    "motivo": "cruce MACD",
-   "precio": 88.45,
-   "flotante": -0.48
+   "precio": 88.07,
+   "flotante": -0.05
   },
   {
    "ticker": "CL=F",
@@ -72907,8 +72907,8 @@
    "tp1_ok": true,
    "confianza": 64,
    "motivo": "rebote en EMA20",
-   "precio": 81.42,
-   "flotante": 3.49
+   "precio": 80.93,
+   "flotante": 4.07
   },
   {
    "ticker": "REGN",
@@ -72922,8 +72922,8 @@
    "tp1_ok": false,
    "confianza": 90,
    "motivo": "cruce MACD",
-   "precio": 1025.79,
-   "flotante": 0.68
+   "precio": 1034.91,
+   "flotante": 1.58
   },
   {
    "ticker": "GC=F",
@@ -72937,8 +72937,8 @@
    "tp1_ok": false,
    "confianza": 68,
    "motivo": "rebote en EMA20",
-   "precio": 3648.6,
-   "flotante": 2.59
+   "precio": 3672.5,
+   "flotante": 1.96
   }
  ],
  "historial": [
