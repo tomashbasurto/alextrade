@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20 02:01 UTC",
+ "generado": "2026-12-20 08:29 UTC",
  "demo": false,
  "config": {
   "capital": 24.0,
@@ -19,20 +19,20 @@
    "nombre": "Bitcoin",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 46924.65,
-   "cambio": 2.67,
+   "precio": 46569.14,
+   "cambio": -1.02,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 33.4,
-   "adx": 47.0,
+   "rsi": 37.9,
+   "adx": 45.8,
    "backtest": {
     "operaciones": 40,
     "acierto": 45.0,
     "factor_beneficio": 1.21,
     "r_promedio": 0.06,
     "retorno_estrategia": 6.5,
-    "retorno_comprar_mantener": 301.2,
+    "retorno_comprar_mantener": 313.0,
     "max_drawdown": 8.0,
     "desde": "2019-07-13",
     "costo_lado": 0.1,
@@ -96,16 +96,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-23",
-     66100.13,
-     66282.38,
-     64610.61,
-     65044.81,
-     64290.67,
-     65087.91,
-     73773.73
-    ],
     [
      "2026-07-24",
      65044.96,
@@ -1587,14 +1577,24 @@
      69641.09
     ],
     [
+     "2026-12-19",
+     45702.83,
+     47420.43,
+     45678.36,
+     47046.84,
+     49280.23,
+     57857.91,
+     69416.27
+    ],
+    [
      "2026-12-20",
      47038.07,
      47038.07,
-     46840.87,
-     46924.65,
-     49268.59,
-     57853.12,
-     69415.06
+     46272.17,
+     46569.14,
+     49022.03,
+     57415.22,
+     69188.94
     ]
    ]
   },
@@ -1603,20 +1603,20 @@
    "nombre": "Ethereum",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 1560.85,
-   "cambio": 3.04,
+   "precio": 1550.0,
+   "cambio": -0.85,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 46.4,
-   "adx": 39.4,
+   "rsi": 50.5,
+   "adx": 37.3,
    "backtest": {
     "operaciones": 36,
     "acierto": 55.6,
     "factor_beneficio": 1.9,
     "r_promedio": 0.34,
     "retorno_estrategia": 36.0,
-    "retorno_comprar_mantener": 462.2,
+    "retorno_comprar_mantener": 480.2,
     "max_drawdown": 7.1,
     "desde": "2019-07-13",
     "costo_lado": 0.1,
@@ -1680,16 +1680,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-23",
-     1933.47,
-     1940.28,
-     1868.52,
-     1877.1,
-     1835.88,
-     1828.23,
-     2191.4
-    ],
     [
      "2026-07-24",
      1877.1,
@@ -3171,14 +3161,24 @@
      2084.18
     ],
     [
+     "2026-12-19",
+     1514.79,
+     1588.08,
+     1513.81,
+     1563.36,
+     1508.65,
+     1721.96,
+     2079.0
+    ],
+    [
      "2026-12-20",
      1563.32,
      1566.04,
-     1558.32,
-     1560.85,
-     1508.41,
-     1721.86,
-     2078.97
+     1538.69,
+     1550.0,
+     1512.59,
+     1715.21,
+     2073.74
     ]
    ]
   },
@@ -3187,20 +3187,20 @@
    "nombre": "Solana",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 59.96,
-   "cambio": 3.93,
+   "precio": 59.68,
+   "cambio": -1.0,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 37.7,
-   "adx": 38.1,
+   "rsi": 43.9,
+   "adx": 36.7,
    "backtest": {
     "operaciones": 30,
     "acierto": 53.3,
     "factor_beneficio": 1.7,
     "r_promedio": 0.23,
     "retorno_estrategia": 33.2,
-    "retorno_comprar_mantener": 3506.2,
+    "retorno_comprar_mantener": 3668.0,
     "max_drawdown": 19.5,
     "desde": "2020-11-01",
     "costo_lado": 0.1,
@@ -3264,16 +3264,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-23",
-     77.91,
-     78.45,
-     75.47,
-     75.86,
-     76.69,
-     76.66,
-     93.37
-    ],
     [
      "2026-07-24",
      75.86,
@@ -4755,14 +4745,24 @@
      87.45
     ],
     [
+     "2026-12-19",
+     57.69,
+     60.58,
+     57.68,
+     60.28,
+     60.78,
+     71.03,
+     87.18
+    ],
+    [
      "2026-12-20",
      60.28,
      60.28,
-     59.96,
-     59.96,
-     60.75,
-     71.01,
-     87.18
+     59.04,
+     59.68,
+     60.67,
+     70.58,
+     86.9
     ]
    ]
   },
@@ -4771,20 +4771,20 @@
    "nombre": "BNB",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 452.48,
-   "cambio": 2.17,
+   "precio": 450.86,
+   "cambio": -0.69,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 33.6,
-   "adx": 48.8,
+   "rsi": 38.4,
+   "adx": 47.6,
    "backtest": {
     "operaciones": 36,
     "acierto": 52.8,
     "factor_beneficio": 2.13,
     "r_promedio": 0.38,
     "retorno_estrategia": 44.8,
-    "retorno_comprar_mantener": 1305.6,
+    "retorno_comprar_mantener": 1340.9,
     "max_drawdown": 16.0,
     "desde": "2019-07-13",
     "costo_lado": 0.1,
@@ -4848,16 +4848,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-23",
-     570.76,
-     571.74,
-     564.1,
-     566.95,
-     572.56,
-     584.83,
-     657.88
-    ],
     [
      "2026-07-24",
      566.94,
@@ -6339,14 +6329,24 @@
      636.25
     ],
     [
+     "2026-12-19",
+     442.88,
+     456.97,
+     442.63,
+     454.0,
+     468.72,
+     540.04,
+     634.44
+    ],
+    [
      "2026-12-20",
      454.0,
      454.0,
-     452.31,
-     452.48,
-     468.57,
-     539.98,
-     634.43
+     447.94,
+     450.86,
+     467.02,
+     536.54,
+     632.61
     ]
    ]
   },
@@ -6355,20 +6355,20 @@
    "nombre": "XRP",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 0.787,
-   "cambio": 2.21,
+   "precio": 0.7828,
+   "cambio": -1.36,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 36.6,
-   "adx": 35.2,
+   "rsi": 41.8,
+   "adx": 33.8,
    "backtest": {
     "operaciones": 32,
     "acierto": 34.4,
     "factor_beneficio": 0.8,
     "r_promedio": -0.07,
     "retorno_estrategia": -14.5,
-    "retorno_comprar_mantener": 131.8,
+    "retorno_comprar_mantener": 138.9,
     "max_drawdown": 22.9,
     "desde": "2019-07-13",
     "costo_lado": 0.1,
@@ -6432,16 +6432,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-23",
-     1.1416,
-     1.1435,
-     1.1023,
-     1.1069,
-     1.1089,
-     1.1439,
-     1.4343
-    ],
     [
      "2026-07-24",
      1.1069,
@@ -7923,14 +7913,24 @@
      1.1973
     ],
     [
+     "2026-12-19",
+     0.769993,
+     0.801399,
+     0.76999,
+     0.79359,
+     0.807546,
+     0.933814,
+     1.1933
+    ],
+    [
      "2026-12-20",
      0.793599,
      0.793599,
-     0.787683,
-     0.787,
-     0.806919,
-     0.933556,
-     1.1932
+     0.778309,
+     0.7828,
+     0.80519,
+     0.927892,
+     1.1892
     ]
    ]
   },
@@ -17755,7 +17755,7 @@
      571.13,
      574.92,
      558.94,
-     562.98,
+     562.97,
      590.2,
      606.26,
      634.64
@@ -19139,7 +19139,7 @@
      732.53,
      738.71,
      730.93,
-     736.58,
+     736.57,
      722.78,
      702.64,
      665.96
@@ -25376,9 +25376,9 @@
     "factor_beneficio": 1.34,
     "r_promedio": 0.22,
     "retorno_estrategia": 5.4,
-    "retorno_comprar_mantener": 146.6,
+    "retorno_comprar_mantener": 148.9,
     "max_drawdown": 6.1,
-    "desde": "2019-10-14",
+    "desde": "2019-10-15",
     "costo_lado": 0.1,
     "ultimas": [
      {
@@ -26947,12 +26947,12 @@
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "fuente": "Yahoo",
-   "precio": 81.25,
-   "cambio": -0.32,
+   "precio": 80.69,
+   "cambio": -1.01,
    "tendencia": "bajista",
    "estado": "en_operacion",
    "nota": "Operación de venta abierta desde 2026-12-03",
-   "rsi": 45.2,
+   "rsi": 44.1,
    "adx": 25.7,
    "backtest": {
     "operaciones": 40,
@@ -26960,9 +26960,9 @@
     "factor_beneficio": 0.84,
     "r_promedio": 0.01,
     "retorno_estrategia": -14.6,
-    "retorno_comprar_mantener": 51.6,
+    "retorno_comprar_mantener": 52.8,
     "max_drawdown": 32.3,
-    "desde": "2019-10-14",
+    "desde": "2019-10-15",
     "costo_lado": 0.1,
     "ultimas": [
      {
@@ -28516,13 +28516,13 @@
     ],
     [
      "2026-12-18",
-     81.15,
-     82.15,
-     80.36,
-     81.25,
-     82.13,
-     86.09,
-     85.21
+     80.65,
+     81.53,
+     79.85,
+     80.69,
+     82.08,
+     86.06,
+     85.2
     ]
    ]
   },
@@ -28531,22 +28531,22 @@
    "nombre": "Petróleo Brent",
    "tipo": "materia",
    "fuente": "Yahoo",
-   "precio": 90.02,
-   "cambio": 0.4,
+   "precio": 87.8,
+   "cambio": -2.07,
    "tendencia": "bajista",
    "estado": "en_operacion",
    "nota": "Operación de venta abierta desde 2026-11-30",
-   "rsi": 46.1,
-   "adx": 32.3,
+   "rsi": 42.2,
+   "adx": 32.6,
    "backtest": {
     "operaciones": 47,
     "acierto": 42.6,
     "factor_beneficio": 0.81,
     "r_promedio": -0.08,
     "retorno_estrategia": -8.4,
-    "retorno_comprar_mantener": 51.7,
+    "retorno_comprar_mantener": 49.5,
     "max_drawdown": 17.3,
-    "desde": "2019-10-14",
+    "desde": "2019-10-15",
     "costo_lado": 0.1,
     "ultimas": [
      {
@@ -30100,13 +30100,13 @@
     ],
     [
      "2026-12-18",
-     89.1,
-     90.66,
-     88.47,
-     90.02,
-     90.53,
-     94.67,
-     92.18
+     87.29,
+     88.57,
+     86.64,
+     87.8,
+     90.31,
+     94.58,
+     92.16
     ]
    ]
   },
@@ -53964,7 +53964,7 @@
     ],
     [
      "2026-05-19",
-     1044.37,
+     1044.36,
      1063.27,
      1039.61,
      1061.16,
@@ -54166,7 +54166,7 @@
      "2026-06-17",
      950.3,
      953.9,
-     932.04,
+     932.03,
      936.33,
      955.86,
      963.75,
@@ -55459,20 +55459,20 @@
    "nombre": "NEAR",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 2.3986,
-   "cambio": 1.91,
+   "precio": 2.3994,
+   "cambio": -1.16,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 35.2,
-   "adx": 27.6,
+   "rsi": 38.4,
+   "adx": 28.0,
    "backtest": {
     "operaciones": 24,
     "acierto": 54.2,
     "factor_beneficio": 1.39,
     "r_promedio": 0.26,
     "retorno_estrategia": 14.4,
-    "retorno_comprar_mantener": -55.8,
+    "retorno_comprar_mantener": -54.4,
     "max_drawdown": 9.4,
     "desde": "2021-05-07",
     "costo_lado": 0.1,
@@ -55536,16 +55536,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-23",
-     1.868,
-     1.8955,
-     1.8549,
-     1.8826,
-     1.9396,
-     1.952,
-     1.8198
-    ],
     [
      "2026-07-24",
      1.8825,
@@ -57027,14 +57017,24 @@
      2.9657
     ],
     [
+     "2026-12-19",
+     2.3538,
+     2.4556,
+     2.337,
+     2.4276,
+     2.6349,
+     3.0632,
+     2.9604
+    ],
+    [
      "2026-12-20",
      2.4276,
      2.4399,
-     2.4036,
-     2.3986,
-     2.6321,
-     3.0621,
-     2.9601
+     2.3667,
+     2.3994,
+     2.6124,
+     3.0372,
+     2.9548
     ]
    ]
   },
@@ -63469,7 +63469,7 @@
     [
      "2026-05-19",
      919.15,
-     925.48,
+     925.47,
      909.88,
      914.74,
      917.4,
@@ -64963,20 +64963,20 @@
    "nombre": "Chainlink",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 7.861,
-   "cambio": 0.41,
+   "precio": 7.896,
+   "cambio": -0.09,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 47.3,
-   "adx": 41.6,
+   "rsi": 48.5,
+   "adx": 39.3,
    "backtest": {
     "operaciones": 36,
     "acierto": 61.1,
     "factor_beneficio": 1.91,
     "r_promedio": 0.35,
     "retorno_estrategia": 44.7,
-    "retorno_comprar_mantener": 146.9,
+    "retorno_comprar_mantener": 149.3,
     "max_drawdown": 10.5,
     "desde": "2019-07-13",
     "costo_lado": 0.1,
@@ -65040,16 +65040,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-23",
-     8.623,
-     8.6628,
-     8.4213,
-     8.4642,
-     8.2328,
-     8.2151,
-     9.8164
-    ],
     [
      "2026-07-24",
      8.4642,
@@ -66531,14 +66521,24 @@
      10.14
     ],
     [
+     "2026-12-19",
+     7.8288,
+     8.0673,
+     7.8288,
+     7.9034,
+     7.7329,
+     8.8019,
+     10.12
+    ],
+    [
      "2026-12-20",
      7.9033,
      7.9033,
-     7.8766,
-     7.861,
-     7.7288,
-     8.8002,
-     10.12
+     7.7987,
+     7.896,
+     7.7484,
+     8.7663,
+     10.1
     ]
    ]
   },
@@ -69715,20 +69715,20 @@
    "nombre": "Bitcoin Cash",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 182.25,
-   "cambio": 1.96,
+   "precio": 182.46,
+   "cambio": -0.91,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
-   "rsi": 39.3,
-   "adx": 33.9,
+   "rsi": 43.7,
+   "adx": 32.9,
    "backtest": {
     "operaciones": 38,
     "acierto": 50.0,
     "factor_beneficio": 1.55,
     "r_promedio": 0.23,
     "retorno_estrategia": 23.7,
-    "retorno_comprar_mantener": -48.2,
+    "retorno_comprar_mantener": -46.6,
     "max_drawdown": 10.4,
     "desde": "2019-07-13",
     "costo_lado": 0.1,
@@ -69792,16 +69792,6 @@
     ]
    },
    "velas": [
-    [
-     "2026-07-23",
-     219.97,
-     220.21,
-     209.06,
-     212.09,
-     223.58,
-     242.64,
-     368.2
-    ],
     [
      "2026-07-24",
      212.09,
@@ -71283,14 +71273,24 @@
      266.69
     ],
     [
+     "2026-12-19",
+     178.75,
+     188.25,
+     178.46,
+     184.13,
+     187.88,
+     208.93,
+     265.87
+    ],
+    [
      "2026-12-20",
      184.13,
      184.13,
-     182.68,
-     182.25,
-     187.7,
-     208.86,
-     265.85
+     181.25,
+     182.46,
+     187.36,
+     207.9,
+     265.04
     ]
    ]
   },
@@ -72892,8 +72892,8 @@
    "tp1_ok": false,
    "confianza": 81,
    "motivo": "cruce MACD",
-   "precio": 90.02,
-   "flotante": -2.26
+   "precio": 87.8,
+   "flotante": 0.26
   },
   {
    "ticker": "CL=F",
@@ -72907,8 +72907,8 @@
    "tp1_ok": true,
    "confianza": 64,
    "motivo": "rebote en EMA20",
-   "precio": 81.25,
-   "flotante": 3.69
+   "precio": 80.69,
+   "flotante": 4.35
   },
   {
    "ticker": "REGN",
