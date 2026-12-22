@@ -13,7 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-18"
+   "ultima_vela": "2026-12-21"
   },
   "CL=F": {
    "lado": "venta",
@@ -28,7 +28,7 @@
    "fecha": "2026-12-03",
    "confianza": 64,
    "motivo": "rebote en EMA20",
-   "ultima_vela": "2026-12-18",
+   "ultima_vela": "2026-12-21",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "stooq": "cl.f",
@@ -47,7 +47,7 @@
    "fecha": "2026-12-04",
    "confianza": 90,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-18",
+   "ultima_vela": "2026-12-21",
    "nombre": "Regeneron",
    "tipo": "accion",
    "stooq": "regn.us"
@@ -66,10 +66,29 @@
    "confianza": 68,
    "motivo": "rebote en EMA20",
    "atr": 115.91688227743046,
-   "ultima_vela": "2026-12-18",
+   "ultima_vela": "2026-12-21",
    "nombre": "Oro",
    "tipo": "materia",
    "stooq": "gc.f"
+  },
+  "MA": {
+   "lado": "compra",
+   "entrada": 658.989990234375,
+   "stop": 633.4743266786916,
+   "stop_inicial": 633.4743266786916,
+   "tp1": 684.5056537900584,
+   "tp2": 710.0213173457419,
+   "tp1_ok": false,
+   "abierta": 1.0,
+   "r_acum": 0.0,
+   "fecha": "2026-12-21",
+   "confianza": 60,
+   "motivo": "rebote en EMA20",
+   "atr": 12.757831777841728,
+   "ultima_vela": "2026-12-21",
+   "nombre": "Mastercard",
+   "tipo": "accion",
+   "stooq": "ma.us"
   }
  },
  "historial": [
@@ -105,6 +124,13 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-22 03:59 UTC",
+   "tipo": "entrada",
+   "ticker": "MA",
+   "nombre": "Mastercard",
+   "texto": "⚠️ <b>Historial negativo: solo para seguimiento</b>\n🟢 <b>ENTRADA COMPRA · Mastercard</b> (MA)\nPrecio: <b>658.99</b>\n🛑 Stop: 633.47 (-3.9%)\n🎯 Objetivo 1: 684.51 (+3.9%) → cierra 50% y sube el stop a la entrada\n📈 Después del objetivo 1 el stop sube solo detrás del precio: te avisaré para que lo actualices\nConfianza: <b>60/100</b> · rebote en EMA20\nCon comisión (~1.4% por lado): objetivo 1 ≈ +1.1% · stop ≈ -6.7%\nHistórico 2019–hoy: 22.7% acierto · factor 0.24 · 22 operaciones\n⏰ Bolsa cerrada: abre a las 9:30 (hora de Ecuador). Usa orden límite\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
   {
    "fecha": "2026-12-16 00:35 UTC",
    "tipo": "stop",
@@ -186,14 +212,14 @@
  "ultima_senal": {
   "BZ=F": "2026-11-30",
   "LIN": "2026-11-30",
-  "MA": "2026-12-02",
+  "MA": "2026-12-21",
   "CL=F": "2026-12-03",
   "SPGI": "2026-12-03",
   "REGN": "2026-12-04",
   "GC=F": "2026-12-10"
  },
  "avisos": {
-  "resumen": "2026-12-20",
+  "resumen": "2026-12-21",
   "manana": "2026-12-21"
  }
 }
