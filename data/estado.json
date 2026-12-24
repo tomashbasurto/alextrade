@@ -70,6 +70,25 @@
    "nombre": "Mastercard",
    "tipo": "accion",
    "stooq": "ma.us"
+  },
+  "CL=F": {
+   "lado": "venta",
+   "entrada": 81.29000091552734,
+   "stop": 87.78136392751829,
+   "stop_inicial": 87.78136392751829,
+   "tp1": 74.7986379035364,
+   "tp2": 68.30727489154546,
+   "tp1_ok": false,
+   "abierta": 1.0,
+   "r_acum": 0.0,
+   "fecha": "2026-12-23",
+   "confianza": 62,
+   "motivo": "rebote en EMA20",
+   "atr": 3.24568150599547,
+   "ultima_vela": "2026-12-23",
+   "nombre": "Petróleo WTI",
+   "tipo": "materia",
+   "stooq": "cl.f"
   }
  },
  "historial": [
@@ -115,6 +134,13 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-24 10:45 UTC",
+   "tipo": "entrada",
+   "ticker": "CL=F",
+   "nombre": "Petróleo WTI",
+   "texto": "⚠️ <b>Historial negativo: solo para seguimiento</b>\n🔻 <b>ENTRADA VENTA EN CORTO · Petróleo WTI</b> (CL=F)\nPrecio: <b>81.29</b>\n🛑 Stop: 87.78 (+8.0%)\n🎯 Objetivo 1: 74.80 (-8.0%) → cierra 50% y sube el stop a la entrada\n📈 Después del objetivo 1 el stop sube solo detrás del precio: te avisaré para que lo actualices\nConfianza: <b>62/100</b> · rebote en EMA20\nCon comisión (~0.1% por lado): objetivo 1 ≈ +7.8% · stop ≈ -8.2%\nHistórico 2019–hoy: 39.0% acierto · factor 0.86 · 41 operaciones\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
   {
    "fecha": "2026-12-22 19:29 UTC",
    "tipo": "break_even",
@@ -211,7 +237,7 @@
   "BZ=F": "2026-11-30",
   "LIN": "2026-11-30",
   "MA": "2026-12-21",
-  "CL=F": "2026-12-03",
+  "CL=F": "2026-12-23",
   "SPGI": "2026-12-03",
   "REGN": "2026-12-04",
   "GC=F": "2026-12-10"
