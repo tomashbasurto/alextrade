@@ -55,13 +55,13 @@
   "MA": {
    "lado": "compra",
    "entrada": 658.989990234375,
-   "stop": 633.4743266786916,
+   "stop": 658.989990234375,
    "stop_inicial": 633.4743266786916,
    "tp1": 684.5056537900584,
    "tp2": 710.0213173457419,
-   "tp1_ok": false,
-   "abierta": 1.0,
-   "r_acum": 0.0,
+   "tp1_ok": true,
+   "abierta": 0.5,
+   "r_acum": 0.5,
    "fecha": "2026-12-21",
    "confianza": 60,
    "motivo": "rebote en EMA20",
@@ -69,7 +69,8 @@
    "ultima_vela": "2026-12-23",
    "nombre": "Mastercard",
    "tipo": "accion",
-   "stooq": "ma.us"
+   "stooq": "ma.us",
+   "extremo": 685.489990234375
   },
   "CL=F": {
    "lado": "venta",
@@ -134,6 +135,13 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-24 23:07 UTC",
+   "tipo": "tp1",
+   "ticker": "MA",
+   "nombre": "Mastercard",
+   "texto": "🎯 <b>OBJETIVO 1 · Mastercard</b> (MA, compra)\nPrecio: <b>684.51</b> · entrada 658.99\nCierra el 50 %. Stop movido a la entrada (658.99): esta operación ya no puede perder."
+  },
   {
    "fecha": "2026-12-24 10:45 UTC",
    "tipo": "entrada",
