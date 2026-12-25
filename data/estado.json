@@ -13,7 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-23"
+   "ultima_vela": "2026-12-24"
   },
   "REGN": {
    "lado": "compra",
@@ -28,7 +28,7 @@
    "fecha": "2026-12-04",
    "confianza": 90,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-23",
+   "ultima_vela": "2026-12-24",
    "nombre": "Regeneron",
    "tipo": "accion",
    "stooq": "regn.us"
@@ -47,7 +47,7 @@
    "confianza": 68,
    "motivo": "rebote en EMA20",
    "atr": 115.91688227743046,
-   "ultima_vela": "2026-12-23",
+   "ultima_vela": "2026-12-24",
    "nombre": "Oro",
    "tipo": "materia",
    "stooq": "gc.f"
@@ -66,7 +66,7 @@
    "confianza": 60,
    "motivo": "rebote en EMA20",
    "atr": 12.757831777841728,
-   "ultima_vela": "2026-12-23",
+   "ultima_vela": "2026-12-24",
    "nombre": "Mastercard",
    "tipo": "accion",
    "stooq": "ma.us",
@@ -86,10 +86,29 @@
    "confianza": 62,
    "motivo": "rebote en EMA20",
    "atr": 3.24568150599547,
-   "ultima_vela": "2026-12-23",
+   "ultima_vela": "2026-12-24",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "stooq": "cl.f"
+  },
+  "COST": {
+   "lado": "compra",
+   "entrada": 1051.81005859375,
+   "stop": 1016.7309473233136,
+   "stop_inicial": 1016.7309473233136,
+   "tp1": 1086.8891698641864,
+   "tp2": 1121.9682811346229,
+   "tp1_ok": false,
+   "abierta": 1.0,
+   "r_acum": 0.0,
+   "fecha": "2026-12-24",
+   "confianza": 65,
+   "motivo": "rebote en EMA20",
+   "atr": 17.53955563521825,
+   "ultima_vela": "2026-12-24",
+   "nombre": "Costco",
+   "tipo": "accion",
+   "stooq": "cost.us"
   }
  },
  "historial": [
@@ -135,6 +154,13 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-25 03:15 UTC",
+   "tipo": "entrada",
+   "ticker": "COST",
+   "nombre": "Costco",
+   "texto": "⚠️ <b>Historial negativo: solo para seguimiento</b>\n🟢 <b>ENTRADA COMPRA · Costco</b> (COST)\nPrecio: <b>1,052</b>\n🛑 Stop: 1,017 (-3.3%)\n🎯 Objetivo 1: 1,087 (+3.3%) → cierra 50% y sube el stop a la entrada\n📈 Después del objetivo 1 el stop sube solo detrás del precio: te avisaré para que lo actualices\nConfianza: <b>65/100</b> · rebote en EMA20\nCon comisión (~1.4% por lado): objetivo 1 ≈ +0.5% · stop ≈ -6.1%\nHistórico 2019–hoy: 30.0% acierto · factor 0.33 · 30 operaciones\n⏰ Bolsa cerrada: abre a las 9:30 (hora de Ecuador). Usa orden límite\n<i>Señal automática, no es asesoría financiera.</i>"
+  },
   {
    "fecha": "2026-12-24 23:07 UTC",
    "tipo": "tp1",
@@ -248,10 +274,11 @@
   "CL=F": "2026-12-23",
   "SPGI": "2026-12-03",
   "REGN": "2026-12-04",
-  "GC=F": "2026-12-10"
+  "GC=F": "2026-12-10",
+  "COST": "2026-12-24"
  },
  "avisos": {
-  "resumen": "2026-12-23",
+  "resumen": "2026-12-24",
   "manana": "2026-12-23"
  }
 }
