@@ -13,7 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-27"
+   "ultima_vela": "2026-12-28"
   },
   "REGN": {
    "lado": "compra",
@@ -28,7 +28,7 @@
    "fecha": "2026-12-04",
    "confianza": 90,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-24",
+   "ultima_vela": "2026-12-28",
    "nombre": "Regeneron",
    "tipo": "accion",
    "stooq": "regn.us"
@@ -47,7 +47,7 @@
    "confianza": 68,
    "motivo": "rebote en EMA20",
    "atr": 115.91688227743046,
-   "ultima_vela": "2026-12-27",
+   "ultima_vela": "2026-12-28",
    "nombre": "Oro",
    "tipo": "materia",
    "stooq": "gc.f"
@@ -66,7 +66,7 @@
    "confianza": 60,
    "motivo": "rebote en EMA20",
    "atr": 12.757831777841728,
-   "ultima_vela": "2026-12-24",
+   "ultima_vela": "2026-12-28",
    "nombre": "Mastercard",
    "tipo": "accion",
    "stooq": "ma.us",
@@ -86,7 +86,7 @@
    "confianza": 62,
    "motivo": "rebote en EMA20",
    "atr": 3.24568150599547,
-   "ultima_vela": "2026-12-27",
+   "ultima_vela": "2026-12-28",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "stooq": "cl.f"
@@ -105,7 +105,7 @@
    "confianza": 65,
    "motivo": "rebote en EMA20",
    "atr": 17.53955563521825,
-   "ultima_vela": "2026-12-24",
+   "ultima_vela": "2026-12-28",
    "nombre": "Costco",
    "tipo": "accion",
    "stooq": "cost.us"
@@ -278,7 +278,7 @@
   "COST": "2026-12-24"
  },
  "avisos": {
-  "resumen": "2026-12-27",
+  "resumen": "2026-12-28",
   "manana": "2026-12-23"
  }
 }
