@@ -13,7 +13,7 @@
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-28"
+   "ultima_vela": "2026-12-29"
   },
   "REGN": {
    "lado": "compra",
@@ -47,7 +47,7 @@
    "confianza": 68,
    "motivo": "rebote en EMA20",
    "atr": 115.91688227743046,
-   "ultima_vela": "2026-12-28",
+   "ultima_vela": "2026-12-29",
    "nombre": "Oro",
    "tipo": "materia",
    "stooq": "gc.f"
@@ -86,7 +86,7 @@
    "confianza": 62,
    "motivo": "rebote en EMA20",
    "atr": 3.24568150599547,
-   "ultima_vela": "2026-12-28",
+   "ultima_vela": "2026-12-29",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
    "stooq": "cl.f"
@@ -278,7 +278,7 @@
   "COST": "2026-12-24"
  },
  "avisos": {
-  "resumen": "2026-12-28",
+  "resumen": "2026-12-29",
   "manana": "2026-12-23"
  }
 }
