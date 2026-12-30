@@ -3,17 +3,19 @@
   "BZ=F": {
    "lado": "venta",
    "entrada": 88.02999877929688,
-   "stop": 97.26771627076822,
+   "stop": 11.54714686433918,
    "stop_inicial": 97.26771627076822,
    "tp1": 78.79228128782553,
    "tp2": 69.55456379635419,
-   "tp1_ok": false,
-   "abierta": 1.0,
-   "r_acum": 0.0,
+   "tp1_ok": true,
+   "abierta": 0.5,
+   "r_acum": 0.5,
    "fecha": "2026-11-30",
    "confianza": 81,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-29"
+   "ultima_vela": "2026-12-29",
+   "extremo": 0.0,
+   "stop_avisado": 11.54714686433918
   },
   "REGN": {
    "lado": "compra",
@@ -36,13 +38,13 @@
   "GC=F": {
    "lado": "venta",
    "entrada": 3745.800048828125,
-   "stop": 3977.633813382986,
+   "stop": 289.79220569357614,
    "stop_inicial": 3977.633813382986,
    "tp1": 3513.966284273264,
    "tp2": 3282.1325197184033,
-   "tp1_ok": false,
-   "abierta": 1.0,
-   "r_acum": 0.0,
+   "tp1_ok": true,
+   "abierta": 0.5,
+   "r_acum": 0.5,
    "fecha": "2026-12-10",
    "confianza": 68,
    "motivo": "rebote en EMA20",
@@ -50,7 +52,9 @@
    "ultima_vela": "2026-12-29",
    "nombre": "Oro",
    "tipo": "materia",
-   "stooq": "gc.f"
+   "stooq": "gc.f",
+   "extremo": 0.0,
+   "stop_avisado": 289.79220569357614
   },
   "MA": {
    "lado": "compra",
@@ -75,13 +79,13 @@
   "CL=F": {
    "lado": "venta",
    "entrada": 81.29000091552734,
-   "stop": 87.78136392751829,
+   "stop": 8.114203764988675,
    "stop_inicial": 87.78136392751829,
    "tp1": 74.7986379035364,
    "tp2": 68.30727489154546,
-   "tp1_ok": false,
-   "abierta": 1.0,
-   "r_acum": 0.0,
+   "tp1_ok": true,
+   "abierta": 0.5,
+   "r_acum": 0.5,
    "fecha": "2026-12-23",
    "confianza": 62,
    "motivo": "rebote en EMA20",
@@ -89,7 +93,9 @@
    "ultima_vela": "2026-12-29",
    "nombre": "Petróleo WTI",
    "tipo": "materia",
-   "stooq": "cl.f"
+   "stooq": "cl.f",
+   "extremo": 0.0,
+   "stop_avisado": 8.114203764988675
   },
   "COST": {
    "lado": "compra",
@@ -154,6 +160,48 @@
   }
  ],
  "alertas": [
+  {
+   "fecha": "2026-12-30 17:50 UTC",
+   "tipo": "stop_sube",
+   "ticker": "BZ=F",
+   "nombre": "Petróleo Brent",
+   "texto": "🔼 <b>SUBE EL STOP · Petróleo Brent</b> (BZ=F, venta)\nPrecio: <b>11.55</b> · entrada 88.03\nNuevo stop: 11.55. Actualiza tu orden Stop Limit en Binance (cancela la anterior y pon la nueva)."
+  },
+  {
+   "fecha": "2026-12-30 17:50 UTC",
+   "tipo": "tp1",
+   "ticker": "BZ=F",
+   "nombre": "Petróleo Brent",
+   "texto": "🎯 <b>OBJETIVO 1 · Petróleo Brent</b> (BZ=F, venta)\nPrecio: <b>78.79</b> · entrada 88.03\nCierra el 50 %. Stop movido a la entrada (88.03): esta operación ya no puede perder."
+  },
+  {
+   "fecha": "2026-12-30 17:50 UTC",
+   "tipo": "stop_sube",
+   "ticker": "CL=F",
+   "nombre": "Petróleo WTI",
+   "texto": "🔼 <b>SUBE EL STOP · Petróleo WTI</b> (CL=F, venta)\nPrecio: <b>8.114</b> · entrada 81.29\nNuevo stop: 8.114. Actualiza tu orden Stop Limit en Binance (cancela la anterior y pon la nueva)."
+  },
+  {
+   "fecha": "2026-12-30 17:50 UTC",
+   "tipo": "tp1",
+   "ticker": "CL=F",
+   "nombre": "Petróleo WTI",
+   "texto": "🎯 <b>OBJETIVO 1 · Petróleo WTI</b> (CL=F, venta)\nPrecio: <b>74.80</b> · entrada 81.29\nCierra el 50 %. Stop movido a la entrada (81.29): esta operación ya no puede perder."
+  },
+  {
+   "fecha": "2026-12-30 17:50 UTC",
+   "tipo": "stop_sube",
+   "ticker": "GC=F",
+   "nombre": "Oro",
+   "texto": "🔼 <b>SUBE EL STOP · Oro</b> (GC=F, venta)\nPrecio: <b>289.79</b> · entrada 3,746\nNuevo stop: 289.79. Actualiza tu orden Stop Limit en Binance (cancela la anterior y pon la nueva)."
+  },
+  {
+   "fecha": "2026-12-30 17:50 UTC",
+   "tipo": "tp1",
+   "ticker": "GC=F",
+   "nombre": "Oro",
+   "texto": "🎯 <b>OBJETIVO 1 · Oro</b> (GC=F, venta)\nPrecio: <b>3,514</b> · entrada 3,746\nCierra el 50 %. Stop movido a la entrada (3,746): esta operación ya no puede perder."
+  },
   {
    "fecha": "2026-12-25 03:15 UTC",
    "tipo": "entrada",
