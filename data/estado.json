@@ -13,7 +13,7 @@
    "fecha": "2026-12-04",
    "confianza": 90,
    "motivo": "cruce MACD",
-   "ultima_vela": "2026-12-30",
+   "ultima_vela": "2026-12-31",
    "nombre": "Regeneron",
    "tipo": "accion",
    "stooq": "regn.us"
@@ -32,7 +32,7 @@
    "confianza": 60,
    "motivo": "rebote en EMA20",
    "atr": 12.757831777841728,
-   "ultima_vela": "2026-12-30",
+   "ultima_vela": "2026-12-31",
    "nombre": "Mastercard",
    "tipo": "accion",
    "stooq": "ma.us",
@@ -52,7 +52,7 @@
    "confianza": 65,
    "motivo": "rebote en EMA20",
    "atr": 17.53955563521825,
-   "ultima_vela": "2026-12-30",
+   "ultima_vela": "2026-12-31",
    "nombre": "Costco",
    "tipo": "accion",
    "stooq": "cost.us"
@@ -318,7 +318,7 @@
   "COST": "2026-12-24"
  },
  "avisos": {
-  "resumen": "2026-12-30",
+  "resumen": "2026-12-31",
   "manana": "2026-12-31"
  }
 }
