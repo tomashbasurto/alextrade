@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02 08:07 UTC",
+ "generado": "2027-01-02 15:35 UTC",
  "demo": false,
  "config": {
   "capital": 24.0,
@@ -19,8 +19,8 @@
    "nombre": "Bitcoin",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 46915.57,
-   "cambio": -0.91,
+   "precio": 46251.7,
+   "cambio": -2.31,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -1590,11 +1590,11 @@
      "2027-01-02",
      47337.44,
      47337.44,
-     46574.41,
-     46915.57,
-     48541.36,
-     53735.63,
-     66644.01
+     46242.47,
+     46251.7,
+     48478.13,
+     53709.6,
+     66637.4
     ]
    ]
   },
@@ -1603,8 +1603,8 @@
    "nombre": "Ethereum",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 1523.54,
-   "cambio": -1.63,
+   "precio": 1478.83,
+   "cambio": -4.52,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -3174,11 +3174,11 @@
      "2027-01-02",
      1548.72,
      1550.05,
-     1519.62,
-     1523.54,
-     1546.09,
-     1651.12,
-     2010.62
+     1486.11,
+     1478.83,
+     1541.84,
+     1649.36,
+     2010.17
     ]
    ]
   },
@@ -3187,8 +3187,8 @@
    "nombre": "Solana",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 57.29,
-   "cambio": -2.19,
+   "precio": 56.39,
+   "cambio": -3.72,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -4758,11 +4758,11 @@
      "2027-01-02",
      58.57,
      58.57,
-     57.19,
-     57.29,
-     59.77,
-     66.11,
-     83.58
+     56.61,
+     56.39,
+     59.69,
+     66.07,
+     83.57
     ]
    ]
   },
@@ -4771,8 +4771,8 @@
    "nombre": "BNB",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 445.92,
-   "cambio": -0.78,
+   "precio": 441.7,
+   "cambio": -1.72,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -6341,12 +6341,12 @@
     [
      "2027-01-02",
      449.44,
-     449.44,
+     450.19,
      442.74,
-     445.92,
-     460.3,
-     504.77,
-     611.37
+     441.7,
+     459.9,
+     504.61,
+     611.32
     ]
    ]
   },
@@ -6355,8 +6355,8 @@
    "nombre": "XRP",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 0.7155,
-   "cambio": -1.9,
+   "precio": 0.707,
+   "cambio": -3.07,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -7926,11 +7926,11 @@
      "2027-01-02",
      0.729382,
      0.729382,
-     0.714985,
-     0.7155,
-     0.772564,
-     0.861994,
-     1.1378
+     0.709892,
+     0.707,
+     0.771754,
+     0.861661,
+     1.1377
     ]
    ]
   },
@@ -17675,7 +17675,7 @@
      571.13,
      574.92,
      558.94,
-     562.97,
+     562.98,
      590.2,
      606.26,
      634.64
@@ -20705,7 +20705,7 @@
      733.14,
      739.86,
      707.53,
-     671.61,
+     671.6,
      614.26
     ],
     [
@@ -30115,8 +30115,8 @@
    "nombre": "Dogecoin",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 0.04358,
-   "cambio": -0.84,
+   "precio": 0.04278,
+   "cambio": -2.66,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -31686,11 +31686,11 @@
      "2027-01-02",
      0.043948,
      0.043951,
-     0.043356,
-     0.04358,
-     0.047646,
-     0.053112,
-     0.073381
+     0.042922,
+     0.04278,
+     0.04757,
+     0.053081,
+     0.073373
     ]
    ]
   },
@@ -31699,8 +31699,8 @@
    "nombre": "Chainlink",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 7.056,
-   "cambio": -2.07,
+   "precio": 6.913,
+   "cambio": -4.05,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -33270,11 +33270,11 @@
      "2027-01-02",
      7.2049,
      7.2049,
-     7.0399,
-     7.056,
-     7.5841,
-     8.2831,
-     9.7953
+     6.9366,
+     6.913,
+     7.5705,
+     8.2775,
+     9.7938
     ]
    ]
   },
@@ -33283,8 +33283,8 @@
    "nombre": "XLM",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 0.102768,
-   "cambio": -1.57,
+   "precio": 0.100973,
+   "cambio": -3.29,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -34854,11 +34854,11 @@
      "2027-01-02",
      0.104402,
      0.104402,
-     0.102582,
-     0.102768,
-     0.113031,
-     0.124335,
-     0.159585
+     0.101362,
+     0.100973,
+     0.11286,
+     0.124264,
+     0.159567
     ]
    ]
   },
@@ -34867,8 +34867,8 @@
    "nombre": "HBAR",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 0.04114,
-   "cambio": -2.24,
+   "precio": 0.04017,
+   "cambio": -4.54,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -36438,11 +36438,11 @@
      "2027-01-02",
      0.042081,
      0.042081,
-     0.040969,
-     0.04114,
-     0.045653,
-     0.051205,
-     0.0704
+     0.040357,
+     0.04017,
+     0.045561,
+     0.051167,
+     0.070391
     ]
    ]
   },
@@ -36451,8 +36451,8 @@
    "nombre": "Bitcoin Cash",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 174.81,
-   "cambio": -3.01,
+   "precio": 174.06,
+   "cambio": -3.43,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -38022,10 +38022,10 @@
      "2027-01-02",
      180.25,
      180.25,
-     174.58,
-     174.81,
-     183.55,
-     197.59,
+     174.54,
+     174.06,
+     183.48,
+     197.56,
      254.99
     ]
    ]
@@ -39619,8 +39619,8 @@
    "nombre": "NEAR",
    "tipo": "cripto",
    "fuente": "Yahoo",
-   "precio": 2.4555,
-   "cambio": -5.05,
+   "precio": 2.4618,
+   "cambio": -4.8,
    "tendencia": "bajista",
    "estado": "fuera",
    "nota": "Tendencia bajista: no se compra",
@@ -41190,11 +41190,11 @@
      "2027-01-02",
      2.586,
      2.6056,
-     2.4418,
-     2.4555,
-     2.4283,
-     2.751,
-     2.8771
+     2.4147,
+     2.4618,
+     2.4289,
+     2.7513,
+     2.8772
     ]
    ]
   },
@@ -44582,7 +44582,7 @@
      "2026-06-17",
      950.3,
      953.9,
-     932.03,
+     932.04,
      936.33,
      955.86,
      963.75,
